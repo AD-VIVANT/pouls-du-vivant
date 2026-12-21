@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T12:30:00.798Z",
+ "genere_le": "2026-12-21T12:33:59.697Z",
  "commune": {
   "code": "87085",
   "nom": "Limoges",
@@ -6436,7 +6436,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "station": "L061402001",
   "libelle": "L'Aurence à Isle",
   "km": 5.8,
@@ -6697,7 +6697,7 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "station": "L040061002",
   "libelle": "La Vienne à Limoges",
   "km": 4.8,
@@ -7070,7 +7070,7 @@
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:56.802Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-06-10",
   "stations": [
    {
@@ -8042,7 +8042,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:56.802Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "code_bss": "06882X0213/F1",
   "libelle": "Couzeix",
   "km": 4.4,
@@ -11144,7 +11144,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "restriction": false,
   "zones": [],
@@ -11152,7 +11152,7 @@
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "troncons": [
    {
@@ -11166,7 +11166,7 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "bulletin": "2026-12-21T05:00:17Z",
   "departement": "87",
@@ -11176,7 +11176,7 @@
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [],
@@ -11772,7 +11772,7 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:30:00.798Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "espaces": [
    {
@@ -11794,15 +11794,15 @@
  },
  "especes_menacees": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:56.802Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "depuis": 2016,
   "zone": "contour de la commune + 10 km",
   "comptes_par_groupe": {
    "Oiseau": {
-    "CR": 12,
-    "EN": 25,
-    "VU": 33,
+    "CR": 10,
+    "EN": 21,
+    "VU": 30,
     "NT": 17
    },
    "Plante": {
@@ -11843,7 +11843,7 @@
    }
   },
   "vertebres_connus": {
-   "Oiseau": 173,
+   "Oiseau": 149,
    "Mammifère": 73,
    "Amphibien": 20,
    "Reptile": 12
@@ -11868,21 +11868,6 @@
     "cd_nom": 2508,
     "nom": "Héron pourpré",
     "latin": "Ardea purpurea",
-    "groupe": "Oiseau",
-    "statut": "CR",
-    "statut_france": "LC",
-    "annee_france": null,
-    "statut_region": "CR",
-    "region": "Limousin",
-    "annee_region": 2015,
-    "listes_rouges": [
-     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
-    ]
-   },
-   {
-    "cd_nom": 3493,
-    "nom": "Grand-duc d'Europe",
-    "latin": "Bubo bubo",
     "groupe": "Oiseau",
     "statut": "CR",
     "statut_france": "LC",
@@ -11990,22 +11975,6 @@
     "groupe": "Oiseau",
     "statut": "CR",
     "statut_france": "NT",
-    "annee_france": 2016,
-    "statut_region": "CR",
-    "region": "Limousin",
-    "annee_region": 2015,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp.",
-     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
-    ]
-   },
-   {
-    "cd_nom": 4532,
-    "nom": "Moineau friquet",
-    "latin": "Passer montanus",
-    "groupe": "Oiseau",
-    "statut": "CR",
-    "statut_france": "EN",
     "annee_france": 2016,
     "statut_region": "CR",
     "region": "Limousin",
@@ -12211,21 +12180,6 @@
     ]
    },
    {
-    "cd_nom": 4663,
-    "nom": "Bruant fou",
-    "latin": "Emberiza cia",
-    "groupe": "Oiseau",
-    "statut": "EN",
-    "statut_france": "LC",
-    "annee_france": null,
-    "statut_region": "EN",
-    "region": "Limousin",
-    "annee_region": 2015,
-    "listes_rouges": [
-     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
-    ]
-   },
-   {
     "cd_nom": 4665,
     "nom": "Bruant ortolan",
     "latin": "Emberiza hortulana",
@@ -12297,18 +12251,6 @@
     ]
    },
    {
-    "cd_nom": 3293,
-    "nom": "Goéland cendré",
-    "latin": "Larus canus",
-    "groupe": "Oiseau",
-    "statut": "EN",
-    "statut_france": "EN",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 4167,
     "nom": "Locustelle tachetée",
     "latin": "Locustella naevia",
@@ -12356,18 +12298,6 @@
     ]
    },
    {
-    "cd_nom": 2856,
-    "nom": "Vautour percnoptère",
-    "latin": "Neophron percnopterus",
-    "groupe": "Oiseau",
-    "statut": "EN",
-    "statut_france": "EN",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 2660,
     "nom": "Balbuzard pêcheur",
     "latin": "Pandion haliaetus",
@@ -12395,22 +12325,6 @@
     "region": "Limousin",
     "annee_region": 2015,
     "listes_rouges": [
-     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
-    ]
-   },
-   {
-    "cd_nom": 3036,
-    "nom": "Râle d'eau",
-    "latin": "Rallus aquaticus",
-    "groupe": "Oiseau",
-    "statut": "EN",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "statut_region": "EN",
-    "region": "Limousin",
-    "annee_region": 2015,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp.",
      "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
     ]
    },
@@ -12899,18 +12813,6 @@
     ]
    },
    {
-    "cd_nom": 2473,
-    "nom": "Butor étoilé",
-    "latin": "Botaurus stellaris",
-    "groupe": "Oiseau",
-    "statut": "VU",
-    "statut_france": "VU",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 889047,
     "nom": "Linotte mélodieuse",
     "latin": "Carduelis cannabina",
@@ -13144,18 +13046,6 @@
     ]
    },
    {
-    "cd_nom": 2563,
-    "nom": "Barge à queue noire",
-    "latin": "Limosa limosa",
-    "groupe": "Oiseau",
-    "statut": "VU",
-    "statut_france": "VU",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 3670,
     "nom": "Alouette lulu",
     "latin": "Lullula arborea",
@@ -13193,21 +13083,6 @@
     "groupe": "Oiseau",
     "statut": "VU",
     "statut_france": "LC",
-    "annee_france": null,
-    "statut_region": "VU",
-    "region": "Limousin",
-    "annee_region": 2015,
-    "listes_rouges": [
-     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
-    ]
-   },
-   {
-    "cd_nom": 534752,
-    "nom": "Mésange boréale",
-    "latin": "Poecile montanus",
-    "groupe": "Oiseau",
-    "statut": "VU",
-    "statut_france": null,
     "annee_france": null,
     "statut_region": "VU",
     "region": "Limousin",
@@ -14985,6 +14860,22 @@
     "derniere_annee": 2014
    },
    {
+    "cd_nom": 116932,
+    "nom": "Renoncule des champs",
+    "latin": "Ranunculus arvensis",
+    "groupe": "Plante",
+    "statut": "EN",
+    "statut_france": "LC",
+    "annee_france": null,
+    "statut_region": "EN",
+    "region": "Limousin",
+    "annee_region": 2013,
+    "listes_rouges": [
+     "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp."
+    ],
+    "derniere_annee": 2013
+   },
+   {
     "cd_nom": 65348,
     "nom": "Sympétrum vulgaire",
     "latin": "Sympetrum vulgatum",
@@ -14998,22 +14889,6 @@
     "listes_rouges": [
      "UICN Comité français, MNHN, OPIE & SFO. 2016. La Liste rouge des espèces menacées en France - Chapitre Libellules de France métropolitaine. Paris, France. 11 pp.",
      "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp."
-    ],
-    "derniere_annee": 2013
-   },
-   {
-    "cd_nom": 116932,
-    "nom": "Renoncule des champs",
-    "latin": "Ranunculus arvensis",
-    "groupe": "Plante",
-    "statut": "EN",
-    "statut_france": "LC",
-    "annee_france": null,
-    "statut_region": "EN",
-    "region": "Limousin",
-    "annee_region": 2013,
-    "listes_rouges": [
-     "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp."
     ],
     "derniere_annee": 2013
    },
@@ -15082,6 +14957,22 @@
     "derniere_annee": 2012
    },
    {
+    "cd_nom": 133622,
+    "nom": "Cystoptéride fragile",
+    "latin": "Cystopteris dickieana",
+    "groupe": "Plante",
+    "statut": "EN",
+    "statut_france": "LC",
+    "annee_france": null,
+    "statut_region": "EN",
+    "region": "Limousin",
+    "annee_region": 2013,
+    "listes_rouges": [
+     "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp."
+    ],
+    "derniere_annee": 2011
+   },
+   {
     "cd_nom": 106993,
     "nom": "Lycopodielle inondée",
     "latin": "Lycopodiella inundata",
@@ -15094,22 +14985,6 @@
     "annee_region": 2013,
     "listes_rouges": [
      "UICN Comité français, FCBN, AFB & MNHN. 2019. La Liste rouge des espèces menacées en France - Chapitre Flore vasculaire de France métropolitaine. Fascicule. UICN France, FCBN, AFB & MNHN. Paris, France. 32 pp.",
-     "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp."
-    ],
-    "derniere_annee": 2011
-   },
-   {
-    "cd_nom": 133622,
-    "nom": "Cystoptéride fragile",
-    "latin": "Cystopteris dickieana",
-    "groupe": "Plante",
-    "statut": "EN",
-    "statut_france": "LC",
-    "annee_france": null,
-    "statut_region": "EN",
-    "region": "Limousin",
-    "annee_region": 2013,
-    "listes_rouges": [
      "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp."
     ],
     "derniere_annee": 2011
@@ -15271,6 +15146,18 @@
     ]
    },
    {
+    "cd_nom": 2473,
+    "nom": "Butor étoilé",
+    "latin": "Botaurus stellaris",
+    "groupe": "Oiseau",
+    "statut": "VU",
+    "statut_france": "VU",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
     "cd_nom": 2878,
     "nom": "Busard des roseaux",
     "latin": "Circus aeruginosus",
@@ -15323,6 +15210,30 @@
     ]
    },
    {
+    "cd_nom": 3293,
+    "nom": "Goéland cendré",
+    "latin": "Larus canus",
+    "groupe": "Oiseau",
+    "statut": "EN",
+    "statut_france": "EN",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 2563,
+    "nom": "Barge à queue noire",
+    "latin": "Limosa limosa",
+    "groupe": "Oiseau",
+    "statut": "VU",
+    "statut_france": "VU",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
     "cd_nom": 2818,
     "nom": "Harle bièvre",
     "latin": "Mergus merganser",
@@ -15351,6 +15262,34 @@
     ]
    },
    {
+    "cd_nom": 2856,
+    "nom": "Vautour percnoptère",
+    "latin": "Neophron percnopterus",
+    "groupe": "Oiseau",
+    "statut": "EN",
+    "statut_france": "EN",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 4532,
+    "nom": "Moineau friquet",
+    "latin": "Passer montanus",
+    "groupe": "Oiseau",
+    "statut": "CR",
+    "statut_france": "EN",
+    "annee_france": 2016,
+    "statut_region": "CR",
+    "region": "Limousin",
+    "annee_region": 2015,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp.",
+     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
+    ]
+   },
+   {
     "cd_nom": 3039,
     "nom": "Marouette ponctuée",
     "latin": "Porzana porzana",
@@ -15359,6 +15298,22 @@
     "statut_france": "VU",
     "annee_france": 2016,
     "statut_region": "CR",
+    "region": "Limousin",
+    "annee_region": 2015,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp.",
+     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
+    ]
+   },
+   {
+    "cd_nom": 3036,
+    "nom": "Râle d'eau",
+    "latin": "Rallus aquaticus",
+    "groupe": "Oiseau",
+    "statut": "EN",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "statut_region": "EN",
     "region": "Limousin",
     "annee_region": 2015,
     "listes_rouges": [
@@ -15435,6 +15390,36 @@
     ]
    },
    {
+    "cd_nom": 3493,
+    "nom": "Grand-duc d'Europe",
+    "latin": "Bubo bubo",
+    "groupe": "Oiseau",
+    "statut": "CR",
+    "statut_france": "LC",
+    "annee_france": null,
+    "statut_region": "CR",
+    "region": "Limousin",
+    "annee_region": 2015,
+    "listes_rouges": [
+     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
+    ]
+   },
+   {
+    "cd_nom": 4663,
+    "nom": "Bruant fou",
+    "latin": "Emberiza cia",
+    "groupe": "Oiseau",
+    "statut": "EN",
+    "statut_france": "LC",
+    "annee_france": null,
+    "statut_region": "EN",
+    "region": "Limousin",
+    "annee_region": 2015,
+    "listes_rouges": [
+     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
+    ]
+   },
+   {
     "cd_nom": 2676,
     "nom": "Faucon émerillon",
     "latin": "Falco columbarius",
@@ -15480,6 +15465,21 @@
     ]
    },
    {
+    "cd_nom": 534752,
+    "nom": "Mésange boréale",
+    "latin": "Poecile montanus",
+    "groupe": "Oiseau",
+    "statut": "VU",
+    "statut_france": null,
+    "annee_france": null,
+    "statut_region": "VU",
+    "region": "Limousin",
+    "annee_region": 2015,
+    "listes_rouges": [
+     "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp."
+    ]
+   },
+   {
     "cd_nom": 1972,
     "nom": "Canard souchet",
     "latin": "Anas clypeata",
@@ -15500,7 +15500,7 @@
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:56.802Z",
+  "collecte_le": "2026-12-21T12:33:59.697Z",
   "date_donnee": "2026-12-21",
   "especes": [
    {

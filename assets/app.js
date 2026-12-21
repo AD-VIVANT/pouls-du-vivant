@@ -59,7 +59,7 @@ function especes(b) {
   }).join('');
   remplir('especes', `
   <h2>${b.especes.length} espèces menacées ou quasi menacées vivent autour de la commune</h2>
-  <p class="lede">Espèces observées depuis ${b.depuis} dans la commune et à moins de 10 km autour, classées selon les listes rouges de France${b.region ? ` et de l'ancienne région ${esc(b.region)}` : ''}. Une espèce peut se porter bien dans le pays et être menacée ici : on retient le statut le plus grave. Les espèces non menacées ne sont pas comptées. Pour les oiseaux, seuls ceux vus de mai à juillet, la période des nids, sont retenus.</p>
+  <p class="lede">Espèces observées depuis ${b.depuis} dans la commune et à moins de 10 km autour, classées selon les listes rouges de France${b.region ? ` et de l'ancienne région ${esc(b.region)}` : ''}. Une espèce peut se porter bien dans le pays et être menacée ici : on retient le statut le plus grave. Les espèces non menacées ne sont pas comptées. Pour les oiseaux, seuls ceux vus de mai à juillet, la période des nids, pendant au moins deux années différentes sont retenus.</p>
   <div class="two">
     <div class="panel">
       <div class="big3" style="--n:${presents.length}">${presents.map((st) => `<div style="--c:${st === 'CR' ? 'var(--cr)' : STATUTS[st][1]}"><b>${nombre(st)}</b><span>${intitule[st]}</span></div>`).join('')}</div>

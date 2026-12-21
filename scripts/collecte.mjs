@@ -21,6 +21,7 @@ const ANNEE = Number(AUJOURDHUI.slice(0, 4));
 const ANNEE_PRESENCE = ANNEE - 10; // une espèce est « présente » si vue depuis cette année
 const ANNEE_FANTOME = ANNEE - 7; // « fantôme » si la dernière donnée date de cette année ou d'avant
 const SAISON_NICHEURS = '5,7'; // mai à juillet : un oiseau vu à cette période niche probablement ici
+const ANNEES_OISEAU = 2; // il faut l'avoir vu à cette période au moins 2 années différentes (écarte une partie des oiseaux de passage)
 const FANTOME_DEPUIS = 2000; // on ne remonte pas plus loin pour les espèces fantômes
 // Pl@ntNet identifie les plantes par photo, y compris celles des jardins : seul, il ne suffit pas.
 const PLANTNET = ['7a3679ef-5582-4aaa-81f0-8c2545cafc81', '14d5676a-2c54-4f94-9023-1e8dcd822aa0'];
@@ -440,6 +441,15 @@ async function demanderNom(e) {
   return t.frenchVernacularName?.split(',')[0].replace(/\s*\((Le|La|L'|L’|Les)\)/i, '').trim() || null;
 }
 
+// Oiseaux vus en période de nidification pendant au moins ANNEES_OISEAU années : Map(identifiant GBIF -> nombre d'années)
+async function oiseauxReguliers(zone) {
+  const annees = Array.from({ length: ANNEE - ANNEE_PRESENCE + 1 }, (_, i) => ANNEE_PRESENCE + i);
+  const parAnnee = await parLots(annees, (a) => especesVues(zone, String(a), { month: SAISON_NICHEURS, classKey: 212 }));
+  const nombre = new Map();
+  for (const vues of parAnnee) for (const cle of vues.keys()) nombre.set(cle, (nombre.get(cle) ?? 0) + 1);
+  return new Map([...nombre].filter(([, n]) => n >= ANNEES_OISEAU));
+}
+
 async function blocEspeces(commune) {
   const zone = zoneElargie(commune.contour, 10);
   const enFrance = await tableStatuts('france'), enRegion = await tableStatuts('region');
@@ -448,7 +458,7 @@ async function blocEspeces(commune) {
     especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`),
     especesVues(zone, `${ANNEE_FANTOME + 1},${ANNEE}`),
     especesVues(zone, `1900,${ANNEE}`),
-    especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`, { month: SAISON_NICHEURS }),
+    oiseauxReguliers(zone),
     especesVues(zone, `1900,${ANNEE}`, { month: SAISON_NICHEURS }),
     ...PLANTNET.map((datasetKey) => especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`, { datasetKey })),
   ]);
@@ -484,11 +494,10 @@ async function blocEspeces(commune) {
   await ecrireJson(FICHIER_NOMS, noms);
 
   // Nombre de vertébrés de chaque groupe vus dans la zone, menacés ou non : sert à calculer une part.
-  const CLASSES = { Oiseau: [212], Mammifère: [359], Amphibien: [131], Reptile: [11592253, 11418114] };
-  const connues = {};
+  const CLASSES = { Mammifère: [359], Amphibien: [131], Reptile: [11592253, 11418114] };
+  const connues = { Oiseau: saison.size };
   for (const [groupe, classes] of Object.entries(CLASSES)) {
-    const filtre = groupe === 'Oiseau' ? { month: SAISON_NICHEURS } : {};
-    connues[groupe] = (await Promise.all(classes.map((classKey) => especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`, { classKey, ...filtre })))).reduce((n, m) => n + m.size, 0);
+    connues[groupe] = (await Promise.all(classes.map((classKey) => especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`, { classKey })))).reduce((n, m) => n + m.size, 0);
   }
 
   const comptes = {};

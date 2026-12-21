@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T12:29:59.280Z",
+ "genere_le": "2026-12-21T12:33:31.467Z",
  "commune": {
   "code": "24311",
   "nom": "Nontron",
@@ -1866,7 +1866,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "station": "P801251001",
   "libelle": "La Dronne à Saint-Pardoux-la-Rivière",
   "km": 5.8,
@@ -2127,7 +2127,7 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "station": "R113041001",
   "libelle": "Le Bandiat à Saint-Martial-de-Valette",
   "km": 3,
@@ -2452,7 +2452,7 @@
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:33.752Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2025-11-20",
   "stations": [
    {
@@ -3936,7 +3936,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:33.752Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "code_bss": "07348X0015/F",
   "libelle": "Quinsac",
   "km": 11.8,
@@ -6994,7 +6994,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "restriction": false,
   "zones": [],
@@ -7002,7 +7002,7 @@
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "troncons": [
    {
@@ -7016,7 +7016,7 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "bulletin": "2026-12-21T05:00:17Z",
   "departement": "24",
@@ -7026,7 +7026,7 @@
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
@@ -7622,7 +7622,7 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:29:59.280Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "espaces": [
    {
@@ -7643,7 +7643,7 @@
  },
  "especes_menacees": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:33.752Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "depuis": 2016,
   "zone": "contour de la commune + 10 km",
@@ -7675,8 +7675,8 @@
    "Oiseau": {
     "CR": 0,
     "EN": 1,
-    "VU": 14,
-    "NT": 14
+    "VU": 12,
+    "NT": 9
    },
    "Reptile": {
     "CR": 0,
@@ -7692,7 +7692,7 @@
    }
   },
   "vertebres_connus": {
-   "Oiseau": 107,
+   "Oiseau": 88,
    "Mammifère": 50,
    "Amphibien": 12,
    "Reptile": 10
@@ -8066,30 +8066,6 @@
     "cd_nom": 4657,
     "nom": "Bruant jaune",
     "latin": "Emberiza citrinella",
-    "groupe": "Oiseau",
-    "statut": "VU",
-    "statut_france": "VU",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
-    "cd_nom": 4330,
-    "nom": "Gobemouche noir",
-    "latin": "Ficedula hypoleuca",
-    "groupe": "Oiseau",
-    "statut": "VU",
-    "statut_france": "VU",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
-    "cd_nom": 4460,
-    "nom": "Pie-grièche à tête rousse",
-    "latin": "Lanius senator",
     "groupe": "Oiseau",
     "statut": "VU",
     "statut_france": "VU",
@@ -8764,18 +8740,6 @@
     ]
    },
    {
-    "cd_nom": 4151,
-    "nom": "Bouscarle de Cetti",
-    "latin": "Cettia cetti",
-    "groupe": "Oiseau",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 459478,
     "nom": "Hirondelle de fenêtre",
     "latin": "Delichon urbicum",
@@ -8791,18 +8755,6 @@
     "cd_nom": 2669,
     "nom": "Faucon crécerelle",
     "latin": "Falco tinnunculus",
-    "groupe": "Oiseau",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
-    "cd_nom": 2651,
-    "nom": "Aigle botté",
-    "latin": "Hieraaetus pennatus",
     "groupe": "Oiseau",
     "statut": "NT",
     "statut_france": "NT",
@@ -8848,30 +8800,6 @@
     ]
    },
    {
-    "cd_nom": 4289,
-    "nom": "Pouillot fitis",
-    "latin": "Phylloscopus trochilus",
-    "groupe": "Oiseau",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
-    "cd_nom": 4308,
-    "nom": "Roitelet huppé",
-    "latin": "Regulus regulus",
-    "groupe": "Oiseau",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
-    ]
-   },
-   {
     "cd_nom": 199425,
     "nom": "Tarier pâtre",
     "latin": "Saxicola rubicola",
@@ -8881,18 +8809,6 @@
     "annee_france": 2016,
     "listes_rouges": [
      "UICN France, MNHN, LPO, SEOF et ONCFS. 2016. Liste rouge des oiseaux de France métropolitaine"
-    ]
-   },
-   {
-    "cd_nom": 4254,
-    "nom": "Fauvette des jardins",
-    "latin": "Sylvia borin",
-    "groupe": "Oiseau",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2016,
-    "listes_rouges": [
-     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
     ]
    },
    {
@@ -9389,19 +9305,6 @@
     "derniere_annee": 2019
    },
    {
-    "cd_nom": 64452,
-    "nom": "Mulette des rivières",
-    "latin": "Potomida littoralis",
-    "groupe": "Moule d'eau douce",
-    "statut": "EN",
-    "statut_france": "EN",
-    "annee_france": 2021,
-    "listes_rouges": [
-     "UICN Comité français, OFB & MNHN 2021. La Liste rouge des espèces menacées en France – Chapitre Mollusques continentaux de France métropolitaine. Paris, France. 15 pp."
-    ],
-    "derniere_annee": 2019
-   },
-   {
     "cd_nom": 88407,
     "nom": "Laîche blanchâtre",
     "latin": "Carex canescens",
@@ -9446,6 +9349,19 @@
     "annee_region": 2019,
     "listes_rouges": [
      "Anonyme. 2019. Liste rouge des rhopalocères d’Aquitaine. Observatoire Aquitain de la Faune sauvage, CEN Aquitaine, LPO Aquitaine. Fichier Excel."
+    ],
+    "derniere_annee": 2019
+   },
+   {
+    "cd_nom": 64452,
+    "nom": "Mulette des rivières",
+    "latin": "Potomida littoralis",
+    "groupe": "Moule d'eau douce",
+    "statut": "EN",
+    "statut_france": "EN",
+    "annee_france": 2021,
+    "listes_rouges": [
+     "UICN Comité français, OFB & MNHN 2021. La Liste rouge des espèces menacées en France – Chapitre Mollusques continentaux de France métropolitaine. Paris, France. 15 pp."
     ],
     "derniere_annee": 2019
    },
@@ -9628,6 +9544,18 @@
     ]
    },
    {
+    "cd_nom": 4151,
+    "nom": "Bouscarle de Cetti",
+    "latin": "Cettia cetti",
+    "groupe": "Oiseau",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
     "cd_nom": 459627,
     "nom": "Guifette moustac",
     "latin": "Chlidonias hybrida",
@@ -9712,6 +9640,18 @@
     ]
    },
    {
+    "cd_nom": 4330,
+    "nom": "Gobemouche noir",
+    "latin": "Ficedula hypoleuca",
+    "groupe": "Oiseau",
+    "statut": "VU",
+    "statut_france": "VU",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
     "cd_nom": 2543,
     "nom": "Bécassine des marais",
     "latin": "Gallinago gallinago",
@@ -9730,6 +9670,30 @@
     "groupe": "Oiseau",
     "statut": "CR",
     "statut_france": "CR",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 2651,
+    "nom": "Aigle botté",
+    "latin": "Hieraaetus pennatus",
+    "groupe": "Oiseau",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 4460,
+    "nom": "Pie-grièche à tête rousse",
+    "latin": "Lanius senator",
+    "groupe": "Oiseau",
+    "statut": "VU",
+    "statut_france": "VU",
     "annee_france": 2016,
     "listes_rouges": [
      "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
@@ -9796,9 +9760,45 @@
     ]
    },
    {
+    "cd_nom": 4289,
+    "nom": "Pouillot fitis",
+    "latin": "Phylloscopus trochilus",
+    "groupe": "Oiseau",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
     "cd_nom": 3036,
     "nom": "Râle d'eau",
     "latin": "Rallus aquaticus",
+    "groupe": "Oiseau",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 4308,
+    "nom": "Roitelet huppé",
+    "latin": "Regulus regulus",
+    "groupe": "Oiseau",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2016,
+    "listes_rouges": [
+     "UICN Comité français, MNHN, LPO, SEOF & ONCFS. 2016. La Liste rouge des espèces menacées en France - Chapitre Oiseaux de France métropolitaine. 31 pp."
+    ]
+   },
+   {
+    "cd_nom": 4254,
+    "nom": "Fauvette des jardins",
+    "latin": "Sylvia borin",
     "groupe": "Oiseau",
     "statut": "NT",
     "statut_france": "NT",
@@ -9825,7 +9825,7 @@
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:26:33.752Z",
+  "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "especes": [
    {
