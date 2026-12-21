@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T12:10:06.425Z",
+ "genere_le": "2026-12-21T12:11:16.461Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,7 +2914,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
   "unite": "mm",
@@ -3122,7 +3122,7 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
   "unite": "l/s",
@@ -3607,7 +3607,7 @@
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "date_donnee": "2025-12-11",
   "stations": [
    {
@@ -6069,7 +6069,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "code_bss": "07104X0502/F",
   "libelle": "La Parentie",
   "unite": "m sous le sol",
@@ -9166,7 +9166,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "date_donnee": "2026-12-21",
   "restriction": false,
   "zones": [],
@@ -9174,7 +9174,7 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "date_donnee": "2026-12-21",
   "espaces": [
    {
@@ -9202,7 +9202,7 @@
  },
  "especes_menacees": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "date_donnee": "2026-12-21",
   "depuis": 2016,
   "zone": "contour de la commune + 10 km",
@@ -11292,7 +11292,7 @@
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:10:06.425Z",
+  "collecte_le": "2026-12-21T12:11:16.461Z",
   "date_donnee": "2026-12-21",
   "especes": [
    {
