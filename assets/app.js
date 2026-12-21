@@ -325,7 +325,7 @@ async function preparerRecherche() {
     const exactes = communes.filter((c) => simple(c.nom) === mot || c.code === mot), debut = communes.filter((c) => simple(c.nom).startsWith(mot));
     const trouvee = exactes[0] ?? (signaler && debut.length === 1 ? debut[0] : null);
     if (trouvee) location.href = `?commune=${trouvee.code}`;
-    else if (signaler) $('reponse').textContent = debut.length ? 'Précisez le nom.' : `Pas encore suivie. Communes disponibles : ${liste(communes.map((c) => c.nom))}.`;
+    else if (signaler) $('reponse').textContent = debut.length ? 'Précisez le nom.' : `Pas encore suivie. Communes disponibles : ${liste(communes.map((c) => c.nom))}. Pour en demander une autre : page « Pour les communes », en bas.`;
   };
   $('chercher').addEventListener('submit', (e) => { e.preventDefault(); aller(true); });
   $('nom-commune').addEventListener('input', (e) => { $('reponse').textContent = ''; if (!e.inputType || e.inputType === 'insertReplacementText') aller(false); }); // choix dans la liste

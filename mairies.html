@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Pas dans les moteurs de recherche avant le lancement. -->
+<meta name="robots" content="noindex">
+<title>Pouls du Vivant pour les communes</title>
+<meta name="description" content="Une page gratuite qui montre l'état de la nature dans votre commune, mise à jour automatiquement, à intégrer au site de la mairie.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero"><div class="w">
+  <div class="brand"><b><a href="./">Pouls du Vivant</a></b><span>Pour les communes</span></div>
+  <h1>L'état de la nature dans votre commune, sur une seule page</h1>
+  <p class="sub1">Rivières, nappe, espèces menacées, ciel nocturne : les données publiques de votre commune, réunies, expliquées simplement et mises à jour automatiquement.</p>
+  <p><a class="bouton" href="./?commune=24100">Voir un exemple</a></p>
+</div></header>
+
+<main>
+<section><div class="w">
+  <h2>Ce que voient les habitants</h2>
+  <div class="two">
+    <div class="panel"><h3 class="pt">Un bilan de santé</h3><p>Sept thèmes notés de « très mauvais » à « très bon » : qualité des cours d'eau, débit, nappe, alertes, espèces menacées, espèces invasives et ciel nocturne.</p></div>
+    <div class="panel"><h3 class="pt">Les alertes en cours</h3><p>Restrictions de sécheresse, vigilance crues et vigilance météo, avec un lien vers le site officiel.</p></div>
+    <div class="panel"><h3 class="pt">Les espèces à protéger</h3><p>Les espèces menacées vues autour de la commune, et celles que plus personne n'a signalées depuis au moins 7 ans.</p></div>
+    <div class="panel"><h3 class="pt">Des gestes utiles</h3><p>Des conseils choisis selon la situation de la commune, pour agir chez soi.</p></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Sur le site de la mairie</h2>
+  <p class="lede">Une version courte s'affiche dans une page de votre site. Il suffit d'y coller une ligne de code, fournie en bas de la page de chaque commune. Voici ce que cela donne :</p>
+  <iframe class="demo" src="./?commune=24100&amp;embed=1" title="Exemple : Pouls du Vivant à Champniers-et-Reilhac" loading="lazy"></iframe>
+</div></section>
+
+<section><div class="w">
+  <h2>D'où viennent les chiffres</h2>
+  <p class="lede">De bases publiques : Hub'Eau, VigiEau, Vigicrues, Météo-France, IGN, GBIF, listes rouges de l'UICN et du Muséum, Cerema. Chaque chiffre indique sa source et sa date. Quand une donnée manque, la page le dit.</p>
+  <h3 class="sub">Ce qu'il faut savoir</h3>
+  <ul class="texte">
+    <li>Les mesures d'eau viennent de la station la plus proche, parfois hors de la commune. La distance est alors indiquée.</li>
+    <li>Les analyses de qualité de l'eau sont publiées avec plusieurs mois de retard, parfois un an.</li>
+    <li>Les espèces dépendent des observations partagées par les naturalistes et les habitants. Une espèce absente de la page peut être présente sur le terrain.</li>
+    <li>La page informe. Elle ne remplace ni les alertes officielles, ni une étude de terrain.</li>
+  </ul>
+</div></section>
+
+<section id="contact"><div class="w">
+  <h2>Ajouter votre commune</h2>
+  <p class="lede">Le service est actuellement gratuit et couvre la France hexagonale. Les communes sont ajoutées une par une. Écrivez-nous avec le nom de la commune et son code postal.</p>
+  <p><a class="bouton" href="mailto:archivesduvivant@gmail.com?subject=Ajouter%20ma%20commune%20au%20Pouls%20du%20Vivant">Écrire à archivesduvivant@gmail.com</a></p>
+</div></section>
+</main>
+<footer><div class="w"><a href="./">Accueil</a> · <a href="mentions-legales.html">Mentions légales</a></div></footer>
+</body>
+</html>

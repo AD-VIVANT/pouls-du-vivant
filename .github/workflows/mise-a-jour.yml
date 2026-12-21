@@ -58,7 +58,7 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir -p _site/data
-          cp -r index.html assets _site/
+          cp -r index.html mairies.html mentions-legales.html assets _site/
           cp data/*.json _site/data/
 
       - uses: actions/configure-pages@v6
