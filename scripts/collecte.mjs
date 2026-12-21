@@ -369,8 +369,20 @@ async function especesVues(zone, annees, filtres = {}) {
   }
 }
 
-async function nomFrancais(e) {
+// Noms français déjà demandés à TAXREF, gardés dans un fichier : TAXREF refuse parfois les demandes venant de GitHub.
+// Un nom introuvable pour l'instant n'arrête pas la collecte : la page affiche alors le nom latin.
+const FICHIER_NOMS = 'data/ref/noms-francais.json';
+async function nomFrancais(e, noms) {
   if (e.nom) return e.nom;
+  if (e.cd_nom in noms) return noms[e.cd_nom];
+  try {
+    return (noms[e.cd_nom] = await demanderNom(e));
+  } catch (erreur) {
+    console.warn(`  Nom français non trouvé pour ${e.latin} (${erreur.message})`);
+    return null;
+  }
+}
+async function demanderNom(e) {
   const t = await interroger(`${TAXREF}/taxa/${e.cd_nom}`, { headers: { Accept: 'application/hal+json;version=1' } });
   // « Milan royal (Le), Milan » -> « Milan royal »
   return t.frenchVernacularName?.split(',')[0].replace(/\s*\((Le|La|L'|L’|Les)\)/i, '').trim() || null;
@@ -392,7 +404,8 @@ async function blocEspeces(commune) {
   const exclues = { ...mentions.exclusions, ...config.exclusions };
   const uniques = fusionner(statuts).filter((e) => !exclues[e.latin])
     .map((e) => (MOULES.test(e.latin) ? { ...e, groupe: 'Moule d\'eau douce' } : e));
-  const fiche = async (e) => ({ cd_nom: e.cd_nom, nom: await nomFrancais(e), latin: e.latin, groupe: e.groupe, statut: e.statut, statut_france: e.statut_france, annee_france: e.annee_france, statut_region: e.statut_region, region: e.region, annee_region: e.annee_region, listes_rouges: e.listes, ...(mentions.especes[e.latin] && { note: mentions.especes[e.latin] }) });
+  const noms = (await lireJsonOuNull(FICHIER_NOMS)) ?? {};
+  const fiche = async (e) => ({ cd_nom: e.cd_nom, nom: await nomFrancais(e, noms), latin: e.latin, groupe: e.groupe, statut: e.statut, statut_france: e.statut_france, annee_france: e.annee_france, statut_region: e.statut_region, region: e.region, annee_region: e.annee_region, listes_rouges: e.listes, ...(mentions.especes[e.latin] && { note: mentions.especes[e.latin] }) });
 
   // La liste rouge des oiseaux concerne les nicheurs : on ne garde que ceux vus de mai à juillet.
   // Les autres (oiseaux de passage ou d'hiver) sont rangés à part et ne sont pas comptés.
@@ -413,6 +426,8 @@ async function blocEspeces(commune) {
     const annees = (await interroger(`${GBIF}/occurrence/search?${p}`)).facets[0].counts.map((c) => Number(c.name));
     return { ...(await fiche(e)), derniere_annee: Math.max(...annees) };
   })).filter((e) => e.derniere_annee >= FANTOME_DEPUIS).sort((a, b) => b.derniere_annee - a.derniere_annee);
+
+  await ecrireJson(FICHIER_NOMS, noms);
 
   const comptes = {};
   for (const e of menacees) { comptes[e.groupe] ??= { CR: 0, EN: 0, VU: 0, NT: 0 }; comptes[e.groupe][e.statut]++; }
