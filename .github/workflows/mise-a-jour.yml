@@ -7,6 +7,11 @@ on:
   push:
     branches: [main] # à chaque modification du projet
   workflow_dispatch: # bouton « Run workflow » pour lancer à la main
+    inputs:
+      tout:
+        description: Tout collecter, même ce qui est à jour
+        type: boolean
+        default: false
 
 permissions:
   contents: write # enregistrer les données
@@ -35,7 +40,7 @@ jobs:
         id: collecte
         run: |
           for insee in $(node -p "Object.keys(JSON.parse(fs.readFileSync('config/communes.json'))).join(' ')"); do
-            node scripts/collecte.mjs "$insee" --si-besoin
+            node scripts/collecte.mjs "$insee" ${{ inputs.tout != true && '--si-besoin' || '' }}
           done
 
       # Environ une fois par jour : garde une copie datée des données dans le dépôt.
