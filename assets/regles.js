@@ -50,7 +50,49 @@ export function secheresse(s) {
   return { note, nom, score };
 }
 
+// Vigilance crues et météo : 1 vert, 2 jaune, 3 orange, 4 rouge.
+// Une alerte trop vieille est pire que pas d'alerte : au-delà de 12 h sans mise à jour, on la dit indisponible.
+export const COULEURS = ['', 'verte', 'jaune', 'orange', 'rouge'];
+const NOTE_COULEUR = [0, 5, 3, 2, 1];
+const SCORE_COULEUR = [0, 0, 0.6, 0.9, 1];
+const fraiche = (b) => dispo(b) && Date.now() - new Date(b.collecte_le) < 12 * 36e5;
+// Tronçon le plus touché ; null si indisponible
+export const crues = (b) => (fraiche(b) ? b.troncons.reduce((a, t) => (t.niveau > a.niveau ? t : a)) : null);
+// Alertes météo en cours ou à venir ; null si indisponible
+export function meteo(b) {
+  if (!fraiche(b) || Date.now() > new Date(b.valable_jusqu_a)) return null;
+  const actives = b.alertes.filter((a) => new Date(a.fin) > Date.now());
+  const niveau = Math.max(1, ...actives.map((a) => a.niveau));
+  const pires = actives.filter((a) => a.niveau === niveau);
+  return { niveau, phenomenes: [...new Set(pires.map((a) => a.phenomene))], debut: pires.map((a) => a.debut).sort()[0] };
+}
+// Réunit sécheresse, crues et météo : la plus grave donne la note.
+function noteAlertes(d) {
+  const s = dispo(d.secheresse) ? secheresse(d.secheresse) : null, c = crues(d.crues), m = meteo(d.meteo);
+  const actives = [
+    ...(s ? [{ n: s.note, t: `sécheresse (${s.nom.toLowerCase()})` }] : []),
+    ...(c?.niveau > 1 ? [{ n: NOTE_COULEUR[c.niveau], t: `crues (${COULEURS[c.niveau].replace('verte', 'vert')})` }] : []),
+    ...(m?.niveau > 1 ? [{ n: NOTE_COULEUR[m.niveau], t: `${liste(m.phenomenes)} (${COULEURS[m.niveau]})` }] : []),
+  ];
+  const absentes = [[dispo(d.secheresse), 'sécheresse'], [c, 'crues'], [m, 'météo']].filter(([ok]) => !ok).map(([, t]) => t);
+  const manque = absentes.length ? `Indisponible : ${absentes.join(', ')}` : '';
+  const n = Math.min(5, ...actives.map((a) => a.n));
+  const base = { k: 'Alertes', h: '#alertes' };
+  if (actives.length) {
+    const t = actives.map((a) => a.t).join(', ');
+    return { ...base, n, w: ['', 'Danger', 'Alerte', 'Vigilance'][n], s: [t[0].toUpperCase() + t.slice(1), manque].filter(Boolean).join('. ') };
+  }
+  if (absentes.length) return { ...base, n: 0, w: 'Incomplet', s: manque };
+  return { ...base, n: 5, w: 'Rien en cours', s: 'Ni sécheresse, ni crue, ni vigilance météo' };
+}
+
 const ligne = (k, h, bloc, calcul) => ({ k, h, ...(dispo(bloc) ? calcul(bloc) : { n: 0, w: 'Indisponible', s: 'La source ne répond pas pour le moment' }) });
+
+// Mois de la dernière extinction détectée, si elle n'a pas été abandonnée depuis ; sinon null
+export function eteintDepuis(b) {
+  const derniere = b.extinctions.at(-1);
+  return derniere && !b.abandons.some((a) => a > derniere) ? derniere : null;
+}
 
 export function bilan(d) {
   return [
@@ -71,10 +113,7 @@ export function bilan(d) {
       const n = palier(plusBasses, [[80, 5], [40, 4], [25, 3], [10, 2]], 1);
       return { n, w: ['', 'Très basse', 'Basse', 'Un peu basse', 'Normale', 'Haute'][n], s: `${nb(b.profondeur, 2)} m sous le sol, habituellement ${nb(b.mediane_meme_jour, 2)} m à cette date` };
     }),
-    ligne('Alertes', '#alertes', d.secheresse, (b) => {
-      const a = secheresse(b);
-      return a ? { n: a.note, w: a.nom, s: 'Restrictions d’eau en vigueur. Crues et météo : bientôt' } : { n: 5, w: 'Rien en cours', s: 'Aucune restriction d’eau. Crues et météo : bientôt' };
-    }),
+    noteAlertes(d),
     ligne('Espèces menacées', '#especes', d.especes_menacees, (b) => {
       // Seuils doublés le 21 décembre 2026, quand les listes régionales ont été ajoutées aux nationales
       const m = menacees(b).length;
@@ -85,7 +124,14 @@ export function bilan(d) {
       const n = palier(-b.especes.length, [[0, 5], [-1, 4], [-4, 3], [-7, 2]], 1);
       return { n, w: ['', 'Très présentes', 'Nombreuses', 'À surveiller', 'Peu présentes', 'Aucune connue'][n], s: b.especes.slice(0, 2).map((e) => e.nom).join(', ') || 'Aucune signalée dans le secteur' };
     }),
-    { k: 'Ciel nocturne', h: '#ciel', n: 0, w: 'Bientôt', s: 'Données Cerema à brancher' },
+    // Ciel : comparé aux communes de France dont la lumière est mesurable par satellite
+    ligne('Ciel nocturne', '#ciel', d.ciel, (b) => {
+      const p = b.pourcentage_communes_plus_lumineuses;
+      if (b.hors_detection) return { n: 5, w: 'Très sombre', s: 'Trop peu de lumière pour être mesurée par satellite' };
+      const n = palier(p, [[80, 5], [60, 4], [40, 3], [20, 2]], 1);
+      const depuis = eteintDepuis(b);
+      return { n, w: ['', 'Très éclairé', 'Éclairé', 'Moyen', 'Sombre', 'Très sombre'][n], s: depuis ? `Extinction probable en cœur de nuit depuis ${depuis.slice(0, 4)}` : `Plus sombre que ${p} % des communes éclairées` };
+    }),
   ];
 }
 
@@ -98,6 +144,9 @@ export function titreDuJour(d) {
     const a = secheresse(d.secheresse);
     signaux.push({ score: a.score, t: `Sécheresse : ${a.nom.toLowerCase()} sur la commune`, d: 'Des usages de l’eau sont limités par arrêté préfectoral. Le détail est sur VigiEau.' });
   }
+  const c = crues(d.crues), m = meteo(d.meteo);
+  if (c?.niveau > 1) signaux.push({ score: SCORE_COULEUR[c.niveau], t: `Vigilance crues ${COULEURS[c.niveau]} sur ${c.libelle}`, d: 'Éloignez-vous des cours d’eau. Le détail est sur vigicrues.gouv.fr.' });
+  if (m?.niveau > 1) signaux.push({ score: SCORE_COULEUR[m.niveau], t: `Vigilance météo ${COULEURS[m.niveau]} : ${liste(m.phenomenes)}`, d: 'Pour tout le département. Le détail et les conseils sont sur vigilance.meteofrance.fr.' });
   if (dispo(d.debit) && d.debit.pourcentage_normale !== null) {
     const b = d.debit, p = b.pourcentage_normale, m = MOIS[b.mois - 1], nom = b.libelle.split(' à ')[0];
     const detail = `Depuis le début du mois, le débit moyen est à ${p} % de la normale de ${m}.`;

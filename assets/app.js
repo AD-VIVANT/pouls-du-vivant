@@ -1,5 +1,5 @@
 // Lit data/<code_insee>.json et remplit la page. Aucun chiffre de la commune n'est écrit ici.
-import { bilan, titreDuJour, noteAnalyse, creuxOxygene, secheresse, menacees, debitEnHausse, dispo, nb, liste, MOIS } from './regles.js';
+import { bilan, titreDuJour, noteAnalyse, creuxOxygene, secheresse, menacees, debitEnHausse, crues, meteo, COULEURS, eteintDepuis, dispo, nb, liste, MOIS } from './regles.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -90,6 +90,21 @@ function invasives(b) {
 }
 
 /* ---------- Eau et alertes ---------- */
+const COULEUR_ALERTE = ['var(--mute)', 'var(--good)', '#e8a317', '#e06a12', '#c0271d'];
+const heure = (iso) => new Date(iso).toLocaleString('fr-FR', { weekday: 'long', hour: 'numeric', timeZone: 'Europe/Paris' });
+const encart = (titre, niveau, etat, detail) => `<div class="al" style="--c:${COULEUR_ALERTE[niveau]}"><b>${titre}</b><em>${etat}</em><small>${detail}</small></div>`;
+function alerteCrues(b) {
+  const lien = '<a href="https://www.vigicrues.gouv.fr/">vigicrues.gouv.fr</a>', c = crues(b);
+  if (!c) return encart('Crues', 0, 'Indisponible', `Pas de donnée récente. Consultez ${lien}.`);
+  return encart('Crues', c.niveau, `Vigilance ${COULEURS[c.niveau]}`, `${c.niveau > 1 ? 'Éloignez-vous des cours d’eau.' : 'Pas de crue annoncée.'} Rivières suivies : ${liste(b.troncons.map((t) => esc(t.libelle)))}. Source : ${lien}, relevé ${heure(b.collecte_le)}.`);
+}
+function alerteMeteo(b) {
+  const lien = '<a href="https://vigilance.meteofrance.fr/">vigilance.meteofrance.fr</a>', m = meteo(b);
+  if (!m) return encart('Vigilance météo', 0, 'Indisponible', `Pas de bulletin récent. Consultez ${lien}.`);
+  const quand = m.debut && new Date(m.debut) > Date.now() ? `à partir de ${heure(m.debut)}` : 'en ce moment';
+  return encart('Vigilance météo', m.niveau, `Vigilance ${COULEURS[m.niveau]}`, `${m.niveau > 1 ? `${majuscule(liste(m.phenomenes))}, ${quand}, dans le département.` : 'Pas de danger particulier annoncé dans le département.'} Source : ${lien}, bulletin de ${heure(b.bulletin)}.`);
+}
+
 const CLASSES = ['', ['Mauvais', '#b23a2b'], ['Médiocre', '#d9502f'], ['Moyen', '#b87900'], ['Bon', '#5fae6f'], ['Très bon', '#1f9a5a']];
 const PARAMS = [['nitrates', 'Nitrates (mg/L)', 1], ['oxygene', 'Oxygène (mg/L)', 1], ['phosphore_total', 'Phosphore total (mg/L)', 3], ['orthophosphates', 'Ortho&shy;phosphates (mg/L)', 2], ['temperature', 'Température (°C)', 1]];
 
@@ -150,8 +165,8 @@ function eau(d) {
     ? '<div class="al" style="--c:var(--mute)"><b>Sécheresse</b><em>Indisponible</em><small>VigiEau ne répond pas pour le moment. Consultez vigieau.gouv.fr.</small></div>'
     : `<div class="al" style="--c:${a ? 'var(--bad)' : 'var(--good)'}"><b>Sécheresse</b><em>${a ? a.nom : 'Aucune restriction'}</em><small>${a ? 'Des usages de l’eau sont limités. Détail sur vigieau.gouv.fr.' : 'Pas de restriction d’eau en vigueur sur la commune.'} Source : VigiEau, le ${jour(s.date_donnee)}${s.statut === 'cache' ? ' (dernière valeur connue)' : ''}.</small></div>`;
   panneaux += `<div class="panel" id="alertes"><h3 class="pt">Alertes</h3>${seche}
-    <div class="al" style="--c:var(--mute)"><b>Crues</b><em>Bientôt</em><small>La vigilance Vigicrues des rivières proches.</small></div>
-    <div class="al" style="--c:var(--mute)"><b>Vigilance météo</b><em>Bientôt</em><small>Orages, vent, canicule, grand froid : la vigilance Météo-France du département.</small></div></div>`;
+    ${alerteCrues(d.crues)}
+    ${alerteMeteo(d.meteo)}</div>`;
 
   remplir('eau', `<h2>${titre}</h2><p class="lede">${intro.join(' ')}</p><div class="two">${panneaux}</div>`);
   if (dispo(q) && $('o2')) dessiner('o2', (W) => dessinOxygene(W, q.stations.find((x) => x.parametres.oxygene).parametres.oxygene.serie));
@@ -226,6 +241,33 @@ function dessinDebit(W, t) {
   }).join('') + `<line x1="${pl}" x2="${W}" y1="${y(med)}" y2="${y(med)}" stroke="currentColor" stroke-dasharray="4 4" opacity=".7"/>${texte(pl + 4, pt + 8, `- - - médiane ${nb(med, 2)}`, 'start', 1)}`;
 }
 
+/* ---------- Ciel nocturne ---------- */
+function ciel(b) {
+  if (!dispo(b)) { $('ciel-commune').innerHTML = absent('Luminosité de la commune'); return; }
+  const depuis = eteintDepuis(b), p = b.pourcentage_communes_plus_lumineuses;
+  const baisse = b.moyenne_premiere_annee ? Math.round(100 * (b.moyenne_derniere_annee / b.moyenne_premiere_annee - 1)) : null;
+  const [debut, fin] = [b.serie[0][0].slice(0, 4), b.serie.at(-1)[0].slice(0, 4)];
+  const phrase = depuis ? `Le satellite détecte une probable extinction de l'éclairage public en cœur de nuit depuis ${moisAn(depuis)}.`
+    : b.hors_detection ? 'La commune émet trop peu de lumière pour que le satellite repère un changement d’éclairage.'
+    : b.renovations.length ? `Le satellite détecte une rénovation ou une extinction partielle de l'éclairage en ${moisAn(b.renovations.at(-1))}.`
+    : 'Le satellite ne détecte pas d’extinction de l’éclairage public en cœur de nuit.';
+  $('ciel-commune').innerHTML = `<p class="lede">${phrase}</p>
+    <div class="panel chart"><h3 class="pt">Lumière de la commune vue par satellite, la nuit</h3>
+    <div class="facts">${baisse === null || b.hors_detection ? '' : `<div><small>Entre ${debut} et ${fin}</small><b>${baisse > 0 ? '+' : baisse < 0 ? '−' : ''}${Math.abs(baisse)} %</b></div>`}${b.hors_detection ? '' : `<div><small>Plus sombre que</small><b>${p} % des communes éclairées</b></div>`}</div>
+    <svg id="lumiere" height="190" role="img" aria-label="Luminosité nocturne de la commune, mois par mois, de ${debut} à ${fin}"></svg>
+    ${source(b, 'Une valeur par mois, mesurée en cœur de nuit. Plus la courbe est basse, plus la nuit est noire. Les lignes verticales marquent les extinctions détectées.')}</div>`;
+  dessiner('lumiere', (W) => dessinLumiere(W, b));
+}
+function dessinLumiere(W, b) {
+  const H = 190, pl = 30, pr = 6, pt = 18, pb = 20, max = Math.max(1, ...b.serie.map((q) => q[1])) * 1.05;
+  const x = temps(b.serie, W, pl, pr), y = (v) => pt + (H - pt - pb) * (1 - v / max);
+  const pts = b.serie.map(([d, v]) => `${x(d).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+  const annees = [...new Set(b.serie.map((q) => Number(q[0].slice(0, 4))))].filter((a) => a % (W < 450 ? 3 : 2) === 0);
+  return lignesAxe(W - pr, y, graduations(0, max), pl, (v) => nb(v, max < 4 ? 1 : 0)) + annees.map((a) => texte(x(`${a}-01-01`), H - 5, a, a === Number(b.serie[0][0].slice(0, 4)) ? 'start' : 'middle')).join('')
+    + `<polygon points="${pl},${y(0)} ${pts} ${W - pr},${y(0)}" fill="#e8a317" opacity=".25"/><polyline points="${pts}" fill="none" stroke="#e8a317" stroke-width="2.5" stroke-linejoin="round"/>`
+    + b.extinctions.map((m) => `<line x1="${x(`${m}-01`)}" x2="${x(`${m}-01`)}" y1="${pt}" y2="${y(0)}" stroke="currentColor" stroke-dasharray="4 4" opacity=".7"/>${texte(x(`${m}-01`), pt - 6, `extinction ${m.slice(0, 4)}`, 'middle', 1)}`).join('');
+}
+
 /* ---------- Espaces naturels et gestes ---------- */
 const ARBRE = '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#123d30"/><path d="M22 9l9 14h-5l7 11H11l7-11h-5z" fill="#d9f27a"/></svg>';
 const VAGUE = '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#2f86ad"/><path d="M8 26c5-6 9 6 14 0s9 6 14 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
@@ -251,7 +293,7 @@ function agir(d) {
     [amphibiens.length, 'Garder les mares et les ornières', `${majuscule(liste(amphibiens.slice(0, 4)) || 'amphibiens')} en dépendent. Ne pas les combler, ne pas y mettre de poissons.`],
     [frelon, 'Signaler le frelon asiatique', 'Les nids se repèrent en hiver dans les arbres sans feuilles. Le signalement passe par la mairie ou la plateforme de votre département.'],
     [basses, 'Économiser l’eau', 'La rivière est basse pour la saison. Récupérer l’eau de pluie et pailler les massifs évite de puiser dans les ruisseaux et la nappe.'],
-    [true, 'Éteindre la nuit', 'Couper l’éclairage extérieur aide les papillons de nuit, les chauves-souris et les amphibiens qui se déplacent dans le noir.'],
+    [true, 'Éteindre la nuit', `${dispo(d.ciel) && eteintDepuis(d.ciel) ? 'L’éclairage public semble déjà s’éteindre en cœur de nuit : faites pareil chez vous. ' : ''}Couper l’éclairage extérieur aide les papillons de nuit, les chauves-souris et les amphibiens qui se déplacent dans le noir.`],
   ];
   remplir('agir', `<h2>Agir à mon échelle</h2><p class="lede">Des gestes choisis à partir de ce que montrent les données de la commune.</p><div class="acts">${gestes.filter((g) => g[0]).map(([, t, x]) => `<div class="act"><h3>${t}</h3><p>${esc(x)}</p></div>`).join('')}</div>`);
 }
@@ -275,6 +317,7 @@ try {
   especes(d.especes_menacees);
   invasives(d.invasives);
   eau(d);
+  ciel(d.ciel);
   espaces(d.espaces_naturels);
   agir(d);
   dessiner('stars', etoiles);

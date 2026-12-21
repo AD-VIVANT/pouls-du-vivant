@@ -8,6 +8,7 @@
       { "station": "05021750", "cours_eau": "Nauzon" }
     ],
     "nappe": { "code_bss": "07104X0502/F", "libelle": "La Parentie" },
+    "crues": [{ "troncon": "LA14", "libelle": "Bandiat et Tardoire" }],
     "exclusions": {
       "Parnassius apollo": "Papillon de montagne : une seule donnée dans le secteur, sans doute erronée"
     }

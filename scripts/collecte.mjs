@@ -249,6 +249,55 @@ async function blocSecheresse(commune) {
   return { date_donnee: AUJOURDHUI, restriction: zones.length > 0, zones, source: 'VigiEau' };
 }
 
+// Vigilance crues : 1 vert, 2 jaune, 3 orange, 4 rouge
+async function blocCrues(troncons) {
+  const carte = await interroger('https://www.vigicrues.gouv.fr/services/1/InfoVigiCru.geojson');
+  return {
+    date_donnee: AUJOURDHUI,
+    troncons: troncons.map(({ troncon, libelle }) => {
+      const niveau = Number(carte.features.find((f) => f.properties.CdEntCru === troncon)?.properties.NivInfViCr);
+      if (!(niveau >= 1 && niveau <= 4)) throw new Error(`niveau de crue illisible pour ${troncon}`);
+      return { troncon, libelle, niveau };
+    }),
+    source: 'Vigicrues',
+  };
+}
+
+// Vigilance météo du département : fichiers officiels de Météo-France, publiés sur data.gouv.fr
+// environ trois fois par jour. Mêmes couleurs que pour les crues.
+async function blocMeteo() {
+  const base = 'https://files.data.gouv.fr/meteofrance/data/vigilance';
+  const arbre = await interroger(`${base}/vigilance-hexagone-tree.json`);
+  // Le dernier bulletin : année / mois / jour / heure les plus récents qui contiennent la carte
+  const chemins = [];
+  for (const [a, lesMois] of Object.entries(arbre).filter(([a]) => Number(a) >= ANNEE - 1))
+    for (const [m, jours] of Object.entries(lesMois)) for (const [j, heures] of Object.entries(jours))
+      for (const [h, fichiers] of Object.entries(heures)) if (fichiers.includes('CDP_CARTE_EXTERNE.json')) chemins.push(`${a}/${m}/${j}/${h}`);
+  const { product } = await interroger(`${base}/metropole/${chemins.sort().at(-1)}/CDP_CARTE_EXTERNE.json`);
+  if (maintenant - new Date(product.update_time) > 30 * 36e5) throw new Error(`dernier bulletin trop ancien (${product.update_time})`);
+  const departement = insee.slice(0, 2);
+  const PHENOMENES = { 1: 'vent violent', 2: 'pluie et inondation', 3: 'orages', 4: 'crues', 5: 'neige et verglas', 6: 'canicule', 7: 'grand froid', 8: 'avalanches', 9: 'vagues et submersion' };
+  const alertes = [];
+  for (const periode of product.periods) {
+    const d = periode.timelaps.domain_ids.find((x) => x.domain_id === departement);
+    if (!d) throw new Error(`département ${departement} absent du bulletin`);
+    for (const p of d.phenomenon_items) {
+      const nom = PHENOMENES[p.phenomenon_id] ?? 'autre phénomène';
+      // Les crues n'ont pas toujours d'horaires : on prend alors toute la période.
+      const tranches = p.timelaps_items.length ? p.timelaps_items : [{ begin_time: periode.begin_validity_time, end_time: periode.end_validity_time, color_id: p.phenomenon_max_color_id }];
+      for (const t of tranches) if (t.color_id > 1) alertes.push({ phenomene: nom, niveau: t.color_id, debut: t.begin_time, fin: t.end_time });
+    }
+  }
+  return {
+    date_donnee: AUJOURDHUI, bulletin: product.update_time, departement,
+    valable_jusqu_a: product.periods.map((p) => p.end_validity_time).sort().at(-1),
+    alertes, source: 'Météo-France, Vigilance',
+  };
+}
+
+// Ciel nocturne : données annuelles, préparées sur PC par scripts/extraire-ciel.mjs
+const blocCiel = () => lireJson(`data/ref/ciel/${insee}.json`);
+
 async function blocEspaces(commune) {
   const types = { pnr: 'Parc naturel régional', znieff1: 'ZNIEFF de type 1', znieff2: 'ZNIEFF de type 2', 'natura-habitat': 'Natura 2000 (habitats)', 'natura-oiseaux': 'Natura 2000 (oiseaux)' };
   const listes = await Promise.all(Object.entries(types).map(async ([code, type]) => {
@@ -474,6 +523,9 @@ const blocs = {
   qualite: () => blocQualite(config.qualite),
   nappe: () => blocNappe(config.nappe),
   secheresse: () => blocSecheresse(commune),
+  crues: () => blocCrues(config.crues),
+  meteo: () => blocMeteo(),
+  ciel: () => blocCiel(),
   espaces_naturels: () => blocEspaces(commune),
   especes_menacees: () => blocEspeces(commune),
   invasives: () => blocInvasives(commune),
@@ -482,7 +534,7 @@ const blocs = {
 // Durée de validité de chaque bloc, en heures, pour --si-besoin (0 = à chaque passage).
 // Un peu moins d'un jour ou d'une semaine : l'heure de passage ne se décale pas.
 const VALIDITE = {
-  hauteur: 0, debit: 0, secheresse: 0,
+  hauteur: 0, debit: 0, secheresse: 0, crues: 0, meteo: 0, ciel: 0,
   qualite: 23, nappe: 23,
   espaces_naturels: 167, especes_menacees: 167, invasives: 167,
 };
