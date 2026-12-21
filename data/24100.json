@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T11:57:19.124Z",
+ "genere_le": "2026-12-21T12:08:46.337Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,7 +2914,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
   "unite": "mm",
@@ -3122,7 +3122,7 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
   "unite": "l/s",
@@ -3607,7 +3607,7 @@
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "date_donnee": "2025-12-11",
   "stations": [
    {
@@ -6069,7 +6069,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "code_bss": "07104X0502/F",
   "libelle": "La Parentie",
   "unite": "m sous le sol",
@@ -9166,7 +9166,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "date_donnee": "2026-12-21",
   "restriction": false,
   "zones": [],
@@ -9174,7 +9174,7 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "date_donnee": "2026-12-21",
   "espaces": [
    {
@@ -9201,7 +9201,7 @@
   "source": "IGN, API Carto Nature (données INPN)"
  },
  "especes_menacees": {
-  "statut": "ok",
+  "statut": "cache",
   "collecte_le": "2026-12-21T11:57:19.124Z",
   "date_donnee": "2026-12-21",
   "depuis": 2016,
@@ -11288,11 +11288,12 @@
    }
   ],
   "region": "Aquitaine",
-  "source": "Listes rouges nationales et régionales (UICN, MNHN et partenaires, via TAXREF) ; observations GBIF"
+  "source": "Listes rouges nationales et régionales (UICN, MNHN et partenaires, via TAXREF) ; observations GBIF",
+  "erreur": "HTTP 403 sur taxref.mnhn.fr"
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T11:57:19.124Z",
+  "collecte_le": "2026-12-21T12:08:46.337Z",
   "date_donnee": "2026-12-21",
   "especes": [
    {
