@@ -1,3 +1,6 @@
+/* Polices hébergées ici : rien n'est demandé à Google. Licence : SIL Open Font License 1.1 */
+@font-face{font-family:Fraunces;src:url(polices/fraunces.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:Inter;src:url(polices/inter.woff2) format("woff2");font-weight:400 600;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#f6f8f4,#0e1612);--card:light-dark(#fff,#16211b);--ink:light-dark(#15231c,#e7efe9);--mute:light-dark(#566a60,#9fb2a7);--line:light-dark(#dfe6df,#26352c);--forest:#123d30;--river:#2f86ad;--lime:#d9f27a;--vu:#d9502f;--nt:#e8a317;--lc:light-dark(#9bb8a6,#4f6f5d);--good:light-dark(#1f7a4a,#6fd39b);--bad:light-dark(#b23a2b,#ff8a78);--warn:light-dark(#9a6a00,#f2c14e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
