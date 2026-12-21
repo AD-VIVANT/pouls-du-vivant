@@ -1,0 +1,15 @@
+{
+  "24100": {
+    "nom": "Champniers-et-Reilhac",
+    "hauteur": { "station": "R104000101", "libelle": "Le Trieux à Bussière-Badil" },
+    "debit": { "station": "R103001001", "libelle": "La Tardoire à Maisonnais-sur-Tardoire" },
+    "qualite": [
+      { "station": "05021800", "cours_eau": "Trieux" },
+      { "station": "05021750", "cours_eau": "Nauzon" }
+    ],
+    "nappe": { "code_bss": "07104X0502/F", "libelle": "La Parentie" },
+    "exclusions": {
+      "Parnassius apollo": "Papillon de montagne : une seule donnée dans le secteur, sans doute erronée"
+    }
+  }
+}

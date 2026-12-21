@@ -1,0 +1,8 @@
+# Notes de travail : restent sur ce PC, jamais publiées
+BRIEF.md
+prototype.html
+.claude/
+
+# Fichiers temporaires
+*.tmp
+_site/

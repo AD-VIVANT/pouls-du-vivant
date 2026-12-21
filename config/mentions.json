@@ -1,0 +1,16 @@
+{
+  "especes": {
+    "Ophrys iricolor": "Une seule donnée, à confirmer",
+    "Margaritifera margaritifera": "En partie réintroduite sur la haute Dronne",
+    "Agrostemma githago": "Peut venir de mélanges de fleurs semés",
+    "Cyanus segetum": "Peut venir de mélanges de fleurs semés",
+    "Glebionis segetum": "Peut venir de mélanges de fleurs semés"
+  },
+  "exclusions": {
+    "Medicago sativa": "La luzerne vue sur le terrain est presque toujours cultivée ; la liste d'Aquitaine vise la plante sauvage"
+  },
+  "espaces": {
+    "720012831": "Vallées du réseau hydrographique de la Tardoire et du Trieux",
+    "740030033": "Ruisseau de Nauzon"
+  }
+}

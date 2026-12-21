@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Adresse provisoire : pas dans les moteurs de recherche. Ligne à retirer au lancement (étape 6). -->
+<meta name="robots" content="noindex">
+<title>Pouls du Vivant</title>
+<meta name="description" content="L'état de la nature dans votre commune, mis à jour automatiquement, chaque chiffre relié à sa source.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="w">
+    <div class="brand"><b>Pouls du Vivant</b><span id="commune">Nature à ma porte</span></div>
+    <svg class="ecg" viewBox="0 0 1000 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 H300 l14 -6 l10 6 h30 l10 -22 l12 40 l10 -24 l8 6 h40 l16 -8 l14 8 H1000"/></svg>
+    <div class="hgrid">
+      <div>
+        <h1 id="headline">Chargement des données…</h1>
+        <p class="sub1" id="subline"></p>
+        <p class="maj" id="maj"></p>
+      </div>
+      <div class="health">
+        <h2>Bilan de santé de la commune</h2>
+        <p class="d">De « très mauvais » à « très bon ». Touchez une ligne pour le détail.</p>
+        <div id="vitals"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Rubriques"><div class="w">
+  <a href="#especes">Espèces menacées</a><a href="#invasives">Invasives</a><a href="#eau">Eau</a><a href="#alertes">Alertes</a><a href="#ciel">Ciel nocturne</a><a href="#espaces">Espaces naturels</a><a href="#agir">Agir</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main>
+<section id="especes"><div class="w"></div></section>
+<section id="invasives"><div class="w"></div></section>
+<section id="eau"><div class="w"></div></section>
+
+<section id="ciel"><div class="w">
+  <h2>Ciel nocturne</h2>
+  <p class="lede">Pour chaque commune, le Cerema publie la luminosité vue par satellite de 2014 à 2025 et détecte si l'éclairage public s'éteint la nuit. La courbe de la commune arrive bientôt.</p>
+  <div class="sky">
+    <svg id="stars" aria-hidden="true"></svg>
+    <h3>En attendant, la situation en France</h3>
+    <div class="n">
+      <div><b>72 %</b><span>du territoire hexagonal exposé à une forte pollution lumineuse en cœur de nuit (2023)</span></div>
+      <div><b>−19 %</b><span>d'exposition entre 2014 et 2023, grâce aux extinctions nocturnes</span></div>
+    </div>
+  </div>
+  <p class="src">Sources : SDES et OFB, données DarkSkyLab ; Cerema, cartographie nationale des pratiques d'éclairage nocturne (2026).</p>
+</div></section>
+
+<section id="espaces"><div class="w"></div></section>
+<section id="agir"><div class="w"></div></section>
+
+<section id="sources"><div class="w">
+  <h2>Sources</h2>
+  <ul>
+    <li><a href="https://uicn.fr/wp-content/uploads/2026/09/Liste-rouge-reptiles-amphibiens-france-hexagonale.pdf">UICN France – Liste rouge reptiles et amphibiens de France hexagonale (2026)</a></li>
+    <li><a href="https://uicn.fr/liste-rouge-france/">UICN France – Listes rouges nationales</a> et listes rouges régionales d'Aquitaine (FAUNA, CBN Sud-Atlantique, CEN et LPO Aquitaine), via <a href="https://taxref.mnhn.fr/">TAXREF (MNHN)</a></li>
+    <li><a href="https://www.gbif.org/">GBIF</a> (observations naturalistes)</li>
+    <li><a href="https://hubeau.eaufrance.fr/page/api-qualite-cours-deau">Hub'Eau – Qualité des cours d'eau</a>, <a href="https://hubeau.eaufrance.fr/page/api-hydrometrie">Hydrométrie</a> et <a href="https://hubeau.eaufrance.fr/page/api-piezometrie">Piézométrie</a></li>
+    <li><a href="https://vigieau.gouv.fr/">VigiEau</a> (restrictions sécheresse)</li>
+    <li><a href="https://apicarto.ign.fr/">IGN – API Carto Nature</a> (données INPN)</li>
+    <li><a href="https://geo.api.gouv.fr/">API Découpage administratif</a> (commune)</li>
+    <li><a href="https://www.statistiques.developpement-durable.gouv.fr/la-pollution-lumineuse-en-france-en-2023-0">SDES – La pollution lumineuse en France en 2023</a></li>
+    <li><a href="https://www.data.gouv.fr/datasets/cartographie-nationale-des-pratiques-declairage-nocturne">Cerema – Pratiques d'éclairage nocturne</a> (à intégrer)</li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="w" id="pied">Pouls du Vivant</div></footer>
+</body>
+</html>

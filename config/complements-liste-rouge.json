@@ -1,0 +1,6 @@
+{
+  "remarque": "Espèces dont le statut national est absent de l'API TAXREF (constaté le 21 décembre 2026). Statut repris de la maquette, qui cite la liste rouge UICN 2016.",
+  "source": "UICN France, MNHN, LPO, SEOF et ONCFS. 2016. Liste rouge des oiseaux de France métropolitaine",
+  "colonnes": ["cd_nom", "latin", "nom", "statut", "groupe"],
+  "especes": [[199425, "Saxicola rubicola", "Tarier pâtre", "NT", "Oiseau"]]
+}
