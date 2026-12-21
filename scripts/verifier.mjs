@@ -15,8 +15,8 @@ function comparer(titre, attendus, serie, tolerance = 0) {
   for (const [k, v] of ecarts) console.log(`        ${k} : maquette ${v}, script ${m.get(k) ?? 'absent'}`);
 }
 
-const trieux = d.qualite.stations.find((s) => s.cours_eau === 'Trieux').parametres;
-const nauzon = d.qualite.stations.find((s) => s.cours_eau === 'Nauzon').parametres;
+const trieux = d.qualite.stations.find((s) => s.cours_eau === 'Le Trieux').parametres;
+const nauzon = d.qualite.stations.find((s) => s.cours_eau === 'Le Nauzon').parametres;
 comparer('Oxygène du Trieux', tableau('o2'), trieux.oxygene.serie, 0.005);
 comparer('Hauteur du Trieux', tableau('tr').map(([j, v]) => [new Date(Date.UTC(2026, 10, j)).toISOString().slice(0, 10), v]), d.hauteur.serie_max_jour);
 comparer('Débits de décembre', tableau('dec').filter(([a]) => a < 2026), d.debit.historique_meme_mois);

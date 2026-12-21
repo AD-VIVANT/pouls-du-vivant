@@ -4,7 +4,11 @@
 
 export const nb = (v, dec = 0) => v.toLocaleString('fr-FR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
 export const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-export const dispo = (bloc) => bloc && bloc.statut !== 'indisponible';
+export const dispo = (bloc) => bloc && !['indisponible', 'sans_station'].includes(bloc.statut);
+const sansStation = (bloc) => bloc?.statut === 'sans_station';
+export const deMois = (m) => (/^[ao]/.test(m) ? `d’${m}` : `de ${m}`);
+// « Le Trieux » au milieu d'une phrase devient « le Trieux »
+export const milieu = (nom) => nom.replace(/^(Le|La|Les|L['’])(?=\s|\S)/, (a) => a.toLowerCase());
 export const liste = (mots) => (mots.length < 2 ? mots.join('') : `${mots.slice(0, -1).join(', ')} et ${mots.at(-1)}`);
 // Premier palier atteint : palier(44, [[90, 5], [75, 4], [50, 3], [25, 2]], 1) -> 2
 const palier = (v, paliers, sinon) => paliers.find(([min]) => v >= min)?.[1] ?? sinon;
@@ -74,7 +78,7 @@ function noteAlertes(d) {
     ...(c?.niveau > 1 ? [{ n: NOTE_COULEUR[c.niveau], t: `crues (${COULEURS[c.niveau].replace('verte', 'vert')})` }] : []),
     ...(m?.niveau > 1 ? [{ n: NOTE_COULEUR[m.niveau], t: `${liste(m.phenomenes)} (${COULEURS[m.niveau]})` }] : []),
   ];
-  const absentes = [[dispo(d.secheresse), 'sécheresse'], [c, 'crues'], [m, 'météo']].filter(([ok]) => !ok).map(([, t]) => t);
+  const absentes = [[dispo(d.secheresse), 'sécheresse'], [c || sansStation(d.crues), 'crues'], [m, 'météo']].filter(([ok]) => !ok).map(([, t]) => t);
   const manque = absentes.length ? `Indisponible : ${absentes.join(', ')}` : '';
   const n = Math.min(5, ...actives.map((a) => a.n));
   const base = { k: 'Alertes', h: '#alertes' };
@@ -86,7 +90,7 @@ function noteAlertes(d) {
   return { ...base, n: 5, w: 'Rien en cours', s: 'Ni sécheresse, ni crue, ni vigilance météo' };
 }
 
-const ligne = (k, h, bloc, calcul) => ({ k, h, ...(dispo(bloc) ? calcul(bloc) : { n: 0, w: 'Indisponible', s: 'La source ne répond pas pour le moment' }) });
+const ligne = (k, h, bloc, calcul) => ({ k, h, ...(dispo(bloc) ? calcul(bloc) : sansStation(bloc) ? { n: 0, w: 'Non mesuré', s: 'Pas de station de mesure assez proche' } : { n: 0, w: 'Indisponible', s: 'La source ne répond pas pour le moment' }) });
 
 // Mois de la dernière extinction détectée, si elle n'a pas été abandonnée depuis ; sinon null
 export function eteintDepuis(b) {
@@ -94,9 +98,19 @@ export function eteintDepuis(b) {
   return derniere && !b.abandons.some((a) => a > derniere) ? derniere : null;
 }
 
+// Part (en %) des vertébrés vus dans le secteur qui sont menacés en France.
+// Une part et non un nombre : sinon une commune très observée aurait une moins bonne note qu'une commune
+// où personne ne regarde. Statuts nationaux seulement : les listes régionales ne couvrent pas les mêmes groupes partout.
+const MINIMUM_VERTEBRES = 50;
+export function partMenacee(b) {
+  const total = Object.values(b.vertebres_connus ?? {}).reduce((a, n) => a + n, 0);
+  if (total < MINIMUM_VERTEBRES) return null;
+  return (100 * b.especes.filter((e) => e.groupe in b.vertebres_connus && ['CR', 'EN', 'VU'].includes(e.statut_france)).length) / total;
+}
+
 export function bilan(d) {
   return [
-    ligne('Ruisseaux (qualité)', '#eau', d.qualite, (q) => {
+    ligne('Qualité des cours d’eau', '#eau', d.qualite, (q) => {
       const n = noteRuisseaux(q);
       const nitrates = q.stations.every((s) => !s.parametres.nitrates || noteAnalyse('nitrates', s.parametres.nitrates.valeur) === 5);
       return { n, w: ['', 'Mauvaise', 'Médiocre', 'Moyenne', 'Bonne', 'Très bonne'][n], s: `${nitrates ? 'Nitrates très bas' : 'Nitrates à surveiller'}${creuxOxygene(q).length ? ', oxygène qui baisse l’été' : ''}` };
@@ -115,9 +129,9 @@ export function bilan(d) {
     }),
     noteAlertes(d),
     ligne('Espèces menacées', '#especes', d.especes_menacees, (b) => {
-      // Seuils doublés le 21 décembre 2026, quand les listes régionales ont été ajoutées aux nationales
-      const m = menacees(b).length;
-      const n = palier(-m, [[0, 5], [-9, 4], [-19, 3], [-59, 2]], 1);
+      const m = menacees(b).length, part = partMenacee(b);
+      if (part === null) return { n: 0, w: 'Peu observé', s: 'Trop peu d’observations pour donner une note' };
+      const n = palier(-part, [[0, 5], [-4, 4], [-8, 3], [-16, 2]], 1);
       return { n, w: ['', 'Très préoccupant', 'Préoccupant', 'À surveiller', 'Plutôt bon', 'Bon'][n], s: `${m} menacées et ${b.especes.length - m} quasi menacées autour` };
     }),
     ligne('Espèces invasives', '#invasives', d.invasives, (b) => {
@@ -130,7 +144,7 @@ export function bilan(d) {
       if (b.hors_detection) return { n: 5, w: 'Très sombre', s: 'Trop peu de lumière pour être mesurée par satellite' };
       const n = palier(p, [[80, 5], [60, 4], [40, 3], [20, 2]], 1);
       const depuis = eteintDepuis(b);
-      return { n, w: ['', 'Très éclairé', 'Éclairé', 'Moyen', 'Sombre', 'Très sombre'][n], s: depuis ? `Extinction probable en cœur de nuit depuis ${depuis.slice(0, 4)}` : `Plus sombre que ${p} % des communes éclairées` };
+      return { n, w: ['', 'Très éclairé', 'Éclairé', 'Moyen', 'Sombre', 'Très sombre'][n], s: depuis ? `Extinction probable en cœur de nuit depuis ${depuis.slice(0, 4)}` : p < 50 ? `Plus éclairé que ${100 - p} % des communes éclairées` : `Plus sombre que ${p} % des communes éclairées` };
     }),
   ];
 }
@@ -149,14 +163,14 @@ export function titreDuJour(d) {
   if (m?.niveau > 1) signaux.push({ score: SCORE_COULEUR[m.niveau], t: `Vigilance météo ${COULEURS[m.niveau]} : ${liste(m.phenomenes)}`, d: 'Pour tout le département. Le détail et les conseils sont sur vigilance.meteofrance.fr.' });
   if (dispo(d.debit) && d.debit.pourcentage_normale !== null) {
     const b = d.debit, p = b.pourcentage_normale, m = MOIS[b.mois - 1], nom = b.libelle.split(' à ')[0];
-    const detail = `Depuis le début du mois, le débit moyen est à ${p} % de la normale de ${m}.`;
-    if (p < 25) signaux.push({ score: 0.75, t: `${nom} est presque à sec pour un mois de ${m}`, d: detail });
-    else if (p < 50) signaux.push({ score: 0.45, t: `${nom} ${debitEnHausse(b) ? 'remonte, mais reste basse' : 'est basse'} pour un mois de ${m}`, d: detail });
+    const detail = `Depuis le début du mois, le débit moyen est à ${p} % de la normale ${deMois(m)}.`;
+    if (p < 25) signaux.push({ score: 0.75, t: `${nom} est presque à sec pour un mois ${deMois(m)}`, d: detail });
+    else if (p < 50) signaux.push({ score: 0.45, t: `${nom} ${debitEnHausse(b) ? 'remonte, mais coule encore peu' : 'coule peu'} pour un mois ${deMois(m)}`, d: detail });
     else if (p > 200) signaux.push({ score: 0.6, t: `${nom} coule bien plus fort que d’habitude`, d: detail });
   }
   if (dispo(d.nappe) && d.nappe.meme_jour_annees_precedentes.length >= 10) {
     const total = d.nappe.meme_jour_annees_precedentes.length;
-    if (d.nappe.annees_nappe_plus_haute === total) signaux.push({ score: 0.7, t: 'La nappe n’a jamais été aussi basse à cette date', d: `${nb(d.nappe.profondeur, 2)} m sous le sol, contre ${nb(d.nappe.mediane_meme_jour, 2)} m d’habitude.` });
+    if (d.nappe.annees_nappe_plus_haute === total) signaux.push({ score: 0.7, t: `La nappe n’a jamais été aussi basse à cette date depuis ${d.nappe.suivi_depuis.slice(0, 4)}`, d: `${nb(d.nappe.profondeur, 2)} m sous le sol, contre ${nb(d.nappe.mediane_meme_jour, 2)} m d’habitude.` });
   }
   if (dispo(d.especes_menacees)) {
     const e = d.especes_menacees, sures = menacees(e).filter((x) => x.nom && !x.note);
@@ -169,7 +183,7 @@ export function titreDuJour(d) {
     const creux = creuxOxygene(d.qualite);
     if (creux.length) {
       const c = creux.reduce((a, b) => (b.valeur < a.valeur ? b : a));
-      signaux.push({ score: 0.5, t: 'Nos ruisseaux manquent d’oxygène l’été', d: `Le plus bas : ${nb(c.valeur, 1)} mg/L sur le ${c.cours_eau} en ${MOIS[Number(c.date.slice(5, 7)) - 1]} ${c.date.slice(0, 4)}.` });
+      signaux.push({ score: 0.5, t: 'Nos cours d’eau manquent d’oxygène l’été', d: `Le plus bas : ${nb(c.valeur, 1)} mg/L dans ${milieu(c.cours_eau)} en ${MOIS[Number(c.date.slice(5, 7)) - 1]} ${c.date.slice(0, 4)}.` });
     }
   }
   const meilleur = signaux.sort((a, b) => b.score - a.score)[0];

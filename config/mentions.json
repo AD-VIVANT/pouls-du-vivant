@@ -1,7 +1,5 @@
 {
   "especes": {
-    "Ophrys iricolor": "Une seule donnée, à confirmer",
-    "Margaritifera margaritifera": "En partie réintroduite sur la haute Dronne",
     "Agrostemma githago": "Peut venir de mélanges de fleurs semés",
     "Cyanus segetum": "Peut venir de mélanges de fleurs semés",
     "Glebionis segetum": "Peut venir de mélanges de fleurs semés"
@@ -11,6 +9,9 @@
   },
   "espaces": {
     "720012831": "Vallées du réseau hydrographique de la Tardoire et du Trieux",
-    "740030033": "Ruisseau de Nauzon"
+    "740030033": "Ruisseau de Nauzon",
+    "720012830": "Vallées du réseau hydrographique du Bandiat",
+    "740120214": "Zones humides de Grossereix et tourbière de Bouty",
+    "740120230": "Bois du Grand Beaune"
   }
 }

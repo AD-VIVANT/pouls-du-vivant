@@ -123,3 +123,13 @@ h3.pt{font-size:19px;margin-bottom:8px}
 .grp summary{cursor:pointer;font-weight:600;padding:10px 0}
 .s small,.s i{display:block}
 #ciel-commune{margin-bottom:16px}
+/* Recherche de commune */
+#chercher{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px;font-size:14px}
+#chercher[hidden],#complete[hidden]{display:none}
+#chercher input{font:inherit;font-size:16px;padding:7px 12px;border-radius:99px;border:1px solid #2c5a4a;background:#fff;color:#15231c;width:min(100%,220px)}
+#chercher button{font:inherit;font-weight:600;padding:8px 16px;border-radius:99px;border:0;background:#d9f27a;color:#123d30;cursor:pointer}
+#chercher output:not(:empty){flex-basis:100%}
+#code-mairie{width:100%;font:13px/1.5 ui-monospace,Consolas,monospace;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);resize:vertical}
+/* Version pour le site d'une mairie (?embed=1) */
+#complete{display:inline-block;margin-top:14px;font-weight:600;padding:9px 18px;border-radius:99px;background:#d9f27a;color:#123d30;text-decoration:none}
+.embed nav,.embed main,.embed footer,.embed #chercher,.embed .ecg{display:none}

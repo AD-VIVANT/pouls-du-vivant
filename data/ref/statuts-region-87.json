@@ -1,0 +1,5907 @@
+{
+ "version": 3,
+ "date_collecte": "2026-12-21T12:26:56.802Z",
+ "non_reliees": 14,
+ "especes": [
+  {
+   "cd_nom": 2891,
+   "latin": "Accipiter gentilis",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480589
+  },
+  {
+   "cd_nom": 79921,
+   "latin": "Achillea ptarmica",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3120333
+  },
+  {
+   "cd_nom": 80034,
+   "latin": "Aconitum lycoctonum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3033675
+  },
+  {
+   "cd_nom": 4187,
+   "latin": "Acrocephalus schoenobaenus",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2493129
+  },
+  {
+   "cd_nom": 4195,
+   "latin": "Acrocephalus scirpaceus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2493118
+  },
+  {
+   "cd_nom": 80137,
+   "latin": "Actaea spicata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5371473
+  },
+  {
+   "cd_nom": 80155,
+   "latin": "Adenocarpus complicatus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2951647
+  },
+  {
+   "cd_nom": 80183,
+   "latin": "Adenostyles alliariae",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3133702
+  },
+  {
+   "cd_nom": 3533,
+   "latin": "Aegolius funereus",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5739298
+  },
+  {
+   "cd_nom": 80317,
+   "latin": "Buglossoides purpurocaerulea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4063960
+  },
+  {
+   "cd_nom": 200336,
+   "latin": "Aesalus scarabaeoides",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4425589
+  },
+  {
+   "cd_nom": 65456,
+   "latin": "Aeshna affinis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1425203
+  },
+  {
+   "cd_nom": 199909,
+   "latin": "Aeshna isoceles",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4513948
+  },
+  {
+   "cd_nom": 65425,
+   "latin": "Aeshna juncea",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1425221
+  },
+  {
+   "cd_nom": 80546,
+   "latin": "Agrostemma githago",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3085368
+  },
+  {
+   "cd_nom": 80978,
+   "latin": "Ajuga chamaepitys",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2927080
+  },
+  {
+   "cd_nom": 80980,
+   "latin": "Ajuga genevensis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2927079
+  },
+  {
+   "cd_nom": 80988,
+   "latin": "Ajuga pyramidalis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8429926
+  },
+  {
+   "cd_nom": 3571,
+   "latin": "Alcedo atthis",
+   "statut": "NT",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2475532
+  },
+  {
+   "cd_nom": 81263,
+   "latin": "Alisma lanceolatum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2865125
+  },
+  {
+   "cd_nom": 81369,
+   "latin": "Allium ericetorum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2855733
+  },
+  {
+   "cd_nom": 81543,
+   "latin": "Allium victorialis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2857132
+  },
+  {
+   "cd_nom": 81610,
+   "latin": "Alopecurus aequalis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5290083
+  },
+  {
+   "cd_nom": 66967,
+   "latin": "Alosa alosa",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2412685
+  },
+  {
+   "cd_nom": 241792,
+   "latin": "Altica aenescens",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4462353
+  },
+  {
+   "cd_nom": 81878,
+   "latin": "Alyssum alyssoides",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3044855
+  },
+  {
+   "cd_nom": 82103,
+   "latin": "Amelanchier ovalis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3023878
+  },
+  {
+   "cd_nom": 240346,
+   "latin": "Ampedus cardinalis",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4429444
+  },
+  {
+   "cd_nom": 240349,
+   "latin": "Ampedus elegantulus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4429464
+  },
+  {
+   "cd_nom": 82282,
+   "latin": "Anacamptis coriophora",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2808461
+  },
+  {
+   "cd_nom": 82283,
+   "latin": "Anacamptis laxiflora",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2808426
+  },
+  {
+   "cd_nom": 1958,
+   "latin": "Anas crecca",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8214667
+  },
+  {
+   "cd_nom": 82420,
+   "latin": "Andromeda polifolia",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5333413
+  },
+  {
+   "cd_nom": 66832,
+   "latin": "Anguilla anguilla",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5212973
+  },
+  {
+   "cd_nom": 82758,
+   "latin": "Bromus tectorum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2703746
+  },
+  {
+   "cd_nom": 82783,
+   "latin": "Anogramma leptophylla",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5566022
+  },
+  {
+   "cd_nom": 82796,
+   "latin": "Antennaria dioica",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5385604
+  },
+  {
+   "cd_nom": 82903,
+   "latin": "Anthericum liliago",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2773902
+  },
+  {
+   "cd_nom": 82909,
+   "latin": "Anthericum ramosum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2773942
+  },
+  {
+   "cd_nom": 82916,
+   "latin": "Anthoxanthum aristatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2705972
+  },
+  {
+   "cd_nom": 82931,
+   "latin": "Anthriscus caucalis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5371743
+  },
+  {
+   "cd_nom": 3726,
+   "latin": "Anthus pratensis",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2490266
+  },
+  {
+   "cd_nom": 83001,
+   "latin": "Antinoria agrostidea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4133153
+  },
+  {
+   "cd_nom": 83528,
+   "latin": "Arctostaphylos uva-ursi",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2882580
+  },
+  {
+   "cd_nom": 2504,
+   "latin": "Casmerodius albus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9752617
+  },
+  {
+   "cd_nom": 2508,
+   "latin": "Ardea purpurea",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480934
+  },
+  {
+   "cd_nom": 83756,
+   "latin": "Deschampsia setacea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4142609
+  },
+  {
+   "cd_nom": 83809,
+   "latin": "Armeria arenaria",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 11310169
+  },
+  {
+   "cd_nom": 83874,
+   "latin": "Arnica montana",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5405976
+  },
+  {
+   "cd_nom": 83890,
+   "latin": "Arnoseris minima",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3087403
+  },
+  {
+   "cd_nom": 241762,
+   "latin": "Arrhenocoela lineata",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4462719
+  },
+  {
+   "cd_nom": 3522,
+   "latin": "Asio otus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2497306
+  },
+  {
+   "cd_nom": 143985,
+   "latin": "Asplenium adiantum-nigrum subsp. silesiacum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 84511,
+   "latin": "Asplenium obovatum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7310610
+  },
+  {
+   "cd_nom": 131858,
+   "latin": "Asplenium trichomanes subsp. pachyrachis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 84843,
+   "latin": "Astragalus glycyphyllos",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5346998
+  },
+  {
+   "cd_nom": 84936,
+   "latin": "Astrantia major",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034915
+  },
+  {
+   "cd_nom": 85017,
+   "latin": "Silene armeria",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 85152,
+   "latin": "Atropa bella-donna",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3802655
+  },
+  {
+   "cd_nom": 1991,
+   "latin": "Aythya ferina",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2498255
+  },
+  {
+   "cd_nom": 1991,
+   "latin": "Aythya ferina",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2498255
+  },
+  {
+   "cd_nom": 14570,
+   "latin": "Bagous frit",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8010325
+  },
+  {
+   "cd_nom": 14615,
+   "latin": "Bagous lutosus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1244391
+  },
+  {
+   "cd_nom": 14623,
+   "latin": "Bagous lutulentus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8202450
+  },
+  {
+   "cd_nom": 14621,
+   "latin": "Bagous puncticollis",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1244431
+  },
+  {
+   "cd_nom": 14627,
+   "latin": "Bagous robustus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1244532
+  },
+  {
+   "cd_nom": 242375,
+   "latin": "Bagous rufimanus",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8132952
+  },
+  {
+   "cd_nom": 85486,
+   "latin": "Baldellia ranunculoides",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2864546
+  },
+  {
+   "cd_nom": 85704,
+   "latin": "Parentucellia viscosa",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7733140
+  },
+  {
+   "cd_nom": 85774,
+   "latin": "Berberis vulgaris",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3033894
+  },
+  {
+   "cd_nom": 85978,
+   "latin": "Bidens radiata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5392145
+  },
+  {
+   "cd_nom": 86083,
+   "latin": "Bituminaria bituminosa",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2952882
+  },
+  {
+   "cd_nom": 994837,
+   "latin": "Chenopodium bonus-henricus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8044896
+  },
+  {
+   "cd_nom": 86136,
+   "latin": "Bombycilaena erecta",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3088395
+  },
+  {
+   "cd_nom": 86183,
+   "latin": "Botrychium lunaria",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2650165
+  },
+  {
+   "cd_nom": 65412,
+   "latin": "Boyeria irene",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1425137
+  },
+  {
+   "cd_nom": 416834,
+   "latin": "Brachygonus dubius",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428690
+  },
+  {
+   "cd_nom": 240409,
+   "latin": "Brachygonus megerlei",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428738
+  },
+  {
+   "cd_nom": 240410,
+   "latin": "Brachygonus ruficeps",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428740
+  },
+  {
+   "cd_nom": 86288,
+   "latin": "Brachypodium phoenicoides",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5290144
+  },
+  {
+   "cd_nom": 65415,
+   "latin": "Brachytron pratense",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1425146
+  },
+  {
+   "cd_nom": 86492,
+   "latin": "Briza minor",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2702793
+  },
+  {
+   "cd_nom": 86537,
+   "latin": "Bromus arvensis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2703705
+  },
+  {
+   "cd_nom": 86761,
+   "latin": "Bromus squarrosus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2703700
+  },
+  {
+   "cd_nom": 3493,
+   "latin": "Bubo bubo",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5959092
+  },
+  {
+   "cd_nom": 2489,
+   "latin": "Bubulcus ibis",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480830
+  },
+  {
+   "cd_nom": 86890,
+   "latin": "Buglossoides arvensis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2925901
+  },
+  {
+   "cd_nom": 86983,
+   "latin": "Bunium bulbocastanum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034501
+  },
+  {
+   "cd_nom": 87027,
+   "latin": "Bupleurum baldense",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3639903
+  },
+  {
+   "cd_nom": 87095,
+   "latin": "Bupleurum rotundifolium",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034554
+  },
+  {
+   "cd_nom": 3120,
+   "latin": "Burhinus oedicnemus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2482100
+  },
+  {
+   "cd_nom": 87212,
+   "latin": "Calamagrostis arundinacea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4109084
+  },
+  {
+   "cd_nom": 87227,
+   "latin": "Calamagrostis epigejos",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6431455
+  },
+  {
+   "cd_nom": 87478,
+   "latin": "Callitriche palustris",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5372484
+  },
+  {
+   "cd_nom": 65076,
+   "latin": "Calopteryx haemorrhoidalis",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1427008
+  },
+  {
+   "cd_nom": 65095,
+   "latin": "Calopteryx xanthostoma",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1427020
+  },
+  {
+   "cd_nom": 87636,
+   "latin": "Campanula erinus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5409852
+  },
+  {
+   "cd_nom": 87693,
+   "latin": "Campanula persicifolia",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5411475
+  },
+  {
+   "cd_nom": 242503,
+   "latin": "Camptorhinus statua",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1200918
+  },
+  {
+   "cd_nom": 87892,
+   "latin": "Cardamine amara",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3046044
+  },
+  {
+   "cd_nom": 87925,
+   "latin": "Cardamine heptaphylla",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3045634
+  },
+  {
+   "cd_nom": 11487,
+   "latin": "Cardiophorus gramineus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4429138
+  },
+  {
+   "cd_nom": 4583,
+   "latin": "Carduelis carduelis",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2494686
+  },
+  {
+   "cd_nom": 132605,
+   "latin": "Carduus vivariensis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4210773
+  },
+  {
+   "cd_nom": 88167,
+   "latin": "Carduus nutans",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8185959
+  },
+  {
+   "cd_nom": 88191,
+   "latin": "Carduus pycnocephalus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3114667
+  },
+  {
+   "cd_nom": 88207,
+   "latin": "Carduus tenuiflorus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3114627
+  },
+  {
+   "cd_nom": 88385,
+   "latin": "Carex binervis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2723521
+  },
+  {
+   "cd_nom": 88387,
+   "latin": "Carex bohemica",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2728048
+  },
+  {
+   "cd_nom": 88465,
+   "latin": "Carex depauperata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 10960168
+  },
+  {
+   "cd_nom": 88468,
+   "latin": "Carex diandra",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2723156
+  },
+  {
+   "cd_nom": 88470,
+   "latin": "Carex digitata",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2727038
+  },
+  {
+   "cd_nom": 88478,
+   "latin": "Carex disticha",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2725082
+  },
+  {
+   "cd_nom": 88491,
+   "latin": "Carex elata",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2724729
+  },
+  {
+   "cd_nom": 88493,
+   "latin": "Carex elongata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2723188
+  },
+  {
+   "cd_nom": 88582,
+   "latin": "Carex humilis",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2723953
+  },
+  {
+   "cd_nom": 88614,
+   "latin": "Carex lasiocarpa",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2728531
+  },
+  {
+   "cd_nom": 88762,
+   "latin": "Carex pauciflora",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2727907
+  },
+  {
+   "cd_nom": 88774,
+   "latin": "Carex pilosa",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2727195
+  },
+  {
+   "cd_nom": 88788,
+   "latin": "Carex praecox",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2724120
+  },
+  {
+   "cd_nom": 88794,
+   "latin": "Carex pseudocyperus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2722760
+  },
+  {
+   "cd_nom": 88802,
+   "latin": "Carex pulicaris",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2726956
+  },
+  {
+   "cd_nom": 88833,
+   "latin": "Carex riparia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2718117
+  },
+  {
+   "cd_nom": 88893,
+   "latin": "Carex strigosa",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2723315
+  },
+  {
+   "cd_nom": 88916,
+   "latin": "Carex tomentosa",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8346717
+  },
+  {
+   "cd_nom": 88927,
+   "latin": "Carex umbrosa",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2729177
+  },
+  {
+   "cd_nom": 89232,
+   "latin": "Carthamus lanatus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3138230
+  },
+  {
+   "cd_nom": 241824,
+   "latin": "Cassida rufovirens",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6097782
+  },
+  {
+   "cd_nom": 89316,
+   "latin": "Catabrosa aquatica",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2705315
+  },
+  {
+   "cd_nom": 89415,
+   "latin": "Caucalis platycarpos",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034523
+  },
+  {
+   "cd_nom": 89697,
+   "latin": "Centaurea scabiosa",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8087525
+  },
+  {
+   "cd_nom": 89710,
+   "latin": "Centaurea solstitialis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3128888
+  },
+  {
+   "cd_nom": 1011337,
+   "latin": "Centaurion pulchellum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7439391
+  },
+  {
+   "cd_nom": 89881,
+   "latin": "Centranthus calcitrapae",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7298987
+  },
+  {
+   "cd_nom": 89920,
+   "latin": "Cephalanthera damasonium",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2795952
+  },
+  {
+   "cd_nom": 89926,
+   "latin": "Cephalanthera longifolia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2795869
+  },
+  {
+   "cd_nom": 89928,
+   "latin": "Cephalanthera rubra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2795845
+  },
+  {
+   "cd_nom": 89968,
+   "latin": "Cerastium arvense",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3085433
+  },
+  {
+   "cd_nom": 90208,
+   "latin": "Ceratophyllum demersum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2882398
+  },
+  {
+   "cd_nom": 794580,
+   "latin": "Protaetia speciosissima",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6722137
+  },
+  {
+   "cd_nom": 90328,
+   "latin": "Chaerophyllum aureum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3642531
+  },
+  {
+   "cd_nom": 3136,
+   "latin": "Charadrius dubius",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7937336
+  },
+  {
+   "cd_nom": 459627,
+   "latin": "Chlidonias hybrida",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481121
+  },
+  {
+   "cd_nom": 90954,
+   "latin": "Chondrilla juncea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8537667
+  },
+  {
+   "cd_nom": 241462,
+   "latin": "Chrysolina cerealis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4460199
+  },
+  {
+   "cd_nom": 241497,
+   "latin": "Chrysolina rufoaenea",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4459829
+  },
+  {
+   "cd_nom": 241426,
+   "latin": "Chrysomela lapponica",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4459732
+  },
+  {
+   "cd_nom": 91118,
+   "latin": "Chrysosplenium alternifolium",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7339315
+  },
+  {
+   "cd_nom": 91132,
+   "latin": "Cicendia filiformis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3841406
+  },
+  {
+   "cd_nom": 2517,
+   "latin": "Ciconia ciconia",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481912
+  },
+  {
+   "cd_nom": 2514,
+   "latin": "Ciconia nigra",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481909
+  },
+  {
+   "cd_nom": 2514,
+   "latin": "Ciconia nigra",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481909
+  },
+  {
+   "cd_nom": 3958,
+   "latin": "Cinclus cinclus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2495093
+  },
+  {
+   "cd_nom": 2873,
+   "latin": "Circaetus gallicus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480666
+  },
+  {
+   "cd_nom": 2881,
+   "latin": "Circus cyaneus",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480487
+  },
+  {
+   "cd_nom": 91328,
+   "latin": "Cirsium erisithales",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3113027
+  },
+  {
+   "cd_nom": 91422,
+   "latin": "Cirsium tuberosum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3112651
+  },
+  {
+   "cd_nom": 91715,
+   "latin": "Cistus salviifolius",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2874027
+  },
+  {
+   "cd_nom": 91727,
+   "latin": "Cistus umbellatus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7331332
+  },
+  {
+   "cd_nom": 91910,
+   "latin": "Clinopodium nepeta",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8916040
+  },
+  {
+   "cd_nom": 65151,
+   "latin": "Coenagrion hastulatum",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1422001
+  },
+  {
+   "cd_nom": 65145,
+   "latin": "Coenagrion pulchellum",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1421980
+  },
+  {
+   "cd_nom": 92127,
+   "latin": "Colchicum autumnale",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2739622
+  },
+  {
+   "cd_nom": 3422,
+   "latin": "Columba oenas",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2495471
+  },
+  {
+   "cd_nom": 794868,
+   "latin": "Apoderus erythropterus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7712350
+  },
+  {
+   "cd_nom": 199685,
+   "latin": "Cordulegaster bidentata",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1421193
+  },
+  {
+   "cd_nom": 92467,
+   "latin": "Coriaria myrtifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3701787
+  },
+  {
+   "cd_nom": 92527,
+   "latin": "Coronilla minima",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5348647
+  },
+  {
+   "cd_nom": 92536,
+   "latin": "Coronilla scorpioides",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5348644
+  },
+  {
+   "cd_nom": 4510,
+   "latin": "Corvus corax",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2482492
+  },
+  {
+   "cd_nom": 92627,
+   "latin": "Cota altissima",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5390611
+  },
+  {
+   "cd_nom": 14455,
+   "latin": "Cotaster cuneipennis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8134009
+  },
+  {
+   "cd_nom": 2996,
+   "latin": "Coturnix coturnix",
+   "statut": "NT",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2474156
+  },
+  {
+   "cd_nom": 92806,
+   "latin": "Crassula tillaea",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5362055
+  },
+  {
+   "cd_nom": 93015,
+   "latin": "Crepis biennis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5403531
+  },
+  {
+   "cd_nom": 93027,
+   "latin": "Crepis conyzifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8026983
+  },
+  {
+   "cd_nom": 93114,
+   "latin": "Crepis pulchra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5403272
+  },
+  {
+   "cd_nom": 93250,
+   "latin": "Crocus nudiflorus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2747305
+  },
+  {
+   "cd_nom": 241319,
+   "latin": "Cryptocephalus anticus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8054167
+  },
+  {
+   "cd_nom": 242806,
+   "latin": "Ctenomeropsis nigra",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4469611
+  },
+  {
+   "cd_nom": 93673,
+   "latin": "Cyanus montanus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9023462
+  },
+  {
+   "cd_nom": 93680,
+   "latin": "Cyanus segetum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3089561
+  },
+  {
+   "cd_nom": 13316,
+   "latin": "Cycloderes guinardi",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1246059
+  },
+  {
+   "cd_nom": 93828,
+   "latin": "Cynoglossum creticum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4064467
+  },
+  {
+   "cd_nom": 93840,
+   "latin": "Cynoglossum officinale",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2925815
+  },
+  {
+   "cd_nom": 93929,
+   "latin": "Cyperus flavescens",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2730906
+  },
+  {
+   "cd_nom": 93936,
+   "latin": "Cyperus fuscus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2716489
+  },
+  {
+   "cd_nom": 93967,
+   "latin": "Cyperus longus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8243603
+  },
+  {
+   "cd_nom": 133622,
+   "latin": "Cystopteris dickieana",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2650819
+  },
+  {
+   "cd_nom": 94066,
+   "latin": "Cystopteris fragilis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2650818
+  },
+  {
+   "cd_nom": 94252,
+   "latin": "Dactylorhiza elata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7861697
+  },
+  {
+   "cd_nom": 94259,
+   "latin": "Dactylorhiza incarnata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8248593
+  },
+  {
+   "cd_nom": 94267,
+   "latin": "Dactylorhiza majalis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2810155
+  },
+  {
+   "cd_nom": 94279,
+   "latin": "Dactylorhiza sambucina",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8231647
+  },
+  {
+   "cd_nom": 94289,
+   "latin": "Dactylorhiza viridis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2810284
+  },
+  {
+   "cd_nom": 94432,
+   "latin": "Daphne laureola",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5420853
+  },
+  {
+   "cd_nom": 94435,
+   "latin": "Daphne mezereum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5420852
+  },
+  {
+   "cd_nom": 459478,
+   "latin": "Delichon urbicum",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2489214
+  },
+  {
+   "cd_nom": 234673,
+   "latin": "Dermestoides sanguinicollis",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4448680
+  },
+  {
+   "cd_nom": 94728,
+   "latin": "Dianthus deltoides",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3085424
+  },
+  {
+   "cd_nom": 94765,
+   "latin": "Dianthus hyssopifolius",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7267549
+  },
+  {
+   "cd_nom": 241737,
+   "latin": "Dibolia foersteri",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7601872
+  },
+  {
+   "cd_nom": 94945,
+   "latin": "Digitalis lutea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5414990
+  },
+  {
+   "cd_nom": 95154,
+   "latin": "Dipsacus pilosus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4102733
+  },
+  {
+   "cd_nom": 241850,
+   "latin": "Donacia brevicornis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4461526
+  },
+  {
+   "cd_nom": 12512,
+   "latin": "Donacia cinerea",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4461503
+  },
+  {
+   "cd_nom": 12514,
+   "latin": "Donacia impressa",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4461495
+  },
+  {
+   "cd_nom": 241855,
+   "latin": "Donacia obscura",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4461497
+  },
+  {
+   "cd_nom": 12518,
+   "latin": "Donacia thalassina",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4461512
+  },
+  {
+   "cd_nom": 95438,
+   "latin": "Drosera intermedia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3191157
+  },
+  {
+   "cd_nom": 95581,
+   "latin": "Dryopteris oreades",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5653297
+  },
+  {
+   "cd_nom": 2497,
+   "latin": "Egretta garzetta",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480876
+  },
+  {
+   "cd_nom": 11435,
+   "latin": "Elater ferrugineus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4429270
+  },
+  {
+   "cd_nom": 95858,
+   "latin": "Elatine hexandra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5646074
+  },
+  {
+   "cd_nom": 95889,
+   "latin": "Eleocharis acicularis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2717570
+  },
+  {
+   "cd_nom": 95919,
+   "latin": "Eleocharis ovata",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2717641
+  },
+  {
+   "cd_nom": 95927,
+   "latin": "Eleocharis quinqueflora",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2717493
+  },
+  {
+   "cd_nom": 95933,
+   "latin": "Eleocharis uniglumis",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2717910
+  },
+  {
+   "cd_nom": 4663,
+   "latin": "Emberiza cia",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2491498
+  },
+  {
+   "cd_nom": 4669,
+   "latin": "Emberiza schoeniclus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2491557
+  },
+  {
+   "cd_nom": 96119,
+   "latin": "Epikeros pyrenaeus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8280358
+  },
+  {
+   "cd_nom": 96251,
+   "latin": "Epilobium roseum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3666800
+  },
+  {
+   "cd_nom": 96432,
+   "latin": "Epipactis atrorubens",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5318958
+  },
+  {
+   "cd_nom": 96454,
+   "latin": "Epipactis microphylla",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5318948
+  },
+  {
+   "cd_nom": 96456,
+   "latin": "Epipactis muelleri",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5319022
+  },
+  {
+   "cd_nom": 96465,
+   "latin": "Epipactis palustris",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5319226
+  },
+  {
+   "cd_nom": 65387,
+   "latin": "Epitheca bimaculata",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1430083
+  },
+  {
+   "cd_nom": 96523,
+   "latin": "Equisetum hyemale",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2687927
+  },
+  {
+   "cd_nom": 96539,
+   "latin": "Equisetum ramosissimum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2687940
+  },
+  {
+   "cd_nom": 96545,
+   "latin": "Equisetum sylvaticum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2687929
+  },
+  {
+   "cd_nom": 96698,
+   "latin": "Erica vagans",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5333408
+  },
+  {
+   "cd_nom": 611688,
+   "latin": "Erigeron acris",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3147080
+  },
+  {
+   "cd_nom": 96851,
+   "latin": "Eriophorum gracile",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2730137
+  },
+  {
+   "cd_nom": 96852,
+   "latin": "Eriophorum latifolium",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2730210
+  },
+  {
+   "cd_nom": 65165,
+   "latin": "Erythromma viridulum",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1423011
+  },
+  {
+   "cd_nom": 67606,
+   "latin": "Esox lucius",
+   "statut": "VU",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2346633
+  },
+  {
+   "cd_nom": 97511,
+   "latin": "Euphorbia exigua",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3069593
+  },
+  {
+   "cd_nom": 97513,
+   "latin": "Euphorbia falcata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3068845
+  },
+  {
+   "cd_nom": 134382,
+   "latin": "Euphorbia flavicoma subsp. flavicoma",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 97516,
+   "latin": "Euphorbia flavicoma",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3066601
+  },
+  {
+   "cd_nom": 97616,
+   "latin": "Euphorbia platyphyllos",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3068153
+  },
+  {
+   "cd_nom": 97660,
+   "latin": "Euphorbia seguieriana",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3066179
+  },
+  {
+   "cd_nom": 97676,
+   "latin": "Euphorbia stricta",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3070024
+  },
+  {
+   "cd_nom": 97699,
+   "latin": "Euphorbia flavicoma subsp. verrucosa",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 97904,
+   "latin": "Exaculum pusillum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3841586
+  },
+  {
+   "cd_nom": 2676,
+   "latin": "Falco columbarius",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9813242
+  },
+  {
+   "cd_nom": 2938,
+   "latin": "Falco peregrinus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481047
+  },
+  {
+   "cd_nom": 2679,
+   "latin": "Falco subbuteo",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481035
+  },
+  {
+   "cd_nom": 3070,
+   "latin": "Fulica atra",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2474377
+  },
+  {
+   "cd_nom": 3070,
+   "latin": "Fulica atra",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2474377
+  },
+  {
+   "cd_nom": 99016,
+   "latin": "Fumana ericoides",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8232802
+  },
+  {
+   "cd_nom": 241527,
+   "latin": "Galeruca dahlii",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5752085
+  },
+  {
+   "cd_nom": 99410,
+   "latin": "Galium palustre subsp. debile",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 99496,
+   "latin": "Galium parisiense",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2913169
+  },
+  {
+   "cd_nom": 99496,
+   "latin": "Galium parisiense subsp. parisiense",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 99566,
+   "latin": "Galium tricornutum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2913452
+  },
+  {
+   "cd_nom": 3059,
+   "latin": "Gallinula chloropus",
+   "statut": "NT",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5228199
+  },
+  {
+   "cd_nom": 242504,
+   "latin": "Gasterocercus depressirostris",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1238846
+  },
+  {
+   "cd_nom": 99668,
+   "latin": "Gastridium ventricosum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5289764
+  },
+  {
+   "cd_nom": 959,
+   "latin": "Gavia immer",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481962
+  },
+  {
+   "cd_nom": 99922,
+   "latin": "Gentiana pneumonanthe",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7270598
+  },
+  {
+   "cd_nom": 99982,
+   "latin": "Gentianella campestris",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7270427
+  },
+  {
+   "cd_nom": 99994,
+   "latin": "Gentianella ciliata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7270648
+  },
+  {
+   "cd_nom": 100120,
+   "latin": "Geranium phaeum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2891390
+  },
+  {
+   "cd_nom": 100149,
+   "latin": "Geranium sanguineum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2890920
+  },
+  {
+   "cd_nom": 100215,
+   "latin": "Geum rivale",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5369701
+  },
+  {
+   "cd_nom": 100275,
+   "latin": "Gladiolus italicus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2749791
+  },
+  {
+   "cd_nom": 100394,
+   "latin": "Glyceria maxima",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2705484
+  },
+  {
+   "cd_nom": 653291,
+   "latin": "Gomphus simillimus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5051955
+  },
+  {
+   "cd_nom": 322073,
+   "latin": "Gonioctena linnaeana",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4459783
+  },
+  {
+   "cd_nom": 8288,
+   "latin": "Gonioctena pallida",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4459806
+  },
+  {
+   "cd_nom": 305984,
+   "latin": "Gonotropis gibbosa",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1167927
+  },
+  {
+   "cd_nom": 100551,
+   "latin": "Goodyera repens",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2840931
+  },
+  {
+   "cd_nom": 100576,
+   "latin": "Gratiola officinalis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3171915
+  },
+  {
+   "cd_nom": 100584,
+   "latin": "Groenlandia densa",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4009380
+  },
+  {
+   "cd_nom": 100607,
+   "latin": "Gymnadenia conopsea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7845022
+  },
+  {
+   "cd_nom": 100739,
+   "latin": "Hammarbya paludosa",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2817361
+  },
+  {
+   "cd_nom": 100983,
+   "latin": "Helianthemum salicifolium",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2874095
+  },
+  {
+   "cd_nom": 101101,
+   "latin": "Helichrysum stoechas",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3131494
+  },
+  {
+   "cd_nom": 717224,
+   "latin": "Avenula pratensis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6559939
+  },
+  {
+   "cd_nom": 101144,
+   "latin": "Heliotropium europaeum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2925767
+  },
+  {
+   "cd_nom": 101220,
+   "latin": "Helosciadium inundatum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3631418
+  },
+  {
+   "cd_nom": 2651,
+   "latin": "Aquila pennata",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480685
+  },
+  {
+   "cd_nom": 102934,
+   "latin": "Hordelymus europaeus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5674152
+  },
+  {
+   "cd_nom": 102990,
+   "latin": "Hordeum secalinum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2706068
+  },
+  {
+   "cd_nom": 103019,
+   "latin": "Hornungia petraea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5376179
+  },
+  {
+   "cd_nom": 103034,
+   "latin": "Huperzia selago",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8190643
+  },
+  {
+   "cd_nom": 103120,
+   "latin": "Hydrocharis morsus-ranae",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5329266
+  },
+  {
+   "cd_nom": 234864,
+   "latin": "Hylis simonae",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4431064
+  },
+  {
+   "cd_nom": 103301,
+   "latin": "Hypericum montanum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3714477
+  },
+  {
+   "cd_nom": 103364,
+   "latin": "Hypochaeris glabra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3093911
+  },
+  {
+   "cd_nom": 103415,
+   "latin": "Iberis amara",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5377163
+  },
+  {
+   "cd_nom": 223095,
+   "latin": "Iberodorcadion fuliginator",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8097492
+  },
+  {
+   "cd_nom": 103536,
+   "latin": "Illecebrum verticillatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5384589
+  },
+  {
+   "cd_nom": 103648,
+   "latin": "Inula salicina",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8229935
+  },
+  {
+   "cd_nom": 103651,
+   "latin": "Inula spiraeifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3148441
+  },
+  {
+   "cd_nom": 240451,
+   "latin": "Ischnodes sanguinicollis",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428989
+  },
+  {
+   "cd_nom": 103841,
+   "latin": "Isoetes echinospora",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4926451
+  },
+  {
+   "cd_nom": 103862,
+   "latin": "Isolepis fluitans",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2713142
+  },
+  {
+   "cd_nom": 610644,
+   "latin": "Jacobaea erratica",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5388617
+  },
+  {
+   "cd_nom": 104148,
+   "latin": "Juncus capitatus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2701957
+  },
+  {
+   "cd_nom": 104155,
+   "latin": "Juncus compressus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2701599
+  },
+  {
+   "cd_nom": 104340,
+   "latin": "Juncus subnodulosus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2701900
+  },
+  {
+   "cd_nom": 104349,
+   "latin": "Juncus tenageia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2701736
+  },
+  {
+   "cd_nom": 3595,
+   "latin": "Jynx torquilla",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8012314
+  },
+  {
+   "cd_nom": 240453,
+   "latin": "Lacon querceus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428902
+  },
+  {
+   "cd_nom": 610994,
+   "latin": "Lactuca plumieri",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3140260
+  },
+  {
+   "cd_nom": 104770,
+   "latin": "Lactuca saligna",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3140467
+  },
+  {
+   "cd_nom": 104786,
+   "latin": "Lactuca viminea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8625614
+  },
+  {
+   "cd_nom": 104889,
+   "latin": "Lamium maculatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2926684
+  },
+  {
+   "cd_nom": 3814,
+   "latin": "Lanius excubitor",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9444556
+  },
+  {
+   "cd_nom": 4460,
+   "latin": "Lanius senator",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2492867
+  },
+  {
+   "cd_nom": 610681,
+   "latin": "Laphangium luteoalbum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3131229
+  },
+  {
+   "cd_nom": 105148,
+   "latin": "Lathraea squamaria",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3738478
+  },
+  {
+   "cd_nom": 105159,
+   "latin": "Lathyrus angulatus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356429
+  },
+  {
+   "cd_nom": 105162,
+   "latin": "Lathyrus aphaca",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356649
+  },
+  {
+   "cd_nom": 105201,
+   "latin": "Lathyrus hirsutus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356382
+  },
+  {
+   "cd_nom": 105230,
+   "latin": "Lathyrus niger",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356662
+  },
+  {
+   "cd_nom": 105261,
+   "latin": "Lathyrus sphaericus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356680
+  },
+  {
+   "cd_nom": 105273,
+   "latin": "Lathyrus tuberosus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356522
+  },
+  {
+   "cd_nom": 105297,
+   "latin": "Lavandula angustifolia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2927305
+  },
+  {
+   "cd_nom": 105407,
+   "latin": "Legousia hybrida",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3158788
+  },
+  {
+   "cd_nom": 105410,
+   "latin": "Legousia speculum-veneris",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8022456
+  },
+  {
+   "cd_nom": 105490,
+   "latin": "Leontodon crispus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3137536
+  },
+  {
+   "cd_nom": 65199,
+   "latin": "Lestes barbarus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1424076
+  },
+  {
+   "cd_nom": 65214,
+   "latin": "Lestes dryas",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1424045
+  },
+  {
+   "cd_nom": 105803,
+   "latin": "Leucanthemum monspeliense",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5400976
+  },
+  {
+   "cd_nom": 67292,
+   "latin": "Leuciscus burdigalensis",
+   "statut": "VU",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4409642
+  },
+  {
+   "cd_nom": 65352,
+   "latin": "Leucorrhinia dubia",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1429207
+  },
+  {
+   "cd_nom": 65265,
+   "latin": "Libellula fulva",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1427936
+  },
+  {
+   "cd_nom": 105989,
+   "latin": "Lilium martagon",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2753146
+  },
+  {
+   "cd_nom": 106026,
+   "latin": "Limodorum abortivum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5312179
+  },
+  {
+   "cd_nom": 106128,
+   "latin": "Limosella aquatica",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3172211
+  },
+  {
+   "cd_nom": 106150,
+   "latin": "Linaria arvensis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5562956
+  },
+  {
+   "cd_nom": 106201,
+   "latin": "Linaria pelisseriana",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7886077
+  },
+  {
+   "cd_nom": 106226,
+   "latin": "Linaria supina",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5415009
+  },
+  {
+   "cd_nom": 106280,
+   "latin": "Linum austriacum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2873877
+  },
+  {
+   "cd_nom": 106330,
+   "latin": "Radiola linoides",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2873844
+  },
+  {
+   "cd_nom": 106342,
+   "latin": "Linum strictum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7426242
+  },
+  {
+   "cd_nom": 106347,
+   "latin": "Linum trigynum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2873874
+  },
+  {
+   "cd_nom": 106396,
+   "latin": "Lithospermum officinale",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2926086
+  },
+  {
+   "cd_nom": 106435,
+   "latin": "Lobelia urens",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5408353
+  },
+  {
+   "cd_nom": 4167,
+   "latin": "Locustella naevia",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2493548
+  },
+  {
+   "cd_nom": 106449,
+   "latin": "Filago gallica",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 11665063
+  },
+  {
+   "cd_nom": 106507,
+   "latin": "Lolium rigidum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2706218
+  },
+  {
+   "cd_nom": 106517,
+   "latin": "Lolium temulentum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2706242
+  },
+  {
+   "cd_nom": 241682,
+   "latin": "Longitarsus fulgens",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5752611
+  },
+  {
+   "cd_nom": 241704,
+   "latin": "Longitarsus nigerrimus",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5752546
+  },
+  {
+   "cd_nom": 106565,
+   "latin": "Lonicera etrusca",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5334247
+  },
+  {
+   "cd_nom": 106574,
+   "latin": "Lonicera nigra",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7768870
+  },
+  {
+   "cd_nom": 106685,
+   "latin": "Tetragonolobus maritimus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5356973
+  },
+  {
+   "cd_nom": 3670,
+   "latin": "Lullula arborea",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2490604
+  },
+  {
+   "cd_nom": 106766,
+   "latin": "Lupinus angustifolius",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2964025
+  },
+  {
+   "cd_nom": 106807,
+   "latin": "Luronium natans",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2864775
+  },
+  {
+   "cd_nom": 106846,
+   "latin": "Luzula nivea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2700768
+  },
+  {
+   "cd_nom": 106993,
+   "latin": "Lycopodiella inundata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2688345
+  },
+  {
+   "cd_nom": 107003,
+   "latin": "Lycopodium clavatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2688393
+  },
+  {
+   "cd_nom": 610910,
+   "latin": "Lysimachia minima",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7939955
+  },
+  {
+   "cd_nom": 107106,
+   "latin": "Lythrum hyssopifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3188747
+  },
+  {
+   "cd_nom": 107224,
+   "latin": "Malva alcea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3152365
+  },
+  {
+   "cd_nom": 107313,
+   "latin": "Althaea hirsuta",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3152521
+  },
+  {
+   "cd_nom": 1952,
+   "latin": "Anas penelope",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8000602
+  },
+  {
+   "cd_nom": 836203,
+   "latin": "Anas strepera",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9362027
+  },
+  {
+   "cd_nom": 107677,
+   "latin": "Medicago orbicularis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2965299
+  },
+  {
+   "cd_nom": 107786,
+   "latin": "Melampyrum arvense",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7331741
+  },
+  {
+   "cd_nom": 107790,
+   "latin": "Melampyrum cristatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3725765
+  },
+  {
+   "cd_nom": 107871,
+   "latin": "Melica nutans",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4118973
+  },
+  {
+   "cd_nom": 2818,
+   "latin": "Mergus merganser",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9537647
+  },
+  {
+   "cd_nom": 3582,
+   "latin": "Merops apiaster",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2475443
+  },
+  {
+   "cd_nom": 108454,
+   "latin": "Meum athamanticum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6026490
+  },
+  {
+   "cd_nom": 108477,
+   "latin": "Mibora minima",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2705682
+  },
+  {
+   "cd_nom": 14970,
+   "latin": "Micrelus ferrugatus",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1237497
+  },
+  {
+   "cd_nom": 234857,
+   "latin": "Microrhagus pyrenaeus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5744317
+  },
+  {
+   "cd_nom": 2844,
+   "latin": "Milvus milvus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5229168
+  },
+  {
+   "cd_nom": 2844,
+   "latin": "Milvus milvus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5229168
+  },
+  {
+   "cd_nom": 108703,
+   "latin": "Moenchia erecta",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7841283
+  },
+  {
+   "cd_nom": 3741,
+   "latin": "Motacilla flava",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9701857
+  },
+  {
+   "cd_nom": 108948,
+   "latin": "Myagrum perfoliatum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3047811
+  },
+  {
+   "cd_nom": 109151,
+   "latin": "Myriophyllum verticillatum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5361779
+  },
+  {
+   "cd_nom": 109213,
+   "latin": "Najas marina",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5329324
+  },
+  {
+   "cd_nom": 109215,
+   "latin": "Najas minor",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5329434
+  },
+  {
+   "cd_nom": 109291,
+   "latin": "Narcissus poeticus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2858581
+  },
+  {
+   "cd_nom": 109506,
+   "latin": "Neottia nidus-avis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2816176
+  },
+  {
+   "cd_nom": 2576,
+   "latin": "Numenius arquata",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481792
+  },
+  {
+   "cd_nom": 2481,
+   "latin": "Nycticorax nycticorax",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480863
+  },
+  {
+   "cd_nom": 138137,
+   "latin": "Odontites vernus subsp. vernus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 138136,
+   "latin": "Odontites vernus subsp. serotinus",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 109861,
+   "latin": "Oenanthe aquatica",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5371888
+  },
+  {
+   "cd_nom": 109869,
+   "latin": "Oenanthe fistulosa",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5371890
+  },
+  {
+   "cd_nom": 109881,
+   "latin": "Oenanthe lachenalii",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5540332
+  },
+  {
+   "cd_nom": 109890,
+   "latin": "Oenanthe peucedanifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5540247
+  },
+  {
+   "cd_nom": 109898,
+   "latin": "Oenanthe silaifolia",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6027222
+  },
+  {
+   "cd_nom": 110211,
+   "latin": "Ononis natrix",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2977234
+  },
+  {
+   "cd_nom": 110237,
+   "latin": "Ononis striata",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2977206
+  },
+  {
+   "cd_nom": 110244,
+   "latin": "Onopordum acanthium",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3094900
+  },
+  {
+   "cd_nom": 65254,
+   "latin": "Onychogomphus uncatus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1426246
+  },
+  {
+   "cd_nom": 110306,
+   "latin": "Ophioglossum azoricum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8148679
+  },
+  {
+   "cd_nom": 110313,
+   "latin": "Ophioglossum vulgatum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2650133
+  },
+  {
+   "cd_nom": 110345,
+   "latin": "Ophrys aranifera",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2793334
+  },
+  {
+   "cd_nom": 110409,
+   "latin": "Ophrys incubacea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2793583
+  },
+  {
+   "cd_nom": 110425,
+   "latin": "Ophrys lutea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9226313
+  },
+  {
+   "cd_nom": 110920,
+   "latin": "Orchis militaris",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2809968
+  },
+  {
+   "cd_nom": 110961,
+   "latin": "Orchis provincialis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2849419
+  },
+  {
+   "cd_nom": 110987,
+   "latin": "Orchis simia",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2812415
+  },
+  {
+   "cd_nom": 111250,
+   "latin": "Oreoselinum nigrum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3638577
+  },
+  {
+   "cd_nom": 111406,
+   "latin": "Ornithopus compressus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5358265
+  },
+  {
+   "cd_nom": 111420,
+   "latin": "Ornithopus pinnatus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5358260
+  },
+  {
+   "cd_nom": 111447,
+   "latin": "Orobanche alba",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8051275
+  },
+  {
+   "cd_nom": 111454,
+   "latin": "Orobanche amethystea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7519710
+  },
+  {
+   "cd_nom": 111494,
+   "latin": "Orobanche caryophyllacea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3734492
+  },
+  {
+   "cd_nom": 111556,
+   "latin": "Orobanche gracilis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7750780
+  },
+  {
+   "cd_nom": 111686,
+   "latin": "Orobanche teucrii",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3730664
+  },
+  {
+   "cd_nom": 10979,
+   "latin": "Osmoderma eremita",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1079588
+  },
+  {
+   "cd_nom": 717361,
+   "latin": "Chenopodium rubrum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 65381,
+   "latin": "Oxygastra curtisii",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7951391
+  },
+  {
+   "cd_nom": 2660,
+   "latin": "Pandion haliaetus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480726
+  },
+  {
+   "cd_nom": 112293,
+   "latin": "Meconopsis cambrica",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3602683
+  },
+  {
+   "cd_nom": 458701,
+   "latin": "Parachondrostoma toxostoma",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2359289
+  },
+  {
+   "cd_nom": 610859,
+   "latin": "Paragymnopteris marantae",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7148187
+  },
+  {
+   "cd_nom": 4532,
+   "latin": "Passer montanus",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5231198
+  },
+  {
+   "cd_nom": 717369,
+   "latin": "Festuca paniculata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7642703
+  },
+  {
+   "cd_nom": 112590,
+   "latin": "Pedicularis palustris",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3171734
+  },
+  {
+   "cd_nom": 794639,
+   "latin": "Ostoma ferruginea",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6545108
+  },
+  {
+   "cd_nom": 112778,
+   "latin": "Petasites albus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7749287
+  },
+  {
+   "cd_nom": 112783,
+   "latin": "Petasites hybridus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9490132
+  },
+  {
+   "cd_nom": 66315,
+   "latin": "Petromyzon marinus",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8236498
+  },
+  {
+   "cd_nom": 4540,
+   "latin": "Petronia petronia",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2492350
+  },
+  {
+   "cd_nom": 112813,
+   "latin": "Sedum forsterianum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 112817,
+   "latin": "Sedum sediforme",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 113219,
+   "latin": "Phleum phleoides",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4139238
+  },
+  {
+   "cd_nom": 322112,
+   "latin": "Phratora atrovirens",
+   "statut": "CR",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4459695
+  },
+  {
+   "cd_nom": 4289,
+   "latin": "Phylloscopus trochilus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2493052
+  },
+  {
+   "cd_nom": 113376,
+   "latin": "Phyteuma gallicum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3166756
+  },
+  {
+   "cd_nom": 113527,
+   "latin": "Hieracium peleterianum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3123717
+  },
+  {
+   "cd_nom": 113547,
+   "latin": "Pilularia globulifera",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3913526
+  },
+  {
+   "cd_nom": 113626,
+   "latin": "Pinguicula lusitanica",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5667916
+  },
+  {
+   "cd_nom": 113748,
+   "latin": "Pistacia terebinthus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3190580
+  },
+  {
+   "cd_nom": 113905,
+   "latin": "Plantago maritima",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3189755
+  },
+  {
+   "cd_nom": 113957,
+   "latin": "Plantago sempervirens",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7303117
+  },
+  {
+   "cd_nom": 114011,
+   "latin": "Platanthera bifolia",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9213153
+  },
+  {
+   "cd_nom": 65182,
+   "latin": "Platycnemis latipes",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1423875
+  },
+  {
+   "cd_nom": 114312,
+   "latin": "Poa palustris",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2704261
+  },
+  {
+   "cd_nom": 240482,
+   "latin": "Podeonius acuticornis",
+   "statut": "EN",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4429037
+  },
+  {
+   "cd_nom": 965,
+   "latin": "Podiceps cristatus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2482054
+  },
+  {
+   "cd_nom": 974,
+   "latin": "Podiceps nigricollis",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2482065
+  },
+  {
+   "cd_nom": 534752,
+   "latin": "Poecile montanus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2487866
+  },
+  {
+   "cd_nom": 114612,
+   "latin": "Polygonatum odoratum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2770228
+  },
+  {
+   "cd_nom": 114942,
+   "latin": "Polypodium cambricum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5274944
+  },
+  {
+   "cd_nom": 115061,
+   "latin": "Polystichum lonchitis",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2651113
+  },
+  {
+   "cd_nom": 3039,
+   "latin": "Porzana porzana",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2474621
+  },
+  {
+   "cd_nom": 115258,
+   "latin": "Potamogeton gramineus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5301183
+  },
+  {
+   "cd_nom": 115296,
+   "latin": "Potamogeton perfoliatus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5301200
+  },
+  {
+   "cd_nom": 115326,
+   "latin": "Potamogeton trichoides",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5642073
+  },
+  {
+   "cd_nom": 115560,
+   "latin": "Potentilla montana",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5366327
+  },
+  {
+   "cd_nom": 115669,
+   "latin": "Potentilla supina",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5366090
+  },
+  {
+   "cd_nom": 115813,
+   "latin": "Prenanthes purpurea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3090783
+  },
+  {
+   "cd_nom": 240485,
+   "latin": "Procraerus tibialis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4428961
+  },
+  {
+   "cd_nom": 244583,
+   "latin": "Prostomis mandibularis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1045176
+  },
+  {
+   "cd_nom": 116192,
+   "latin": "Pseudarrhenatherum longifolium",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4120862
+  },
+  {
+   "cd_nom": 13454,
+   "latin": "Pseudocleonus cinereus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4465238
+  },
+  {
+   "cd_nom": 717438,
+   "latin": "Arabis turrita",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3042086
+  },
+  {
+   "cd_nom": 3692,
+   "latin": "Ptyonoprogne rupestris",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4408796
+  },
+  {
+   "cd_nom": 116405,
+   "latin": "Pulicaria vulgaris",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6443643
+  },
+  {
+   "cd_nom": 116543,
+   "latin": "Pyrola minor",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2888272
+  },
+  {
+   "cd_nom": 116547,
+   "latin": "Pyrola rotundifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2888269
+  },
+  {
+   "cd_nom": 116754,
+   "latin": "Quercus pyrenaica",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2878826
+  },
+  {
+   "cd_nom": 3036,
+   "latin": "Rallus aquaticus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2474831
+  },
+  {
+   "cd_nom": 116932,
+   "latin": "Ranunculus arvensis",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3033348
+  },
+  {
+   "cd_nom": 117049,
+   "latin": "Ranunculus gramineus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3927790
+  },
+  {
+   "cd_nom": 117096,
+   "latin": "Ranunculus lingua",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8310009
+  },
+  {
+   "cd_nom": 117144,
+   "latin": "Ranunculus ololeucos",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7278260
+  },
+  {
+   "cd_nom": 117151,
+   "latin": "Ranunculus paludosus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7966304
+  },
+  {
+   "cd_nom": 117156,
+   "latin": "Ranunculus parviflorus",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 11011124
+  },
+  {
+   "cd_nom": 117224,
+   "latin": "Ranunculus sceleratus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3033374
+  },
+  {
+   "cd_nom": 117258,
+   "latin": "Ranunculus tripartitus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3922323
+  },
+  {
+   "cd_nom": 117393,
+   "latin": "Rapistrum rugosum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5373368
+  },
+  {
+   "cd_nom": 4308,
+   "latin": "Regulus regulus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2484596
+  },
+  {
+   "cd_nom": 117459,
+   "latin": "Reseda luteola",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3040251
+  },
+  {
+   "cd_nom": 611455,
+   "latin": "Rhaponticum coniferum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3142203
+  },
+  {
+   "cd_nom": 14920,
+   "latin": "Rhinoncus henningsi",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4464354
+  },
+  {
+   "cd_nom": 117732,
+   "latin": "Rhynchospora fusca",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8388555
+  },
+  {
+   "cd_nom": 3688,
+   "latin": "Riparia riparia",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2489160
+  },
+  {
+   "cd_nom": 117874,
+   "latin": "Papaver argemone",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5531435
+  },
+  {
+   "cd_nom": 12348,
+   "latin": "Rosalia alpina",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7569075
+  },
+  {
+   "cd_nom": 119509,
+   "latin": "Rumex hydrolapathum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7291247
+  },
+  {
+   "cd_nom": 119533,
+   "latin": "Rumex maritimus",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2888980
+  },
+  {
+   "cd_nom": 119860,
+   "latin": "Sagittaria sagittifolia",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5328882
+  },
+  {
+   "cd_nom": 120163,
+   "latin": "Salix pentandra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5372647
+  },
+  {
+   "cd_nom": 67765,
+   "latin": "Salmo salar",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7595433
+  },
+  {
+   "cd_nom": 67772,
+   "latin": "Salmo trutta",
+   "statut": "NT",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8215487
+  },
+  {
+   "cd_nom": 120700,
+   "latin": "Salvia verbenaca",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6409706
+  },
+  {
+   "cd_nom": 120732,
+   "latin": "Samolus valerandi",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3169313
+  },
+  {
+   "cd_nom": 4049,
+   "latin": "Saxicola rubetra",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2492521
+  },
+  {
+   "cd_nom": 121056,
+   "latin": "Saxifraga fragosoi",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3753973
+  },
+  {
+   "cd_nom": 121177,
+   "latin": "Saxifraga rotundifolia",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7339396
+  },
+  {
+   "cd_nom": 121449,
+   "latin": "Scandix pecten-veneris",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034233
+  },
+  {
+   "cd_nom": 121500,
+   "latin": "Scheuchzeria palustris",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2865260
+  },
+  {
+   "cd_nom": 121581,
+   "latin": "Schoenus nigricans",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2709923
+  },
+  {
+   "cd_nom": 122281,
+   "latin": "Sedum villosum",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5362015
+  },
+  {
+   "cd_nom": 122419,
+   "latin": "Sempervivum arachnoideum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4201709
+  },
+  {
+   "cd_nom": 122656,
+   "latin": "Senecio lividus",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3107156
+  },
+  {
+   "cd_nom": 122794,
+   "latin": "Serapias cordigera",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5314725
+  },
+  {
+   "cd_nom": 122810,
+   "latin": "Serapias lingua",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5314814
+  },
+  {
+   "cd_nom": 122837,
+   "latin": "Serapias vomeracea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5314764
+  },
+  {
+   "cd_nom": 4571,
+   "latin": "Serinus serinus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2494200
+  },
+  {
+   "cd_nom": 122988,
+   "latin": "Sesamoides purpurascens",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7275909
+  },
+  {
+   "cd_nom": 123071,
+   "latin": "Sesleria caerulea",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4119608
+  },
+  {
+   "cd_nom": 123179,
+   "latin": "Sibthorpia europaea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3732653
+  },
+  {
+   "cd_nom": 141093,
+   "latin": "Sideritis peyrei",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8372368
+  },
+  {
+   "cd_nom": 123367,
+   "latin": "Silaum silaus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6027388
+  },
+  {
+   "cd_nom": 123485,
+   "latin": "Silene gallica",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5384848
+  },
+  {
+   "cd_nom": 123628,
+   "latin": "Silene saxifraga",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7402375
+  },
+  {
+   "cd_nom": 123708,
+   "latin": "Simethis mattiazzii",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2778346
+  },
+  {
+   "cd_nom": 10512,
+   "latin": "Sinodendron cylindricum",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4425587
+  },
+  {
+   "cd_nom": 123773,
+   "latin": "Sison amomum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3641433
+  },
+  {
+   "cd_nom": 65397,
+   "latin": "Somatochlora arctica",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1429997
+  },
+  {
+   "cd_nom": 65395,
+   "latin": "Somatochlora flavomaculata",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1429969
+  },
+  {
+   "cd_nom": 124232,
+   "latin": "Sonchus arvensis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3105813
+  },
+  {
+   "cd_nom": 1972,
+   "latin": "Anas clypeata",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8332393
+  },
+  {
+   "cd_nom": 836222,
+   "latin": "Anas querquedula",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 9274012
+  },
+  {
+   "cd_nom": 124519,
+   "latin": "Spergula pentandra",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3085814
+  },
+  {
+   "cd_nom": 155051,
+   "latin": "Spiraea hypericifolia subsp. obovata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 159853,
+   "latin": "Spiraea hypericifolia",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3026431
+  },
+  {
+   "cd_nom": 124699,
+   "latin": "Spiranthes aestivalis",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2805343
+  },
+  {
+   "cd_nom": 124701,
+   "latin": "Spiranthes spiralis",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2805322
+  },
+  {
+   "cd_nom": 124740,
+   "latin": "Stachys alpina",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7306931
+  },
+  {
+   "cd_nom": 124741,
+   "latin": "Stachys annua",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2927235
+  },
+  {
+   "cd_nom": 124798,
+   "latin": "Stachys palustris",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2927245
+  },
+  {
+   "cd_nom": 223167,
+   "latin": "Stictoleptura erythroptera",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8152915
+  },
+  {
+   "cd_nom": 125142,
+   "latin": "Stipa eriocaulis",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4127831
+  },
+  {
+   "cd_nom": 3439,
+   "latin": "Streptopelia turtur",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2495708
+  },
+  {
+   "cd_nom": 717574,
+   "latin": "Potamogeton pectinatus",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7871428
+  },
+  {
+   "cd_nom": 4221,
+   "latin": "Sylvia undata",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2492949
+  },
+  {
+   "cd_nom": 65312,
+   "latin": "Sympetrum danae",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1428334
+  },
+  {
+   "cd_nom": 65327,
+   "latin": "Sympetrum flaveolum",
+   "statut": "VU",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1428248
+  },
+  {
+   "cd_nom": 65348,
+   "latin": "Sympetrum vulgatum",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Buis, M. 2018. Liste rouge des libellules menacées du Limousin, rapport d'évaluation, méthode, démarche et résultat. CEN Limousin, Société Limousine d'Odonatologie. 92 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1428311
+  },
+  {
+   "cd_nom": 977,
+   "latin": "Tachybaptus ruficollis",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2482048
+  },
+  {
+   "cd_nom": 125460,
+   "latin": "Tanacetum corymbosum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3118216
+  },
+  {
+   "cd_nom": 14946,
+   "latin": "Tapeinotus sellatus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 1208627
+  },
+  {
+   "cd_nom": 244663,
+   "latin": "Tenebrio opacus",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 4454254
+  },
+  {
+   "cd_nom": 125976,
+   "latin": "Teucrium botrys",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2926903
+  },
+  {
+   "cd_nom": 126008,
+   "latin": "Teucrium montanum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7308294
+  },
+  {
+   "cd_nom": 126159,
+   "latin": "Thalictrum minus",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3033129
+  },
+  {
+   "cd_nom": 126276,
+   "latin": "Thelypteris palustris",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5275316
+  },
+  {
+   "cd_nom": 126287,
+   "latin": "Thesium alpinum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8005654
+  },
+  {
+   "cd_nom": 126310,
+   "latin": "Thesium pyrenaicum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5579175
+  },
+  {
+   "cd_nom": 126332,
+   "latin": "Thlaspi arvense",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3052680
+  },
+  {
+   "cd_nom": 67759,
+   "latin": "Thymallus thymallus",
+   "statut": "CR",
+   "groupe": "Autre",
+   "source": "Maison de l’Eau et de la Pêche de la Corrèze. 2019. Liste Rouge des Espèces Piscicoles de la Région Limousin (Notice méthodologique). 14 pp. + 2 annexes.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5203999
+  },
+  {
+   "cd_nom": 126474,
+   "latin": "Thymelaea passerina",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5420850
+  },
+  {
+   "cd_nom": 126615,
+   "latin": "Thysselinum palustre",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3634395
+  },
+  {
+   "cd_nom": 126812,
+   "latin": "Tolpis barbata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3097166
+  },
+  {
+   "cd_nom": 126837,
+   "latin": "Tordylium maximum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3633319
+  },
+  {
+   "cd_nom": 126865,
+   "latin": "Torilis nodosa",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3034819
+  },
+  {
+   "cd_nom": 127005,
+   "latin": "Tragopogon dubius",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6443709
+  },
+  {
+   "cd_nom": 127081,
+   "latin": "Trapa natans",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3188757
+  },
+  {
+   "cd_nom": 127223,
+   "latin": "Trifolium angustifolium",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5359395
+  },
+  {
+   "cd_nom": 127314,
+   "latin": "Trifolium fragiferum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5358935
+  },
+  {
+   "cd_nom": 127326,
+   "latin": "Trifolium glomeratum",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5358694
+  },
+  {
+   "cd_nom": 127395,
+   "latin": "Trifolium montanum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5359047
+  },
+  {
+   "cd_nom": 127470,
+   "latin": "Trifolium scabrum",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5358977
+  },
+  {
+   "cd_nom": 2607,
+   "latin": "Tringa glareola",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481713
+  },
+  {
+   "cd_nom": 2594,
+   "latin": "Tringa nebularia",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481726
+  },
+  {
+   "cd_nom": 2603,
+   "latin": "Tringa ochropus",
+   "statut": "VU",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481728
+  },
+  {
+   "cd_nom": 2603,
+   "latin": "Tringa ochropus",
+   "statut": "CR",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2481728
+  },
+  {
+   "cd_nom": 127595,
+   "latin": "Trinia glauca",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 6027378
+  },
+  {
+   "cd_nom": 127901,
+   "latin": "Tuberaria guttata",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2874024
+  },
+  {
+   "cd_nom": 127966,
+   "latin": "Tulipa sylvestris",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5299536
+  },
+  {
+   "cd_nom": 3482,
+   "latin": "Tyto alba",
+   "statut": "NT",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2497921
+  },
+  {
+   "cd_nom": 128171,
+   "latin": "Ulmus laevis",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7303616
+  },
+  {
+   "cd_nom": 128298,
+   "latin": "Urtica urens",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5361815
+  },
+  {
+   "cd_nom": 128315,
+   "latin": "Utricularia minor",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3172414
+  },
+  {
+   "cd_nom": 128343,
+   "latin": "Vaccinium microcarpum",
+   "statut": "EN",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8344892
+  },
+  {
+   "cd_nom": 128347,
+   "latin": "Vaccinium oxycoccos",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2882940
+  },
+  {
+   "cd_nom": 128445,
+   "latin": "Valeriana tripteris",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7298997
+  },
+  {
+   "cd_nom": 128510,
+   "latin": "Vandenboschia speciosa",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3606863
+  },
+  {
+   "cd_nom": 3187,
+   "latin": "Vanellus vanellus",
+   "statut": "EN",
+   "groupe": "Oiseau",
+   "source": "Lagarde, N. & Roger, J. 2015. La Liste rouge régionale des oiseaux du Limousin. Société pour l'Etude et la Protection des Oiseaux du Limousin. 26 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2480242
+  },
+  {
+   "cd_nom": 128543,
+   "latin": "Verbascum blattaria",
+   "statut": "NT",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3171943
+  },
+  {
+   "cd_nom": 128782,
+   "latin": "Veronica acinifolia",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8019690
+  },
+  {
+   "cd_nom": 128792,
+   "latin": "Veronica anagallis-aquatica",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3172086
+  },
+  {
+   "cd_nom": 128803,
+   "latin": "Veronica austriaca",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3172099
+  },
+  {
+   "cd_nom": 129007,
+   "latin": "Veronica spicata",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3172059
+  },
+  {
+   "cd_nom": 129127,
+   "latin": "Vicia bithynica",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2975309
+  },
+  {
+   "cd_nom": 129207,
+   "latin": "Vicia lathyroides",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2975076
+  },
+  {
+   "cd_nom": 129263,
+   "latin": "Vicia orobus",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 2975152
+  },
+  {
+   "cd_nom": 129602,
+   "latin": "Viola lactea",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 7946708
+  },
+  {
+   "cd_nom": 129614,
+   "latin": "Viola lutea",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8388117
+  },
+  {
+   "cd_nom": 129904,
+   "latin": "Viscaria vulgaris",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 8153621
+  },
+  {
+   "cd_nom": 129999,
+   "latin": "Vulpia ciliata",
+   "statut": "VU",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": null
+  },
+  {
+   "cd_nom": 130492,
+   "latin": "Xanthium strumarium",
+   "statut": "CR",
+   "groupe": "Plante",
+   "source": "Anonyme. 2013. Liste rouge de la flore vasculaire du Limousin. Conservatoire Botanique National du Massif Central. 66 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 3089154
+  },
+  {
+   "cd_nom": 234865,
+   "latin": "Xylophilus corticalis",
+   "statut": "NT",
+   "groupe": "Insecte",
+   "source": "Chambord, R., Chabrol, L., Brustel, H., Pantacchini, C., Plas, L., Rohr, G. & Vassel, S. 2013. Première liste rouge des Coléoptères saproxyliques et phytophages du Limousin. Société entomologique du Limousin. 22 pp.",
+   "portee": "region",
+   "region": "Limousin",
+   "gbif": 5791551
+  }
+ ]
+}

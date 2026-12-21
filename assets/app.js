@@ -1,5 +1,5 @@
 // Lit data/<code_insee>.json et remplit la page. Aucun chiffre de la commune n'est écrit ici.
-import { bilan, titreDuJour, noteAnalyse, creuxOxygene, secheresse, menacees, debitEnHausse, crues, meteo, COULEURS, eteintDepuis, dispo, nb, liste, MOIS } from './regles.js';
+import { bilan, titreDuJour, noteAnalyse, creuxOxygene, secheresse, menacees, debitEnHausse, crues, meteo, COULEURS, eteintDepuis, partMenacee, deMois, milieu, dispo, nb, liste, MOIS } from './regles.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -13,7 +13,9 @@ const majuscule = (t) => t[0].toUpperCase() + t.slice(1);
 const pluriel = (n, un, des) => `${n} ${n > 1 ? des : un}`;
 // Ligne de source sous chaque bloc, avec la date de la donnée et un avertissement si elle vient du cache
 const source = (b, texte = '') => `<p class="src">${texte ? `${texte} ` : ''}Source : ${esc(b.source)}, donnée du ${jour(b.date_donnee)}.${b.statut === 'cache' ? ' <strong>La source ne répond pas : dernière valeur connue.</strong>' : ''}</p>`;
-const absent = (titre) => `<div class="panel"><h3 class="pt">${titre}</h3><p class="src">Donnée momentanément indisponible : la source ne répond pas.</p></div>`;
+const absent = (titre, b) => `<div class="panel"><h3 class="pt">${titre}</h3><p class="src">${b?.statut === 'sans_station' ? 'Aucune station de mesure publique assez proche de la commune.' : 'Donnée momentanément indisponible : la source ne répond pas.'}</p></div>`;
+// Distance de la station, quand elle est hors de la commune
+const aDistance = (km) => (km >= 3 ? ` (à ${nb(Math.round(km))} km)` : '');
 
 /* ---------- Haut de page ---------- */
 const NIVEAUX = ['#b23a2b', '#d9502f', '#e8a317', '#7cc48f', '#1f9a5a'];
@@ -40,7 +42,7 @@ const parListe = (e) => [
   `France${e.annee_france ? ` (${e.annee_france})` : ''} : ${DANS_LISTE[e.statut_france] ?? 'pas classée menacée'}`,
   ...(e.statut_region ? [`${esc(e.region)} (${e.annee_region}) : ${DANS_LISTE[e.statut_region]}`] : []),
 ];
-const nomEspece = (e) => esc(e.nom ?? e.latin);
+const nomEspece = (e) => esc(majuscule(e.nom ?? e.latin));
 
 const carteEspece = (e) => `<div class="s" style="--c:${STATUTS[e.statut][1]}"><b>${nomEspece(e)}</b><i>${esc(e.latin)}</i><span class="chip">${STATUTS[e.statut][0]}</span>${parListe(e).map((t) => `<small>${t}</small>`).join('')}${e.note ? `<small>${esc(e.note)}</small>` : ''}</div>`;
 const carteFantome = (e) => `<div class="g"><strong>${e.derniere_annee}</strong><h3>${nomEspece(e)}</h3><p>${parListe(e).join('<br>')}</p><p>Aucune donnée publique dans le secteur depuis ${e.derniere_annee}.</p></div>`;
@@ -62,6 +64,7 @@ function especes(b) {
     <div class="panel">
       <div class="big3" style="--n:${presents.length}">${presents.map((st) => `<div style="--c:${st === 'CR' ? 'var(--cr)' : STATUTS[st][1]}"><b>${nombre(st)}</b><span>${intitule[st]}</span></div>`).join('')}</div>
       ${barres}
+      ${partMenacee(b) === null ? '' : `<p class="src">${nb(partMenacee(b), 0)} % des oiseaux, mammifères, amphibiens et reptiles vus dans le secteur sont menacés en France. C'est cette part qui donne la note du bilan.</p>`}
       <div class="legend">${presents.map((st) => `<span><i style="background:${STATUTS[st][1]}"></i>${STATUTS[st][0]}</span>`).join('')}</div>
     </div>
     <div class="panel">
@@ -95,8 +98,9 @@ const heure = (iso) => new Date(iso).toLocaleString('fr-FR', { weekday: 'long', 
 const encart = (titre, niveau, etat, detail) => `<div class="al" style="--c:${COULEUR_ALERTE[niveau]}"><b>${titre}</b><em>${etat}</em><small>${detail}</small></div>`;
 function alerteCrues(b) {
   const lien = '<a href="https://www.vigicrues.gouv.fr/">vigicrues.gouv.fr</a>', c = crues(b);
+  if (b?.statut === 'sans_station') return encart('Crues', 0, 'Non concerné', `Aucun cours d’eau surveillé par ${lien} à moins de 15 km.`);
   if (!c) return encart('Crues', 0, 'Indisponible', `Pas de donnée récente. Consultez ${lien}.`);
-  return encart('Crues', c.niveau, `Vigilance ${COULEURS[c.niveau]}`, `${c.niveau > 1 ? 'Éloignez-vous des cours d’eau.' : 'Pas de crue annoncée.'} Rivières suivies : ${liste(b.troncons.map((t) => esc(t.libelle)))}. Source : ${lien}, relevé ${heure(b.collecte_le)}.`);
+  return encart('Crues', c.niveau, `Vigilance ${COULEURS[c.niveau]}`, `${c.niveau > 1 ? 'Éloignez-vous des cours d’eau.' : 'Pas de crue annoncée.'} Rivières suivies : ${liste(b.troncons.map((t) => `${esc(t.libelle)}${aDistance(t.km)}`))}. Source : ${lien}, relevé ${heure(b.collecte_le)}.`);
 }
 function alerteMeteo(b) {
   const lien = '<a href="https://vigilance.meteofrance.fr/">vigilance.meteofrance.fr</a>', m = meteo(b);
@@ -116,14 +120,14 @@ function eau(d) {
   if (dispo(q)) {
     const creux = creuxOxygene(q);
     const propres = q.stations.every((x) => Object.entries(x.parametres).every(([p, v]) => p === 'temperature' || noteAnalyse(p, v.valeur) >= 4));
-    titre = `L'eau : nos ruisseaux ${propres ? 'sont propres' : 'sont à surveiller'}${creux.length ? `${propres ? ', mais' : ' et'} manquent d'oxygène l'été` : ''}`;
-    intro.push(`La qualité de l'eau est mesurée sur ${q.stations.length > 1 ? 'les ruisseaux suivants' : 'un ruisseau'} : ${liste(q.stations.map((x) => esc(x.cours_eau)))}.`);
+    titre = `L'eau : nos cours d'eau ${propres ? 'sont propres' : 'sont à surveiller'}${creux.length ? `${propres ? ', mais' : ' et'} manquent d'oxygène l'été` : ''}`;
+    intro.push(`La qualité de l'eau est mesurée sur ${liste(q.stations.map((x) => `${esc(milieu(x.cours_eau))}${aDistance(x.km)}`))}.`);
     const st = q.stations.find((x) => x.parametres.oxygene);
     if (st) {
       const o = st.parametres.oxygene, bas = o.serie.reduce((a, b) => (b[1] < a[1] ? b : a));
-      panneaux += `<div class="panel chart"><h3 class="pt">Le ${esc(st.cours_eau)} : oxygène dans l'eau</h3>
+      panneaux += `<div class="panel chart"><h3 class="pt">${esc(majuscule(st.cours_eau))} : oxygène dans l'eau</h3>
         <div class="facts"><div><small>${majuscule(moisAn(o.date))}</small><b>${nb(o.valeur, 1)} mg/L</b></div><div><small>Plus bas (${moisAn(bas[0])})</small><b${bas[1] < 6 ? ' style="color:var(--bad)"' : ''}>${nb(bas[1], 1)} mg/L</b></div></div>
-        <svg id="o2" height="200" role="img" aria-label="Oxygène dissous dans le ${esc(st.cours_eau)} depuis ${o.serie[0][0].slice(0, 4)}, avec les seuils du bon état"></svg>
+        <svg id="o2" height="200" role="img" aria-label="Oxygène dissous dans ${esc(milieu(st.cours_eau))} depuis ${o.serie[0][0].slice(0, 4)}, avec les seuils du bon état"></svg>
         <p class="src">Station « ${esc(st.libelle)} ». Au-dessus de 8 mg/L : très bon ; de 6 à 8 : bon ; de 4 à 6 : moyen. L'oxygène baisse quand l'eau est chaude et basse. Source : ${esc(q.source)}.</p></div>`;
     }
     const lignes = PARAMS.filter(([p]) => q.stations.some((x) => x.parametres[p])).map(([p, nom, dec]) => `<span>${nom}</span>${q.stations.map((x) => {
@@ -133,32 +137,32 @@ function eau(d) {
       return `<span>${nb(v.valeur, dec)}${c ? ` <em style="--c:${c[1]}">${c[0]}</em>` : ''}</span>`;
     }).join('')}`).join('');
     panneaux += `<div class="panel"><h3 class="pt">Dernières analyses (${jour(q.date_donnee)})</h3>
-      <div class="q" style="--n:${q.stations.length}"><span class="h"></span>${q.stations.map((x) => `<span class="h">${esc(x.cours_eau)}</span>`).join('')}<hr>${lignes}</div>
+      <div class="q" style="--n:${q.stations.length}"><span class="h"></span>${q.stations.map((x) => `<span class="h">${esc(majuscule(x.cours_eau))}</span>`).join('')}<hr>${lignes}</div>
       ${source(q, 'Seuils de qualité des cours d’eau : nitrates très bon sous 10 mg/L, phosphore total très bon sous 0,05 mg/L.')}</div>`;
-  } else panneaux += absent('Qualité des ruisseaux');
+  } else panneaux += absent('Qualité des cours d’eau', q);
 
   if (dispo(h)) {
-    panneaux += `<div class="panel chart"><h3 class="pt">${esc(h.libelle)} : hauteur d'eau</h3>
+    panneaux += `<div class="panel chart"><h3 class="pt">${esc(h.libelle)}${aDistance(h.km)} : hauteur d'eau</h3>
       <div class="facts"><div><small>Pic des 60 derniers jours</small><b>${jour(h.pic[0], false)}</b></div><div><small>Dernière mesure</small><b>${jour(h.date_donnee, false)}</b></div></div>
       <svg id="hauteur" height="190" role="img" aria-label="Hauteur maximale par jour, du ${jour(h.serie_max_jour[0][0])} au ${jour(h.serie_max_jour.at(-1)[0])}"></svg>
       ${source(h, `Hauteur maximale par jour, en mm par rapport au repère de la station.${h.interrompue ? ` Les mesures sont interrompues depuis le ${jour(h.date_donnee, false)}.` : ''}`)}</div>`;
-  } else panneaux += absent('Hauteur d’eau');
+  } else panneaux += absent('Hauteur d’eau', h);
 
   if (dispo(n)) {
-    intro.push(`La nappe d'eau souterraine est suivie à ${esc(n.libelle)}.`);
-    panneaux += `<div class="panel chart"><h3 class="pt">La nappe sous la commune (${esc(n.libelle)})</h3>
+    intro.push(`La nappe d'eau souterraine est suivie à ${esc(n.libelle)}${aDistance(n.km)}.`);
+    panneaux += `<div class="panel chart"><h3 class="pt">${n.km >= 3 ? `La nappe suivie la plus proche : ${esc(n.libelle)}${aDistance(n.km)}` : `La nappe sous la commune (${esc(n.libelle)})`}</h3>
       <div class="facts"><div><small>${majuscule(jour(n.date_donnee, false))}</small><b>${nb(n.profondeur, 2)} m</b></div>${n.mediane_meme_jour === null ? '' : `<div><small>Habituellement à cette date</small><b>${nb(n.mediane_meme_jour, 2)} m</b></div>`}</div>
       <svg id="nappe" height="190" role="img" aria-label="Profondeur de la nappe depuis ${moisAn(n.serie[0][0])}"></svg>
       ${source(n, `Profondeur de l'eau sous le sol : plus la courbe est haute, plus la nappe est pleine. Piézomètre ${esc(n.code_bss)}, suivi depuis ${n.suivi_depuis.slice(0, 4)}.`)}</div>`;
-  } else panneaux += absent('Nappe souterraine');
+  } else panneaux += absent('Nappe souterraine', n);
 
   if (dispo(t)) {
     const m = MOIS[t.mois - 1], an = t.date_donnee.slice(0, 4), hist = t.historique_meme_mois, r = t.annees_plus_basses?.length;
-    panneaux += `<div class="panel chart"><h3 class="pt">${esc(t.libelle)} : ${m} année par année</h3>
+    panneaux += `<div class="panel chart"><h3 class="pt">${esc(t.libelle)}${aDistance(t.km)} : ${m} année par année</h3>
       <div class="facts">${t.moyenne_mois_en_cours === null ? '' : `<div><small>${majuscule(m)} ${an} (${pluriel(t.nb_jours, 'jour', 'jours')})</small><b${t.pourcentage_normale < 50 ? ' style="color:var(--bad)"' : ''}>${nb(t.moyenne_mois_en_cours / 1000, 2)} m³/s</b></div>`}<div><small>${majuscule(m)} habituel</small><b>${nb(t.mediane_meme_mois / 1000, 2)} m³/s</b></div></div>
-      <svg id="debit" height="180" role="img" aria-label="Débit moyen de ${m}, de ${hist[0][0]} à ${an}"></svg>
-      ${source(t, `Débit moyen de ${m}, comparé à la médiane ${hist[0][0]}–${hist.at(-1)[0]}.${t.moyenne_mois_en_cours === null ? '' : ` ${r ? `Il a été plus bas ${r} fois sur ${hist.length} ans.` : `C'est le plus bas en ${hist.length} ans.`} Le mois n'est pas forcément fini${debitEnHausse(t) ? ', et la rivière remonte' : ''}.`}`)}</div>`;
-  } else panneaux += absent('Débit de la rivière');
+      <svg id="debit" height="180" role="img" aria-label="Débit moyen ${deMois(m)}, de ${hist[0][0]} à ${an}"></svg>
+      ${source(t, `Débit moyen ${deMois(m)}, comparé à la médiane ${hist[0][0]}–${hist.at(-1)[0]}.${t.moyenne_mois_en_cours === null ? '' : ` ${r ? `Il a été plus bas ${r} fois sur ${hist.length} ans.` : `C'est le plus bas en ${hist.length} ans.`} Le mois n'est pas forcément fini${debitEnHausse(t) ? ', et la rivière remonte' : ''}.`}`)}</div>`;
+  } else panneaux += absent('Débit de la rivière', t);
 
   const a = dispo(s) ? secheresse(s) : null;
   const seche = !dispo(s)
@@ -253,7 +257,7 @@ function ciel(b) {
     : 'Le satellite ne détecte pas d’extinction de l’éclairage public en cœur de nuit.';
   $('ciel-commune').innerHTML = `<p class="lede">${phrase}</p>
     <div class="panel chart"><h3 class="pt">Lumière de la commune vue par satellite, la nuit</h3>
-    <div class="facts">${baisse === null || b.hors_detection ? '' : `<div><small>Entre ${debut} et ${fin}</small><b>${baisse > 0 ? '+' : baisse < 0 ? '−' : ''}${Math.abs(baisse)} %</b></div>`}${b.hors_detection ? '' : `<div><small>Plus sombre que</small><b>${p} % des communes éclairées</b></div>`}</div>
+    <div class="facts">${baisse === null || b.hors_detection ? '' : `<div><small>Entre ${debut} et ${fin}</small><b>${baisse > 0 ? '+' : baisse < 0 ? '−' : ''}${Math.abs(baisse)} %</b></div>`}${b.hors_detection ? '' : `<div><small>${p < 50 ? 'Plus éclairée que' : 'Plus sombre que'}</small><b>${p < 50 ? 100 - p : p} % des communes éclairées</b></div>`}</div>
     <svg id="lumiere" height="190" role="img" aria-label="Luminosité nocturne de la commune, mois par mois, de ${debut} à ${fin}"></svg>
     ${source(b, 'Une valeur par mois, mesurée en cœur de nuit. Plus la courbe est basse, plus la nuit est noire. Les lignes verticales marquent les extinctions détectées.')}</div>`;
   dessiner('lumiere', (W) => dessinLumiere(W, b));
@@ -271,11 +275,13 @@ function dessinLumiere(W, b) {
 /* ---------- Espaces naturels et gestes ---------- */
 const ARBRE = '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#123d30"/><path d="M22 9l9 14h-5l7 11H11l7-11h-5z" fill="#d9f27a"/></svg>';
 const VAGUE = '<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#2f86ad"/><path d="M8 26c5-6 9 6 14 0s9 6 14 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
+// Noms officiels tout en majuscules : on les rend plus lisibles (les accents manquent à la source)
+const lisible = (nom) => (nom === nom.toUpperCase() ? majuscule(nom.toLowerCase()) : nom);
 function espaces(b) {
   if (!dispo(b)) return remplir('espaces', `<h2>Espaces naturels</h2>${absent('Espaces naturels')}`);
   const carte = (e) => {
     const parc = e.type === 'Parc naturel régional', lien = /^https:\/\//.test(e.url ?? '') ? ` <a href="${esc(e.url)}">Voir la fiche INPN</a>.` : '';
-    return `<div class="panel zone">${parc ? ARBRE : VAGUE}<div><h3>${parc ? 'Parc naturel régional ' : ''}${esc(e.nom_affiche ?? e.nom)}</h3><p>${parc ? 'La commune est dans le Parc.' : `${esc(e.type)}, en partie sur la commune.`}${lien}</p></div></div>`;
+    return `<div class="panel zone">${parc ? ARBRE : VAGUE}<div><h3>${parc ? 'Parc naturel régional ' : ''}${esc(e.nom_affiche ?? lisible(e.nom))}</h3><p>${parc ? 'La commune est dans le Parc.' : `${esc(e.type)}, en partie sur la commune.`}${lien}</p></div></div>`;
   };
   const natura = b.espaces.some((e) => e.type.startsWith('Natura'));
   remplir('espaces', `<h2>Espaces naturels</h2>${b.espaces.some((e) => e.type.startsWith('ZNIEFF')) ? '<p class="lede">Une ZNIEFF est un secteur repéré par les naturalistes pour sa richesse. Ce n’est pas une protection en soi.</p>' : ''}${b.espaces.map(carte).join('')}${natura ? '' : '<p class="src">Aucun site Natura 2000 sur la commune.</p>'}${source(b)}`);
@@ -306,9 +312,44 @@ function etoiles(W) {
   return r;
 }
 
+/* ---------- Recherche de commune et version pour les mairies ---------- */
+const simple = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+async function preparerRecherche() {
+  let communes;
+  try { communes = await (await fetch('data/communes.json', { cache: 'no-cache' })).json(); } catch { return; } // sans la liste, pas de recherche
+  $('communes').innerHTML = communes.map((c) => `<option value="${esc(c.nom)}">${esc(c.departement)}</option>`).join('');
+  $('chercher').hidden = false;
+  const aller = (signaler) => {
+    const mot = simple($('nom-commune').value);
+    if (!mot) return;
+    const exactes = communes.filter((c) => simple(c.nom) === mot || c.code === mot), debut = communes.filter((c) => simple(c.nom).startsWith(mot));
+    const trouvee = exactes[0] ?? (signaler && debut.length === 1 ? debut[0] : null);
+    if (trouvee) location.href = `?commune=${trouvee.code}`;
+    else if (signaler) $('reponse').textContent = debut.length ? 'Précisez le nom.' : `Pas encore suivie. Communes disponibles : ${liste(communes.map((c) => c.nom))}.`;
+  };
+  $('chercher').addEventListener('submit', (e) => { e.preventDefault(); aller(true); });
+  $('nom-commune').addEventListener('input', (e) => { $('reponse').textContent = ''; if (!e.inputType || e.inputType === 'insertReplacementText') aller(false); }); // choix dans la liste
+}
+// ?embed=1 : seulement le titre et le bilan, pour le site d'une mairie. Les liens ouvrent la page complète.
+function modeMairie() {
+  document.body.classList.add('embed');
+  const base = document.createElement('base');
+  base.href = `${location.origin}${location.pathname}?commune=${insee}`;
+  base.target = '_blank';
+  document.head.append(base);
+  $('complete').hidden = false;
+  $('complete').href = base.href;
+}
+function codeMairie(d) {
+  const adresse = `${location.origin}${location.pathname}?commune=${d.commune.code}&embed=1`;
+  $('code-mairie').value = `<iframe src="${esc(adresse)}" title="Pouls du Vivant – ${esc(d.commune.nom)}" style="width:100%;height:1080px;border:0" loading="lazy"></iframe>`;
+}
+
 /* ---------- Démarrage ---------- */
 const demande = new URLSearchParams(location.search).get('commune') ?? '24100';
 const insee = /^\d[\dAB]\d{3}$/.test(demande) ? demande : '24100';
+preparerRecherche();
+if (new URLSearchParams(location.search).get('embed') === '1') modeMairie();
 try {
   const r = await fetch(`data/${insee}.json`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -321,6 +362,7 @@ try {
   espaces(d.espaces_naturels);
   agir(d);
   dessiner('stars', etoiles);
+  codeMairie(d);
   // Les rubriques n'existaient pas au chargement : on rejoint celle demandée dans l'adresse.
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 } catch (e) {

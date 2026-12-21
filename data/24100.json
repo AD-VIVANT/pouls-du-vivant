@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T12:18:12.413Z",
+ "genere_le": "2026-12-21T12:29:57.314Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,9 +2914,10 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
+  "km": 10.1,
   "unite": "mm",
   "date_donnee": "2026-12-09T05:00:00Z",
   "derniere_mesure": {
@@ -3122,9 +3123,10 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
+  "km": 6.9,
   "unite": "l/s",
   "date_donnee": "2026-12-20",
   "mois": 12,
@@ -3607,12 +3609,13 @@
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:11:16.461Z",
+  "collecte_le": "2026-12-21T12:25:17.037Z",
   "date_donnee": "2025-12-11",
   "stations": [
    {
     "station": "05021800",
-    "cours_eau": "Trieux",
+    "cours_eau": "Le Trieux",
+    "km": 1.9,
     "libelle": "Le Trieux au niveau de Champniers et Reilhac",
     "parametres": {
      "temperature": {
@@ -4839,7 +4842,8 @@
    },
    {
     "station": "05021750",
-    "cours_eau": "Nauzon",
+    "cours_eau": "Le Nauzon",
+    "km": 2.8,
     "libelle": "Le Nauzon à Champniers-et-Reilhac",
     "parametres": {
      "temperature": {
@@ -6069,9 +6073,10 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:11:16.461Z",
+  "collecte_le": "2026-12-21T12:25:17.037Z",
   "code_bss": "07104X0502/F",
   "libelle": "La Parentie",
+  "km": 0.4,
   "unite": "m sous le sol",
   "date_donnee": "2026-12-19",
   "profondeur": 0.56,
@@ -9166,7 +9171,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "date_donnee": "2026-12-21",
   "restriction": false,
   "zones": [],
@@ -9174,12 +9179,13 @@
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "date_donnee": "2026-12-21",
   "troncons": [
    {
     "troncon": "LA14",
-    "libelle": "Bandiat et Tardoire",
+    "libelle": "Bandiat - Tardoire",
+    "km": 13,
     "niveau": 1
    }
   ],
@@ -9187,7 +9193,7 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "date_donnee": "2026-12-21",
   "bulletin": "2026-12-21T05:00:17Z",
   "departement": "24",
@@ -9197,7 +9203,7 @@
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:18:12.413Z",
+  "collecte_le": "2026-12-21T12:29:57.314Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
@@ -9792,7 +9798,7 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:11:16.461Z",
+  "collecte_le": "2026-12-21T12:25:17.037Z",
   "date_donnee": "2026-12-21",
   "espaces": [
    {
@@ -9820,7 +9826,7 @@
  },
  "especes_menacees": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:11:16.461Z",
+  "collecte_le": "2026-12-21T12:25:17.037Z",
   "date_donnee": "2026-12-21",
   "depuis": 2016,
   "zone": "contour de la commune + 10 km",
@@ -9867,6 +9873,12 @@
     "VU": 4,
     "NT": 1
    }
+  },
+  "vertebres_connus": {
+   "Oiseau": 126,
+   "Mammifère": 56,
+   "Amphibien": 13,
+   "Reptile": 11
   },
   "especes": [
    {
@@ -11581,6 +11593,19 @@
     "derniere_annee": 2005
    },
    {
+    "cd_nom": 79278,
+    "nom": "Lézard vivipare",
+    "latin": "Zootoca vivipara",
+    "groupe": "Reptile",
+    "statut": "NT",
+    "statut_france": "NT",
+    "annee_france": 2026,
+    "listes_rouges": [
+     "UICN France, MNHN et partenaires. 2026. Liste rouge des reptiles et amphibiens de France hexagonale"
+    ],
+    "derniere_annee": 2005
+   },
+   {
     "cd_nom": 88578,
     "nom": "Laîche de Host",
     "latin": "Carex hostiana",
@@ -11593,19 +11618,6 @@
     "annee_region": 2018,
     "listes_rouges": [
      "Anonyme. 2018. Liste rouge régionale de la flore vasculaire d'Aquitaine. CBN Sud-Atlantique. Fichier Excel."
-    ],
-    "derniere_annee": 2005
-   },
-   {
-    "cd_nom": 79278,
-    "nom": "Lézard vivipare",
-    "latin": "Zootoca vivipara",
-    "groupe": "Reptile",
-    "statut": "NT",
-    "statut_france": "NT",
-    "annee_france": 2026,
-    "listes_rouges": [
-     "UICN France, MNHN et partenaires. 2026. Liste rouge des reptiles et amphibiens de France hexagonale"
     ],
     "derniere_annee": 2005
    },
@@ -11910,7 +11922,7 @@
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:11:16.461Z",
+  "collecte_le": "2026-12-21T12:25:17.037Z",
   "date_donnee": "2026-12-21",
   "especes": [
    {

@@ -1,16 +1,123 @@
 {
   "24100": {
     "nom": "Champniers-et-Reilhac",
-    "hauteur": { "station": "R104000101", "libelle": "Le Trieux à Bussière-Badil" },
-    "debit": { "station": "R103001001", "libelle": "La Tardoire à Maisonnais-sur-Tardoire" },
+    "departement": "Dordogne",
+    "hauteur": {
+      "station": "R104000101",
+      "libelle": "Le Trieux à Bussière-Badil",
+      "km": 10.1
+    },
+    "debit": {
+      "station": "R103001001",
+      "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
+      "km": 6.9
+    },
     "qualite": [
-      { "station": "05021800", "cours_eau": "Trieux" },
-      { "station": "05021750", "cours_eau": "Nauzon" }
+      {
+        "station": "05021800",
+        "cours_eau": "Le Trieux",
+        "km": 1.9
+      },
+      {
+        "station": "05021750",
+        "cours_eau": "Le Nauzon",
+        "km": 2.8
+      }
     ],
-    "nappe": { "code_bss": "07104X0502/F", "libelle": "La Parentie" },
-    "crues": [{ "troncon": "LA14", "libelle": "Bandiat et Tardoire" }],
+    "nappe": {
+      "code_bss": "07104X0502/F",
+      "libelle": "La Parentie",
+      "km": 0.4
+    },
+    "crues": [
+      {
+        "troncon": "LA14",
+        "libelle": "Bandiat - Tardoire",
+        "km": 13
+      }
+    ],
     "exclusions": {
       "Parnassius apollo": "Papillon de montagne : une seule donnée dans le secteur, sans doute erronée"
+    },
+    "notes": {
+      "Ophrys iricolor": "Une seule donnée, à confirmer",
+      "Margaritifera margaritifera": "En partie réintroduite sur la haute Dronne"
     }
+  },
+  "24311": {
+    "nom": "Nontron",
+    "departement": "Dordogne",
+    "hauteur": {
+      "station": "P801251001",
+      "libelle": "La Dronne à Saint-Pardoux-la-Rivière",
+      "km": 5.8
+    },
+    "debit": {
+      "station": "R113041001",
+      "libelle": "Le Bandiat à Saint-Martial-de-Valette",
+      "km": 3
+    },
+    "qualite": [
+      {
+        "station": "05022705",
+        "cours_eau": "Le Bandiat",
+        "km": 3
+      },
+      {
+        "station": "05035200",
+        "cours_eau": "La Dronne",
+        "km": 5.8
+      }
+    ],
+    "nappe": {
+      "code_bss": "07348X0015/F",
+      "libelle": "Quinsac",
+      "km": 11.8
+    },
+    "crues": [
+      {
+        "troncon": "LA14",
+        "libelle": "Bandiat - Tardoire",
+        "km": 14
+      }
+    ]
+  },
+  "87085": {
+    "nom": "Limoges",
+    "departement": "Haute-Vienne",
+    "hauteur": {
+      "station": "L061402001",
+      "libelle": "L'Aurence à Isle",
+      "km": 5.8
+    },
+    "debit": {
+      "station": "L040061002",
+      "libelle": "La Vienne à Limoges",
+      "km": 4.8
+    },
+    "qualite": [
+      {
+        "station": "04078050",
+        "cours_eau": "la Cane",
+        "km": 7.8
+      },
+      {
+        "station": "04078100",
+        "cours_eau": "la Vienne",
+        "km": 7.8
+      }
+    ],
+    "nappe": {
+      "code_bss": "06882X0213/F1",
+      "libelle": "Couzeix",
+      "km": 4.4
+    },
+    "crues": [
+      {
+        "troncon": "VT6",
+        "libelle": "Vienne limousine",
+        "km": 5
+      }
+    ]
   }
 }

@@ -17,12 +17,14 @@
 <header class="hero">
   <div class="w">
     <div class="brand"><b>Pouls du Vivant</b><span id="commune">Nature à ma porte</span></div>
+    <form id="chercher" hidden><label for="nom-commune">Changer de commune</label><input id="nom-commune" list="communes" autocomplete="off" placeholder="Nom de la commune"><button>Voir</button><datalist id="communes"></datalist><output id="reponse"></output></form>
     <svg class="ecg" viewBox="0 0 1000 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 H300 l14 -6 l10 6 h30 l10 -22 l12 40 l10 -24 l8 6 h40 l16 -8 l14 8 H1000"/></svg>
     <div class="hgrid">
       <div>
         <h1 id="headline">Chargement des données…</h1>
         <p class="sub1" id="subline"></p>
         <p class="maj" id="maj"></p>
+        <a id="complete" hidden>Voir la page complète</a>
       </div>
       <div class="health">
         <h2>Bilan de santé de la commune</h2>
@@ -58,6 +60,12 @@
 
 <section id="espaces"><div class="w"></div></section>
 <section id="agir"><div class="w"></div></section>
+
+<section id="mairie"><div class="w">
+  <h2>Pour les mairies</h2>
+  <p class="lede">Une version courte, avec le titre du jour et le bilan de santé, peut s'afficher sur le site de la commune. Il suffit d'y coller cette ligne :</p>
+  <textarea id="code-mairie" readonly rows="3" aria-label="Code à coller dans le site de la mairie" onclick="this.select()"></textarea>
+</div></section>
 
 <section id="sources"><div class="w">
   <h2>Sources</h2>

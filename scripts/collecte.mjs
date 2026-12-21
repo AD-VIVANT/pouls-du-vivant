@@ -124,7 +124,7 @@ function zoneElargie(contour, km) {
 
 // ---------- Les blocs ----------
 
-async function blocHauteur({ station, libelle }) {
+async function blocHauteur({ station, libelle, km }) {
   const depuis = ilYA(60);
   const [jours, direct] = await Promise.all([
     hubeau('/v2/hydrometrie/obs_elab', { code_entite: station, grandeur_hydro_elab: 'HIXnJ', date_debut_obs_elab: depuis, size: 500 }),
@@ -135,7 +135,7 @@ async function blocHauteur({ station, libelle }) {
   if (!serie.length && !derniere) throw new Error('aucune mesure de hauteur');
   const derniereDate = derniere?.date_obs ?? serie.at(-1)[0];
   return {
-    station, libelle, unite: 'mm',
+    station, libelle, km, unite: 'mm',
     date_donnee: derniereDate,
     derniere_mesure: derniere ? { date: derniere.date_obs, valeur: derniere.resultat_obs } : null,
     interrompue: maintenant - new Date(derniereDate) > 2 * 864e5, // plus de 2 jours sans mesure
@@ -145,7 +145,7 @@ async function blocHauteur({ station, libelle }) {
   };
 }
 
-async function blocDebit({ station, libelle }) {
+async function blocDebit({ station, libelle, km }) {
   const mois = AUJOURDHUI.slice(5, 7), debutMois = `${AUJOURDHUI.slice(0, 7)}-01`;
   const [mensuel, jours] = await Promise.all([
     hubeau('/v2/hydrometrie/obs_elab', { code_entite: station, grandeur_hydro_elab: 'QmM', size: 5000 }),
@@ -161,7 +161,7 @@ async function blocDebit({ station, libelle }) {
   // Le 1er du mois, il n'y a pas encore de moyenne : on l'indique par null.
   const moy = duMois.length ? moyenne(duMois.map((j) => j[1])) : null;
   return {
-    station, libelle, unite: 'l/s',
+    station, libelle, km, unite: 'l/s',
     date_donnee: serie.at(-1)[0],
     mois: Number(mois),
     moyenne_mois_en_cours: moy === null ? null : arrondi(moy, 0),
@@ -190,7 +190,7 @@ function classer(valeur, { seuils, decroissant }) {
   return ['très bon', 'bon', 'moyen', 'médiocre'][rang] ?? 'mauvais';
 }
 async function blocQualite(stations) {
-  const resultats = await Promise.all(stations.map(async ({ station, cours_eau }) => {
+  const resultats = await Promise.all(stations.map(async ({ station, cours_eau, km }) => {
     const lignes = await hubeau('/v2/qualite_rivieres/analyse_pc', {
       code_station: station, code_parametre: Object.keys(PARAMETRES).join(','),
       date_debut_prelevement: `${ANNEE - 5}-01-01`, sort: 'desc', size: 5000,
@@ -205,7 +205,7 @@ async function blocQualite(stations) {
       const [date, valeur] = serie.at(-1);
       parametres[p.cle] = { unite: p.unite, date, valeur, classe: classer(valeur, p), serie };
     }
-    return { station, cours_eau, libelle: lignes[0].libelle_station, parametres };
+    return { station, cours_eau, km, libelle: lignes[0].libelle_station, parametres };
   }));
   return {
     date_donnee: resultats.flatMap((s) => Object.values(s.parametres).map((p) => p.date)).sort().at(-1),
@@ -214,7 +214,7 @@ async function blocQualite(stations) {
   };
 }
 
-async function blocNappe({ code_bss, libelle }) {
+async function blocNappe({ code_bss, libelle, km }) {
   const lignes = await hubeau('/v1/niveaux_nappes/chroniques', {
     code_bss, sort: 'asc', size: 20000, fields: 'date_mesure,profondeur_nappe',
   });
@@ -231,7 +231,7 @@ async function blocNappe({ code_bss, libelle }) {
   }
   const depuis = `${ANNEE - 2}-12-01`;
   return {
-    code_bss, libelle, unite: 'm sous le sol',
+    code_bss, libelle, km, unite: 'm sous le sol',
     date_donnee: date, profondeur, suivi_depuis: serie[0][0],
     mediane_meme_jour: comparaison.length ? arrondi(mediane(comparaison.map((c) => c[1]))) : null,
     // La nappe est plus haute quand la profondeur est plus petite.
@@ -254,10 +254,10 @@ async function blocCrues(troncons) {
   const carte = await interroger('https://www.vigicrues.gouv.fr/services/1/InfoVigiCru.geojson');
   return {
     date_donnee: AUJOURDHUI,
-    troncons: troncons.map(({ troncon, libelle }) => {
+    troncons: troncons.map(({ troncon, libelle, km }) => {
       const niveau = Number(carte.features.find((f) => f.properties.CdEntCru === troncon)?.properties.NivInfViCr);
       if (!(niveau >= 1 && niveau <= 4)) throw new Error(`niveau de crue illisible pour ${troncon}`);
-      return { troncon, libelle, niveau };
+      return { troncon, libelle, km, niveau };
     }),
     source: 'Vigicrues',
   };
@@ -337,35 +337,37 @@ async function lignesListeRouge(type) {
 const GROUPES = [
   [/amphibien|reptile/i, 'Amphibien ou reptile'], // précisé ensuite avec la classe donnée par GBIF
   [/oiseaux/i, 'Oiseau'], [/mammif|chiropt/i, 'Mammifère'],
-  [/papillons|rhopaloc|libellules|odonates|orthopt|eph[ée]m|éph[ée]m|perles/i, 'Insecte'], [/flore|orchid/i, 'Plante'],
+  [/papillons|rhopaloc|col[ée]opt|libellules|odonates|orthopt|eph[ée]m|éph[ée]m|perles/i, 'Insecte'], [/flore|orchid/i, 'Plante'],
 ];
 const MENACE = ['CR', 'EN', 'VU', 'NT']; // du plus grave au moins grave
 
 // Table des espèces menacées en France ou dans la région, avec leur identifiant GBIF.
 // Longue à construire, donc gardée 30 jours. Une ligne par espèce et par liste rouge.
-const VERSION_TABLE = 2; // à augmenter si le contenu de la table change
-async function tableStatuts() {
-  const fichier = 'data/ref/statuts-especes.json';
+// Deux fichiers : la France (commun à toutes les communes) et la région (un par département).
+const VERSION_TABLE = 3; // à augmenter si le contenu de la table change
+async function tableStatuts(portee) {
+  const fichier = portee === 'france' ? 'data/ref/statuts-france.json' : `data/ref/statuts-region-${insee.slice(0, 2)}.json`;
   const lu = await lireJsonOuNull(fichier);
   const cache = lu?.version === VERSION_TABLE ? lu : null;
-  if (cache && maintenant - new Date(cache.date_collecte) < 30 * 864e5) return cache.especes;
+  if (cache && maintenant - new Date(cache.date_collecte) < 30 * 864e5) return cache;
   try {
-    const [toutesNationales, regionales] = await Promise.all([lignesListeRouge('LRN'), lignesListeRouge('LRR')]);
-    const nationales = toutesNationales
+    const lignes = (await lignesListeRouge(portee === 'france' ? 'LRN' : 'LRR'))
+      .filter((l) => !/hivernant|de passage|migrateur/i.test(l.source)) // on ne garde que les oiseaux nicheurs
       .filter((l) => !/reptiles et amphibiens/i.test(l.source)) // liste de 2015, remplacée par celle de 2026
       .filter((l) => !(/oiseaux/i.test(l.source) && /2011/.test(l.source))); // on garde les nicheurs (2016)
-    const enFrance = new Map(nationales.map((l) => [l.taxon.referenceId, l.statusCode.replace('*', '')]));
-    const fiche = (l, portee) => {
+    const fiche = (l) => {
       const source = l.source.replace(/<[^>]+>/g, '').replaceAll('&amp;', '&');
       return {
         cd_nom: l.taxon.referenceId, latin: l.taxon.scientificName, statut: l.statusCode.replace('*', ''),
         groupe: GROUPES.find(([motif]) => motif.test(source))?.[1] ?? 'Autre', source, portee,
-        ...(portee === 'region' && { region: l.locationName, statut_france: enFrance.get(l.taxon.referenceId) ?? null }),
+        ...(portee === 'region' && { region: l.locationName }),
       };
     };
-    const especes = [...nationales.map((l) => fiche(l, 'france')), ...regionales.map((l) => fiche(l, 'region'))].filter((e) => MENACE.includes(e.statut));
+    const toutes = lignes.map(fiche), especes = toutes.filter((e) => MENACE.includes(e.statut));
+    // Statut national des espèces non menacées (« préoccupation mineure »…), pour l'afficher à côté du statut régional
+    const autres = portee === 'france' ? Object.fromEntries(toutes.filter((e) => !MENACE.includes(e.statut)).map((e) => [e.cd_nom, e.statut])) : undefined;
     // Deux ajouts à la main : la liste rouge 2026 et les statuts qui manquent dans TAXREF.
-    for (const f of ['liste-rouge-reptiles-amphibiens-2026', 'complements-liste-rouge']) {
+    for (const f of portee === 'france' ? ['liste-rouge-reptiles-amphibiens-2026', 'complements-liste-rouge'] : []) {
       const ajout = await lireJson(`config/${f}.json`);
       especes.push(...ajout.especes.map(([cd_nom, latin, nom, statut, groupe]) => ({ cd_nom, latin, nom, statut, groupe, source: ajout.source, portee: 'france' })));
     }
@@ -381,16 +383,17 @@ async function tableStatuts() {
       e.gbif = lien?.cle ?? null;
       if (e.groupe === 'Amphibien ou reptile') e.groupe = lien?.classe === 'Amphibia' ? 'Amphibien' : 'Reptile';
     }
-    await ecrireJson(fichier, { version: VERSION_TABLE, date_collecte: maintenant.toISOString(), non_reliees: especes.filter((e) => !e.gbif).length, especes });
-    return especes;
+    const table = { version: VERSION_TABLE, date_collecte: maintenant.toISOString(), non_reliees: especes.filter((e) => !e.gbif).length, autres, especes };
+    await ecrireJson(fichier, table);
+    return table;
   } catch (e) {
-    if (cache) { console.warn(`  Statuts : table précédente conservée (${e.message})`); return cache.especes; }
+    if (cache) { console.warn(`  Statuts (${portee}) : table précédente conservée (${e.message})`); return cache; }
     throw e;
   }
 }
 
 // Réunit les lignes d'une même espèce. « statut » est le plus grave des deux, France ou région.
-function fusionner(lignes) {
+function fusionner(lignes, autres) {
   const annee = (e) => Number(e.source.match(/\b20\d\d\b/)?.[0]) || null;
   const parEspece = new Map();
   for (const e of lignes) if (e.gbif) parEspece.set(e.gbif, [...(parEspece.get(e.gbif) ?? []), e]);
@@ -400,7 +403,7 @@ function fusionner(lignes) {
     const statut = MENACE.find((st) => st === f?.statut || st === r?.statut);
     return {
       ...(f ?? r), statut,
-      statut_france: f?.statut ?? r.statut_france, annee_france: f ? annee(f) : null,
+      statut_france: f?.statut ?? autres[r.cd_nom] ?? null, annee_france: f ? annee(f) : null,
       ...(r && { statut_region: r.statut, region: r.region, annee_region: annee(r) }),
       listes: [f?.source, r?.source].filter(Boolean),
     };
@@ -439,8 +442,9 @@ async function demanderNom(e) {
 
 async function blocEspeces(commune) {
   const zone = zoneElargie(commune.contour, 10);
-  const [statuts, presentes, recentes, toutes, saison, saisonAvant, ...plantnet] = await Promise.all([
-    tableStatuts(),
+  const enFrance = await tableStatuts('france'), enRegion = await tableStatuts('region');
+  const statuts = [...enFrance.especes, ...enRegion.especes];
+  const [presentes, recentes, toutes, saison, saisonAvant, ...plantnet] = await Promise.all([
     especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`),
     especesVues(zone, `${ANNEE_FANTOME + 1},${ANNEE}`),
     especesVues(zone, `1900,${ANNEE}`),
@@ -450,11 +454,12 @@ async function blocEspeces(commune) {
   ]);
   const mentions = await lireJson('config/mentions.json');
   // Espèces écartées à la main, partout (mentions.json) ou dans cette commune (communes.json), avec la raison
+  const notes = { ...mentions.especes, ...config.notes };
   const exclues = { ...mentions.exclusions, ...config.exclusions };
-  const uniques = fusionner(statuts).filter((e) => !exclues[e.latin])
+  const uniques = fusionner(statuts, enFrance.autres).filter((e) => !exclues[e.latin])
     .map((e) => (MOULES.test(e.latin) ? { ...e, groupe: 'Moule d\'eau douce' } : e));
   const noms = (await lireJsonOuNull(FICHIER_NOMS)) ?? {};
-  const fiche = async (e) => ({ cd_nom: e.cd_nom, nom: await nomFrancais(e, noms), latin: e.latin, groupe: e.groupe, statut: e.statut, statut_france: e.statut_france, annee_france: e.annee_france, statut_region: e.statut_region, region: e.region, annee_region: e.annee_region, listes_rouges: e.listes, ...(mentions.especes[e.latin] && { note: mentions.especes[e.latin] }) });
+  const fiche = async (e) => ({ cd_nom: e.cd_nom, nom: await nomFrancais(e, noms), latin: e.latin, groupe: e.groupe, statut: e.statut, statut_france: e.statut_france, annee_france: e.annee_france, statut_region: e.statut_region, region: e.region, annee_region: e.annee_region, listes_rouges: e.listes, ...(notes[e.latin] && { note: notes[e.latin] }) });
 
   // La liste rouge des oiseaux concerne les nicheurs : on ne garde que ceux vus de mai à juillet.
   // Les autres (oiseaux de passage ou d'hiver) sont rangés à part et ne sont pas comptés.
@@ -474,15 +479,23 @@ async function blocEspeces(commune) {
     const p = new URLSearchParams({ geometry: zone, taxonKey: e.gbif, year: `1900,${ANNEE}`, occurrenceStatus: 'PRESENT', limit: 0, facet: 'year', facetLimit: 200 });
     const annees = (await interroger(`${GBIF}/occurrence/search?${p}`)).facets[0].counts.map((c) => Number(c.name));
     return { ...(await fiche(e)), derniere_annee: Math.max(...annees) };
-  })).filter((e) => e.derniere_annee >= FANTOME_DEPUIS).sort((a, b) => b.derniere_annee - a.derniere_annee);
+  })).filter((e) => e.derniere_annee >= FANTOME_DEPUIS).sort((a, b) => b.derniere_annee - a.derniere_annee || a.latin.localeCompare(b.latin));
 
   await ecrireJson(FICHIER_NOMS, noms);
+
+  // Nombre de vertébrés de chaque groupe vus dans la zone, menacés ou non : sert à calculer une part.
+  const CLASSES = { Oiseau: [212], Mammifère: [359], Amphibien: [131], Reptile: [11592253, 11418114] };
+  const connues = {};
+  for (const [groupe, classes] of Object.entries(CLASSES)) {
+    const filtre = groupe === 'Oiseau' ? { month: SAISON_NICHEURS } : {};
+    connues[groupe] = (await Promise.all(classes.map((classKey) => especesVues(zone, `${ANNEE_PRESENCE},${ANNEE}`, { classKey, ...filtre })))).reduce((n, m) => n + m.size, 0);
+  }
 
   const comptes = {};
   for (const e of menacees) { comptes[e.groupe] ??= { CR: 0, EN: 0, VU: 0, NT: 0 }; comptes[e.groupe][e.statut]++; }
   return {
     date_donnee: AUJOURDHUI, depuis: ANNEE_PRESENCE, zone: 'contour de la commune + 10 km',
-    comptes_par_groupe: comptes, especes: menacees, fantomes, oiseaux_hors_saison: horsSaison,
+    comptes_par_groupe: comptes, vertebres_connus: connues, especes: menacees, fantomes, oiseaux_hors_saison: horsSaison,
     region: statuts.find((e) => e.region)?.region ?? null,
     source: 'Listes rouges nationales et régionales (UICN, MNHN et partenaires, via TAXREF) ; observations GBIF',
   };
@@ -502,7 +515,8 @@ async function blocInvasives(commune) {
 
 // ---------- Programme principal ----------
 
-const config = (await lireJson('config/communes.json'))[insee];
+const suivies = await lireJson('config/communes.json');
+const config = suivies[insee];
 if (!config) { console.error(`Commune ${insee} absente de config/communes.json`); process.exit(1); }
 const fichier = `data/${insee}.json`;
 const ancien = await lireJsonOuNull(fichier);
@@ -545,6 +559,8 @@ let blocLentCollecte = false;
 await Promise.all(Object.entries(blocs).map(async ([nom, collecter]) => {
   // Un bloc en échec la dernière fois (statut "cache") est toujours retenté.
   const precedent = ancien?.[nom];
+  // Aucune station assez proche : ce n'est pas une panne, la page le dit autrement.
+  if (nom in config && !config[nom]) { resultat[nom] = { statut: 'sans_station' }; console.log(`  AUCUNE  ${nom} (pas de station proche)`); return; }
   if (SI_BESOIN && precedent?.statut === 'ok' && maintenant - new Date(precedent.collecte_le) < VALIDITE[nom] * 36e5) {
     resultat[nom] = precedent;
     console.log(`  À JOUR  ${nom}`);
@@ -556,7 +572,7 @@ await Promise.all(Object.entries(blocs).map(async ([nom, collecter]) => {
     console.log(`  OK      ${nom}`);
   } catch (e) {
     echecs++;
-    const secours = ancien?.[nom]?.statut && ancien[nom].statut !== 'indisponible' ? ancien[nom] : null;
+    const secours = ancien?.[nom]?.statut && !['indisponible', 'sans_station'].includes(ancien[nom].statut) ? ancien[nom] : null;
     resultat[nom] = secours ? { ...secours, statut: 'cache', erreur: e.message } : { statut: 'indisponible', erreur: e.message };
     console.warn(`  ${secours ? 'CACHE ' : 'ABSENT'}  ${nom} : ${e.message}`);
   }
@@ -566,5 +582,7 @@ const ordonne = { version: 1, genere_le: resultat.genere_le, commune };
 for (const nom of Object.keys(blocs)) ordonne[nom] = resultat[nom];
 await ecrireJson(fichier, ordonne);
 console.log(`Écrit : ${fichier}${echecs ? ` (${echecs} source(s) en échec)` : ''}`);
+// Liste des communes suivies, pour la recherche sur la page
+await ecrireJson('data/communes.json', Object.entries(suivies).map(([code, c]) => ({ code, nom: c.nom, departement: c.departement })).sort((a, b) => a.nom.localeCompare(b.nom, 'fr')));
 // Sur GitHub : demande d'enregistrer les données dans le dépôt (environ une fois par jour, pas toutes les heures).
 if (blocLentCollecte && process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, 'enregistrer=oui\n');
