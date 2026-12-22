@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-21T12:33:31.467Z",
+ "genere_le": "2026-12-22T11:57:23.281Z",
  "commune": {
   "code": "24311",
   "nom": "Nontron",
@@ -1866,15 +1866,15 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
   "station": "P801251001",
   "libelle": "La Dronne à Saint-Pardoux-la-Rivière",
   "km": 5.8,
   "unite": "mm",
-  "date_donnee": "2026-12-21T00:00:00Z",
+  "date_donnee": "2026-12-22T06:00:00Z",
   "derniere_mesure": {
-   "date": "2026-12-21T00:00:00Z",
-   "valeur": 571
+   "date": "2026-12-22T06:00:00Z",
+   "valeur": 621
   },
   "interrompue": false,
   "pic": [
@@ -1882,10 +1882,6 @@
    679
   ],
   "serie_max_jour": [
-   [
-    "2026-10-22",
-    150
-   ],
    [
     "2026-10-23",
     138
@@ -2121,23 +2117,27 @@
    [
     "2026-12-20",
     585
+   ],
+   [
+    "2026-12-21",
+    604
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
   "station": "R113041001",
   "libelle": "Le Bandiat à Saint-Martial-de-Valette",
   "km": 3,
   "unite": "l/s",
-  "date_donnee": "2026-12-20",
+  "date_donnee": "2026-12-21",
   "mois": 12,
-  "moyenne_mois_en_cours": 1124,
-  "nb_jours": 20,
+  "moyenne_mois_en_cours": 1254,
+  "nb_jours": 21,
   "mediane_meme_mois": 2456,
-  "pourcentage_normale": 46,
+  "pourcentage_normale": 51,
   "annees_plus_basses": [
    2014,
    2015,
@@ -2207,10 +2207,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-10-22",
-    141
-   ],
    [
     "2026-10-23",
     149
@@ -2446,13 +2442,17 @@
    [
     "2026-12-20",
     3219
+   ],
+   [
+    "2026-12-21",
+    3856
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
   "date_donnee": "2025-11-20",
   "stations": [
    {
@@ -3936,15 +3936,15 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
   "code_bss": "07348X0015/F",
   "libelle": "Quinsac",
   "km": 11.8,
   "unite": "m sous le sol",
-  "date_donnee": "2026-12-19",
-  "profondeur": 20.4,
+  "date_donnee": "2026-12-18",
+  "profondeur": 20.85,
   "suivi_depuis": "2002-10-10",
-  "mediane_meme_jour": 19.77,
+  "mediane_meme_jour": 20.27,
   "annees_nappe_plus_haute": 8,
   "meme_jour_annees_precedentes": [
    [
@@ -3952,8 +3952,8 @@
     21.03
    ],
    [
-    2010,
-    19.26
+    2009,
+    17.63
    ],
    [
     2011,
@@ -3972,6 +3972,10 @@
     18.79
    ],
    [
+    2015,
+    23.9
+   ],
+   [
     2016,
     21.7
    ],
@@ -3981,19 +3985,19 @@
    ],
    [
     2022,
-    23.09
+    22.88
    ],
    [
     2023,
-    16.25
+    16.15
    ],
    [
     2024,
-    16.51
+    16.54
    ],
    [
     2025,
-    15.74
+    15.97
    ]
   ],
   "serie": [
@@ -6984,24 +6988,20 @@
    [
     "2026-12-18",
     20.85
-   ],
-   [
-    "2026-12-19",
-    20.4
    ]
   ],
   "source": "Hub'Eau, Piézométrie"
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
-  "date_donnee": "2026-12-21",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
+  "date_donnee": "2026-12-22",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
-  "statut": "ok",
+  "statut": "cache",
   "collecte_le": "2026-12-21T12:33:31.467Z",
   "date_donnee": "2026-12-21",
   "troncons": [
@@ -7012,21 +7012,22 @@
     "niveau": 1
    }
   ],
-  "source": "Vigicrues"
+  "source": "Vigicrues",
+  "erreur": "fetch failed"
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
-  "date_donnee": "2026-12-21",
-  "bulletin": "2026-12-21T05:00:17Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
+  "date_donnee": "2026-12-22",
+  "bulletin": "2026-12-22T05:26:21Z",
   "departement": "24",
-  "valable_jusqu_a": "2026-12-22T23:00:00Z",
+  "valable_jusqu_a": "2026-12-23T23:00:00Z",
   "alertes": [],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:33:31.467Z",
+  "collecte_le": "2026-12-22T11:57:23.281Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
