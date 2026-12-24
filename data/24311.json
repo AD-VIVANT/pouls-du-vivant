@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-23T10:58:59.892Z",
+ "genere_le": "2026-12-24T10:02:10.360Z",
  "commune": {
   "code": "24311",
   "nom": "Nontron",
@@ -1866,15 +1866,15 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
   "station": "P801251001",
   "libelle": "La Dronne à Saint-Pardoux-la-Rivière",
   "km": 5.8,
   "unite": "mm",
-  "date_donnee": "2026-12-23T06:00:00Z",
+  "date_donnee": "2026-12-24T06:00:00Z",
   "derniere_mesure": {
-   "date": "2026-12-23T06:00:00Z",
-   "valeur": 512
+   "date": "2026-12-24T06:00:00Z",
+   "valeur": 441
   },
   "interrompue": false,
   "pic": [
@@ -1882,10 +1882,6 @@
    679
   ],
   "serie_max_jour": [
-   [
-    "2026-10-24",
-    120
-   ],
    [
     "2026-10-25",
     207
@@ -2121,23 +2117,27 @@
    [
     "2026-12-22",
     628
+   ],
+   [
+    "2026-12-23",
+    556
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
   "station": "R113041001",
   "libelle": "Le Bandiat à Saint-Martial-de-Valette",
   "km": 3,
   "unite": "l/s",
-  "date_donnee": "2026-12-22",
+  "date_donnee": "2026-12-23",
   "mois": 12,
-  "moyenne_mois_en_cours": 1393,
-  "nb_jours": 22,
+  "moyenne_mois_en_cours": 1472,
+  "nb_jours": 23,
   "mediane_meme_mois": 2456,
-  "pourcentage_normale": 57,
+  "pourcentage_normale": 60,
   "annees_plus_basses": [
    2014,
    2015,
@@ -2207,10 +2207,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-10-24",
-    119
-   ],
    [
     "2026-10-25",
     209
@@ -2446,13 +2442,17 @@
    [
     "2026-12-22",
     4308
+   ],
+   [
+    "2026-12-23",
+    3198
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
   "date_donnee": "2025-11-20",
   "stations": [
    {
@@ -3936,7 +3936,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
   "code_bss": "07348X0015/F",
   "libelle": "Quinsac",
   "km": 11.8,
@@ -6994,16 +6994,16 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
-  "date_donnee": "2026-12-23",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
+  "date_donnee": "2026-12-24",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
-  "date_donnee": "2026-12-23",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
+  "date_donnee": "2026-12-24",
   "troncons": [
    {
     "troncon": "LA14",
@@ -7016,17 +7016,17 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
-  "date_donnee": "2026-12-23",
-  "bulletin": "2026-12-23T09:00:07Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
+  "date_donnee": "2026-12-24",
+  "bulletin": "2026-12-24T05:00:06Z",
   "departement": "24",
-  "valable_jusqu_a": "2026-12-24T23:00:00Z",
+  "valable_jusqu_a": "2026-12-25T23:00:00Z",
   "alertes": [],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-23T10:58:59.892Z",
+  "collecte_le": "2026-12-24T10:02:10.360Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
