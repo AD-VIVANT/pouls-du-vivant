@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-26T09:51:05.293Z",
+ "genere_le": "2026-12-27T08:57:03.913Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,7 +2914,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
   "km": 10.1,
@@ -2930,10 +2930,6 @@
    487
   ],
   "serie_max_jour": [
-   [
-    "2026-10-27",
-    -123
-   ],
    [
     "2026-10-28",
     -147
@@ -3103,15 +3099,15 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
   "km": 6.9,
   "unite": "l/s",
-  "date_donnee": "2026-12-25",
+  "date_donnee": "2026-12-26",
   "mois": 12,
-  "moyenne_mois_en_cours": 1327,
-  "nb_jours": 25,
+  "moyenne_mois_en_cours": 1334,
+  "nb_jours": 26,
   "mediane_meme_mois": 2187,
   "pourcentage_normale": 61,
   "annees_plus_basses": [
@@ -3353,10 +3349,6 @@
   ],
   "serie_jour": [
    [
-    "2026-10-27",
-    368
-   ],
-   [
     "2026-10-28",
     310
    ],
@@ -3591,13 +3583,17 @@
    [
     "2026-12-25",
     1752
+   ],
+   [
+    "2026-12-26",
+    1524
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
   "date_donnee": "2025-12-11",
   "stations": [
    {
@@ -6061,7 +6057,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
   "code_bss": "07104X0502/F",
   "libelle": "La Parentie",
   "km": 0.4,
@@ -9159,16 +9155,16 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
-  "date_donnee": "2026-12-26",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
+  "date_donnee": "2026-12-27",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
-  "date_donnee": "2026-12-26",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
+  "date_donnee": "2026-12-27",
   "troncons": [
    {
     "troncon": "LA14",
@@ -9181,17 +9177,17 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
-  "date_donnee": "2026-12-26",
-  "bulletin": "2026-12-26T09:01:55Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
+  "date_donnee": "2026-12-27",
+  "bulletin": "2026-12-27T05:00:06Z",
   "departement": "24",
-  "valable_jusqu_a": "2026-12-27T23:00:00Z",
+  "valable_jusqu_a": "2026-12-28T23:00:00Z",
   "alertes": [],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-26T09:51:05.293Z",
+  "collecte_le": "2026-12-27T08:57:03.913Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
