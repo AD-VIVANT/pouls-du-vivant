@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-27T08:57:12.922Z",
+ "genere_le": "2026-12-28T09:19:43.254Z",
  "commune": {
   "code": "87085",
   "nom": "Limoges",
@@ -6436,15 +6436,15 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
   "station": "L061402001",
   "libelle": "L'Aurence à Isle",
   "km": 5.8,
   "unite": "mm",
-  "date_donnee": "2026-12-27T08:00:00Z",
+  "date_donnee": "2026-12-28T07:00:00Z",
   "derniere_mesure": {
-   "date": "2026-12-27T08:00:00Z",
-   "valeur": 317
+   "date": "2026-12-28T07:00:00Z",
+   "valeur": 355
   },
   "interrompue": false,
   "pic": [
@@ -6452,10 +6452,6 @@
    1008
   ],
   "serie_max_jour": [
-   [
-    "2026-10-28",
-    185
-   ],
    [
     "2026-10-29",
     162
@@ -6691,23 +6687,27 @@
    [
     "2026-12-26",
     311
+   ],
+   [
+    "2026-12-27",
+    384
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
   "station": "L040061002",
   "libelle": "La Vienne à Limoges",
   "km": 4.8,
   "unite": "l/s",
-  "date_donnee": "2026-12-26",
+  "date_donnee": "2026-12-27",
   "mois": 12,
-  "moyenne_mois_en_cours": 36693,
-  "nb_jours": 26,
+  "moyenne_mois_en_cours": 36229,
+  "nb_jours": 27,
   "mediane_meme_mois": 48797,
-  "pourcentage_normale": 75,
+  "pourcentage_normale": 74,
   "annees_plus_basses": [
    2005,
    2015,
@@ -6826,10 +6826,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-10-28",
-    10620
-   ],
    [
     "2026-10-29",
     9181
@@ -7065,13 +7061,17 @@
    [
     "2026-12-26",
     35773
+   ],
+   [
+    "2026-12-27",
+    24166
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
   "date_donnee": "2026-06-10",
   "stations": [
    {
@@ -8043,7 +8043,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
   "code_bss": "06882X0213/F1",
   "libelle": "Couzeix",
   "km": 4.4,
@@ -11157,16 +11157,16 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
-  "date_donnee": "2026-12-27",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
+  "date_donnee": "2026-12-28",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
-  "date_donnee": "2026-12-27",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
+  "date_donnee": "2026-12-28",
   "troncons": [
    {
     "troncon": "VT6",
@@ -11179,17 +11179,17 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
-  "date_donnee": "2026-12-27",
-  "bulletin": "2026-12-27T05:00:06Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
+  "date_donnee": "2026-12-28",
+  "bulletin": "2026-12-28T05:00:07Z",
   "departement": "87",
-  "valable_jusqu_a": "2026-12-28T23:00:00Z",
+  "valable_jusqu_a": "2026-12-29T23:00:00Z",
   "alertes": [],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-27T08:57:12.922Z",
+  "collecte_le": "2026-12-28T09:19:43.254Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [],
