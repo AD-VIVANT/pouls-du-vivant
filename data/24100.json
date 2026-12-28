@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-28T09:19:13.098Z",
+ "genere_le": "2026-12-28T11:58:51.495Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,7 +2914,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
   "km": 10.1,
@@ -3095,7 +3095,7 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
   "km": 6.9,
@@ -9151,7 +9151,7 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "date_donnee": "2026-12-28",
   "restriction": false,
   "zones": [],
@@ -9159,7 +9159,7 @@
  },
  "crues": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "date_donnee": "2026-12-28",
   "troncons": [
    {
@@ -9173,7 +9173,7 @@
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "date_donnee": "2026-12-28",
   "bulletin": "2026-12-28T05:00:07Z",
   "departement": "24",
@@ -9183,7 +9183,7 @@
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2026-12-28T09:19:13.098Z",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
@@ -9778,8 +9778,8 @@
  },
  "espaces_naturels": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:32:58.298Z",
-  "date_donnee": "2026-12-21",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
+  "date_donnee": "2026-12-28",
   "espaces": [
    {
     "type": "Parc naturel régional",
@@ -9806,8 +9806,8 @@
  },
  "especes_menacees": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:32:58.298Z",
-  "date_donnee": "2026-12-21",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
+  "date_donnee": "2026-12-28",
   "depuis": 2016,
   "zone": "contour de la commune + 10 km",
   "comptes_par_groupe": {
@@ -11902,8 +11902,8 @@
  },
  "invasives": {
   "statut": "ok",
-  "collecte_le": "2026-12-21T12:32:58.298Z",
-  "date_donnee": "2026-12-21",
+  "collecte_le": "2026-12-28T11:58:51.495Z",
+  "date_donnee": "2026-12-28",
   "especes": [
    {
     "nom": "Frelon asiatique",
