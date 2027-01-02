@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2027-01-01T09:02:15.304Z",
+ "genere_le": "2027-01-02T08:05:46.906Z",
  "commune": {
   "code": "24100",
   "nom": "Champniers-et-Reilhac",
@@ -2914,7 +2914,7 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
   "station": "R104000101",
   "libelle": "Le Trieux à Bussière-Badil",
   "km": 10.1,
@@ -2930,10 +2930,6 @@
    487
   ],
   "serie_max_jour": [
-   [
-    "2026-11-02",
-    -184
-   ],
    [
     "2026-11-03",
     -187
@@ -3079,18 +3075,74 @@
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
   "station": "R103001001",
   "libelle": "La Tardoire à Maisonnais-sur-Tardoire",
   "km": 6.9,
   "unite": "l/s",
-  "date_donnee": "2026-12-31",
+  "date_donnee": "2027-01-01",
   "mois": 1,
-  "moyenne_mois_en_cours": null,
-  "nb_jours": 0,
+  "moyenne_mois_en_cours": 10000,
+  "nb_jours": 1,
   "mediane_meme_mois": 3034,
-  "pourcentage_normale": null,
-  "annees_plus_basses": null,
+  "pourcentage_normale": 330,
+  "annees_plus_basses": [
+   1971,
+   1972,
+   1973,
+   1974,
+   1975,
+   1976,
+   1977,
+   1978,
+   1979,
+   1980,
+   1981,
+   1982,
+   1983,
+   1984,
+   1985,
+   1986,
+   1987,
+   1988,
+   1989,
+   1990,
+   1991,
+   1992,
+   1993,
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
   "historique_meme_mois": [
    [
     1971,
@@ -3318,10 +3370,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-11-02",
-    183
-   ],
    [
     "2026-11-03",
     177
@@ -3557,13 +3605,17 @@
    [
     "2026-12-31",
     2784
+   ],
+   [
+    "2027-01-01",
+    10000
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
   "date_donnee": "2025-12-11",
   "stations": [
    {
@@ -5547,7 +5599,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
   "code_bss": "07104X0502/F",
   "libelle": "La Parentie",
   "km": 0.4,
@@ -7185,83 +7237,58 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
-  "date_donnee": "2027-01-01",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
+  "date_donnee": "2027-01-02",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
-  "statut": "cache",
-  "collecte_le": "2026-12-30T09:03:42.358Z",
-  "date_donnee": "2026-12-30",
+  "statut": "ok",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
+  "date_donnee": "2027-01-02",
   "troncons": [
    {
     "troncon": "LA14",
     "libelle": "Bandiat - Tardoire",
     "km": 13,
-    "niveau": 1
+    "niveau": 2
    }
   ],
-  "source": "Vigicrues",
-  "erreur": "fetch failed"
+  "source": "Vigicrues"
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
-  "date_donnee": "2027-01-01",
-  "bulletin": "2027-01-01T05:01:11Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
+  "date_donnee": "2027-01-02",
+  "bulletin": "2027-01-02T07:00:14Z",
   "departement": "24",
-  "valable_jusqu_a": "2027-01-02T23:00:00Z",
+  "valable_jusqu_a": "2027-01-03T23:00:00Z",
   "alertes": [
    {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-01T09:00:00Z",
-    "fin": "2027-01-01T11:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 3,
-    "debut": "2027-01-01T11:00:00Z",
-    "fin": "2027-01-01T23:00:00Z"
-   },
-   {
-    "phenomene": "vent violent",
-    "niveau": 2,
-    "debut": "2027-01-01T10:00:00Z",
-    "fin": "2027-01-01T17:00:00Z"
-   },
-   {
     "phenomene": "crues",
-    "niveau": 2,
-    "debut": "2027-01-01T05:00:00Z",
-    "fin": "2027-01-01T23:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
     "niveau": 3,
-    "debut": "2027-01-01T23:00:00Z",
-    "fin": "2027-01-02T05:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-02T05:00:00Z",
-    "fin": "2027-01-02T09:00:00Z"
-   },
-   {
-    "phenomene": "crues",
-    "niveau": 2,
-    "debut": "2027-01-01T23:00:00Z",
+    "debut": "2027-01-02T07:00:00Z",
     "fin": "2027-01-02T23:00:00Z"
+   },
+   {
+    "phenomene": "pluie et inondation",
+    "niveau": 2,
+    "debut": "2027-01-02T07:00:00Z",
+    "fin": "2027-01-02T11:00:00Z"
+   },
+   {
+    "phenomene": "crues",
+    "niveau": 3,
+    "debut": "2027-01-02T23:00:00Z",
+    "fin": "2027-01-03T23:00:00Z"
    }
   ],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:15.304Z",
+  "collecte_le": "2027-01-02T08:05:46.906Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2027-01-01T09:03:32.022Z",
+ "genere_le": "2027-01-02T08:06:01.507Z",
  "commune": {
   "code": "87085",
   "nom": "Limoges",
@@ -6436,26 +6436,22 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
   "station": "L061402001",
   "libelle": "L'Aurence à Isle",
   "km": 5.8,
   "unite": "mm",
-  "date_donnee": "2027-01-01T08:00:00Z",
+  "date_donnee": "2027-01-02T07:00:00Z",
   "derniere_mesure": {
-   "date": "2027-01-01T08:00:00Z",
-   "valeur": 491
+   "date": "2027-01-02T07:00:00Z",
+   "valeur": 1267
   },
   "interrompue": false,
   "pic": [
-   "2026-11-17",
-   1008
+   "2027-01-01",
+   1510
   ],
   "serie_max_jour": [
-   [
-    "2026-11-02",
-    140
-   ],
    [
     "2026-11-03",
     135
@@ -6691,24 +6687,54 @@
    [
     "2026-12-31",
     593
+   ],
+   [
+    "2027-01-01",
+    1510
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
   "station": "L040061002",
   "libelle": "La Vienne à Limoges",
   "km": 4.8,
   "unite": "l/s",
-  "date_donnee": "2026-12-31",
+  "date_donnee": "2027-01-01",
   "mois": 1,
-  "moyenne_mois_en_cours": null,
-  "nb_jours": 0,
+  "moyenne_mois_en_cours": 104424,
+  "nb_jours": 1,
   "mediane_meme_mois": 66996,
-  "pourcentage_normale": null,
-  "annees_plus_basses": null,
+  "pourcentage_normale": 156,
+  "annees_plus_basses": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
   "historique_meme_mois": [
    [
     2000,
@@ -6820,10 +6846,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-11-02",
-    10874
-   ],
    [
     "2026-11-03",
     10964
@@ -7059,13 +7081,17 @@
    [
     "2026-12-31",
     83374
+   ],
+   [
+    "2027-01-01",
+    104424
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
   "date_donnee": "2026-06-10",
   "stations": [
    {
@@ -7897,7 +7923,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
   "code_bss": "06882X0213/F1",
   "libelle": "Couzeix",
   "km": 4.4,
@@ -9551,16 +9577,16 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
-  "date_donnee": "2027-01-01",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
+  "date_donnee": "2027-01-02",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
-  "statut": "cache",
-  "collecte_le": "2026-12-30T09:04:05.052Z",
-  "date_donnee": "2026-12-30",
+  "statut": "ok",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
+  "date_donnee": "2027-01-02",
   "troncons": [
    {
     "troncon": "VT6",
@@ -9569,41 +9595,21 @@
     "niveau": 1
    }
   ],
-  "source": "Vigicrues",
-  "erreur": "fetch failed"
+  "source": "Vigicrues"
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
-  "date_donnee": "2027-01-01",
-  "bulletin": "2027-01-01T05:01:11Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
+  "date_donnee": "2027-01-02",
+  "bulletin": "2027-01-02T07:00:14Z",
   "departement": "87",
-  "valable_jusqu_a": "2027-01-02T23:00:00Z",
-  "alertes": [
-   {
-    "phenomene": "vent violent",
-    "niveau": 2,
-    "debut": "2027-01-01T07:00:00Z",
-    "fin": "2027-01-01T17:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-01T09:00:00Z",
-    "fin": "2027-01-01T23:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-01T23:00:00Z",
-    "fin": "2027-01-02T07:00:00Z"
-   }
-  ],
+  "valable_jusqu_a": "2027-01-03T23:00:00Z",
+  "alertes": [],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:03:32.022Z",
+  "collecte_le": "2027-01-02T08:06:01.507Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [],

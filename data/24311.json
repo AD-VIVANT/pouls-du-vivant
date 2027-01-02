@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2027-01-01T09:02:55.971Z",
+ "genere_le": "2027-01-02T08:05:57.277Z",
  "commune": {
   "code": "24311",
   "nom": "Nontron",
@@ -1866,26 +1866,22 @@
  },
  "hauteur": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
   "station": "P801251001",
   "libelle": "La Dronne à Saint-Pardoux-la-Rivière",
   "km": 5.8,
   "unite": "mm",
-  "date_donnee": "2027-01-01T00:00:00Z",
+  "date_donnee": "2027-01-02T02:00:00Z",
   "derniere_mesure": {
-   "date": "2027-01-01T00:00:00Z",
-   "valeur": 511
+   "date": "2027-01-02T02:00:00Z",
+   "valeur": 1269
   },
   "interrompue": false,
   "pic": [
-   "2026-11-19",
-   679
+   "2027-01-01",
+   1262
   ],
   "serie_max_jour": [
-   [
-    "2026-11-02",
-    149
-   ],
    [
     "2026-11-03",
     135
@@ -2121,24 +2117,43 @@
    [
     "2026-12-31",
     516
+   ],
+   [
+    "2027-01-01",
+    1262
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "debit": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
   "station": "R113041001",
   "libelle": "Le Bandiat à Saint-Martial-de-Valette",
   "km": 3,
   "unite": "l/s",
-  "date_donnee": "2026-12-31",
+  "date_donnee": "2027-01-01",
   "mois": 1,
-  "moyenne_mois_en_cours": null,
-  "nb_jours": 0,
+  "moyenne_mois_en_cours": 8229,
+  "nb_jours": 1,
   "mediane_meme_mois": 3515,
-  "pourcentage_normale": null,
-  "annees_plus_basses": null,
+  "pourcentage_normale": 234,
+  "annees_plus_basses": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
   "historique_meme_mois": [
    [
     2012,
@@ -2202,10 +2217,6 @@
    ]
   ],
   "serie_jour": [
-   [
-    "2026-11-02",
-    107
-   ],
    [
     "2026-11-03",
     108
@@ -2441,13 +2452,17 @@
    [
     "2026-12-31",
     2442
+   ],
+   [
+    "2027-01-01",
+    8229
    ]
   ],
   "source": "Hub'Eau, Hydrométrie"
  },
  "qualite": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
   "date_donnee": "2025-11-20",
   "stations": [
    {
@@ -3691,7 +3706,7 @@
  },
  "nappe": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
   "code_bss": "07348X0015/F",
   "libelle": "Quinsac",
   "km": 11.8,
@@ -5289,83 +5304,58 @@
  },
  "secheresse": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
-  "date_donnee": "2027-01-01",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
+  "date_donnee": "2027-01-02",
   "restriction": false,
   "zones": [],
   "source": "VigiEau"
  },
  "crues": {
-  "statut": "cache",
-  "collecte_le": "2026-12-30T09:03:58.432Z",
-  "date_donnee": "2026-12-30",
+  "statut": "ok",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
+  "date_donnee": "2027-01-02",
   "troncons": [
    {
     "troncon": "LA14",
     "libelle": "Bandiat - Tardoire",
     "km": 14,
-    "niveau": 1
+    "niveau": 2
    }
   ],
-  "source": "Vigicrues",
-  "erreur": "fetch failed"
+  "source": "Vigicrues"
  },
  "meteo": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
-  "date_donnee": "2027-01-01",
-  "bulletin": "2027-01-01T05:01:11Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
+  "date_donnee": "2027-01-02",
+  "bulletin": "2027-01-02T07:00:14Z",
   "departement": "24",
-  "valable_jusqu_a": "2027-01-02T23:00:00Z",
+  "valable_jusqu_a": "2027-01-03T23:00:00Z",
   "alertes": [
    {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-01T09:00:00Z",
-    "fin": "2027-01-01T11:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 3,
-    "debut": "2027-01-01T11:00:00Z",
-    "fin": "2027-01-01T23:00:00Z"
-   },
-   {
-    "phenomene": "vent violent",
-    "niveau": 2,
-    "debut": "2027-01-01T10:00:00Z",
-    "fin": "2027-01-01T17:00:00Z"
-   },
-   {
     "phenomene": "crues",
-    "niveau": 2,
-    "debut": "2027-01-01T05:00:00Z",
-    "fin": "2027-01-01T23:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
     "niveau": 3,
-    "debut": "2027-01-01T23:00:00Z",
-    "fin": "2027-01-02T05:00:00Z"
-   },
-   {
-    "phenomene": "pluie et inondation",
-    "niveau": 2,
-    "debut": "2027-01-02T05:00:00Z",
-    "fin": "2027-01-02T09:00:00Z"
-   },
-   {
-    "phenomene": "crues",
-    "niveau": 2,
-    "debut": "2027-01-01T23:00:00Z",
+    "debut": "2027-01-02T07:00:00Z",
     "fin": "2027-01-02T23:00:00Z"
+   },
+   {
+    "phenomene": "pluie et inondation",
+    "niveau": 2,
+    "debut": "2027-01-02T07:00:00Z",
+    "fin": "2027-01-02T11:00:00Z"
+   },
+   {
+    "phenomene": "crues",
+    "niveau": 3,
+    "debut": "2027-01-02T23:00:00Z",
+    "fin": "2027-01-03T23:00:00Z"
    }
   ],
   "source": "Météo-France, Vigilance"
  },
  "ciel": {
   "statut": "ok",
-  "collecte_le": "2027-01-01T09:02:55.971Z",
+  "collecte_le": "2027-01-02T08:05:57.277Z",
   "date_donnee": "2025-12-01",
   "hors_detection": false,
   "extinctions": [
